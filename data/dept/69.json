@@ -3,7 +3,7 @@
   "nom": "Rhône",
   "slug": "rhone",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "27/11/2026 à 20:19",
+  "updated": "28/11/2026 à 18:55",
   "score_eau": 99,
   "nb_communes": 273,
   "potable": [
@@ -13786,7 +13786,7 @@
       "nom": "VIENNE",
       "dept": "69",
       "insee": "38544",
-      "restric": "Alerte",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -13988,7 +13988,7 @@
       "nom": "VILLETTE-DE-VIENNE",
       "dept": "69",
       "insee": "38558",
-      "restric": "Alerte",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -32661,11 +32661,6 @@
             "date": "2024-12-30",
             "valeur": 73.0,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-11-27",
-            "valeur": 44.0,
-            "color": "#ef4444"
           }
         ]
       },
@@ -32890,11 +32885,6 @@
             "date": "2025-01-01",
             "valeur": 39.0,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-11-27",
-            "valeur": 29.0,
-            "color": "#ef4444"
           }
         ]
       },
@@ -32904,35 +32894,6 @@
     }
   ],
   "nappes": [
-    {
-      "nom": "Genas",
-      "libelle": "Piezometre - Champs Des Bouvarets (Genas  - Brgm 69) - Bsh",
-      "masse_eau": "Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et allu",
-      "profondeur": 55.0,
-      "dept": "69",
-      "code_bss": "06995C0208/S1",
-      "current": 191.327,
-      "history": [
-        191.343,
-        191.343,
-        191.342,
-        191.341,
-        191.339,
-        191.338,
-        191.335,
-        191.333,
-        191.333,
-        191.332,
-        191.331,
-        191.331,
-        191.328,
-        191.327
-      ],
-      "year_ago": 191.65,
-      "lat": 45.732472856,
-      "lng": 5.046739749,
-      "color": "#ef4444"
-    },
     {
       "nom": "Chassieu",
       "libelle": "Forage - Centre Sportif (Chassieu - Brgm 69)",
@@ -32957,7 +32918,7 @@
         185.024,
         184.997
       ],
-      "year_ago": 185.0,
+      "year_ago": 185.02,
       "lat": 45.742374578,
       "lng": 4.969186405,
       "color": "#ef4444"
@@ -32971,8 +32932,6 @@
       "code_bss": "06505X0093/PZ10",
       "current": 167.75,
       "history": [
-        167.15,
-        167.17,
         167.2,
         167.25,
         167.27,
@@ -32984,41 +32943,14 @@
         167.64,
         167.68,
         167.73,
+        167.75,
+        167.76,
         167.75
       ],
-      "year_ago": 168.36,
+      "year_ago": 168.53,
       "lat": 46.128984,
       "lng": 4.76139,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Jonage",
-      "libelle": "Piezometre - Champs Du Parc (Miribel-Jonage - Brgm 69)",
-      "masse_eau": "Alluvions du Rhône - Ile de Miribel - Jonage",
-      "profondeur": 8.0,
-      "dept": "69",
-      "code_bss": "06988X0246/WL03",
-      "current": 175.557,
-      "history": [
-        174.387,
-        174.438,
-        174.491,
-        174.549,
-        174.604,
-        174.659,
-        174.742,
-        174.907,
-        175.084,
-        175.229,
-        175.347,
-        175.44,
-        175.508,
-        175.557
-      ],
-      "year_ago": 175.37,
-      "lat": 45.797601878,
-      "lng": 5.018597869,
-      "color": "#3b82f6"
     },
     {
       "nom": "Taponas",
@@ -33027,10 +32959,8 @@
       "profondeur": 96.0,
       "dept": "69",
       "code_bss": "06505X0080/FORC",
-      "current": 168.557,
+      "current": 168.578,
       "history": [
-        168.235,
-        168.239,
         168.254,
         168.282,
         168.317,
@@ -33042,11 +32972,71 @@
         168.486,
         168.513,
         168.537,
-        168.557
+        168.557,
+        168.57,
+        168.578
       ],
-      "year_ago": 169.02,
+      "year_ago": 169.12,
       "lat": 46.138302829,
       "lng": 4.762954502,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Jonage",
+      "libelle": "Piezometre - Champs Du Parc (Miribel-Jonage - Brgm 69)",
+      "masse_eau": "Alluvions du Rhône - Ile de Miribel - Jonage",
+      "profondeur": 8.0,
+      "dept": "69",
+      "code_bss": "06988X0246/WL03",
+      "current": 175.602,
+      "history": [
+        174.491,
+        174.549,
+        174.604,
+        174.659,
+        174.742,
+        174.907,
+        175.084,
+        175.229,
+        175.347,
+        175.44,
+        175.508,
+        175.557,
+        175.588,
+        175.602
+      ],
+      "year_ago": 175.49,
+      "lat": 45.797601878,
+      "lng": 5.018597869,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Genas",
+      "libelle": "Piezometre - Champs Des Bouvarets (Genas  - Brgm 69) - Bsh",
+      "masse_eau": "Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et allu",
+      "profondeur": 55.0,
+      "dept": "69",
+      "code_bss": "06995C0208/S1",
+      "current": 191.327,
+      "history": [
+        191.343,
+        191.343,
+        191.342,
+        191.341,
+        191.339,
+        191.338,
+        191.335,
+        191.333,
+        191.333,
+        191.332,
+        191.331,
+        191.331,
+        191.328,
+        191.327
+      ],
+      "year_ago": 191.64,
+      "lat": 45.732472856,
+      "lng": 5.046739749,
       "color": "#ef4444"
     },
     {
@@ -33056,10 +33046,8 @@
       "profondeur": 75.0,
       "dept": "69",
       "code_bss": "06741X0046/F1PLIO",
-      "current": 167.681,
+      "current": 167.699,
       "history": [
-        166.769,
-        166.786,
         166.818,
         166.848,
         166.896,
@@ -33071,11 +33059,42 @@
         167.466,
         167.553,
         167.642,
-        167.681
+        167.681,
+        167.711,
+        167.699
       ],
-      "year_ago": 168.29,
+      "year_ago": 168.55,
       "lat": 46.044455544,
       "lng": 4.738137888,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Genas",
+      "libelle": "Piezometre - Sous Voirie (Genas  - Brgm 69) - Bsh",
+      "masse_eau": "Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et allu",
+      "profondeur": 35.0,
+      "dept": "69",
+      "code_bss": "07224X0102/S",
+      "current": 192.494,
+      "history": [
+        192.476,
+        192.476,
+        192.477,
+        192.479,
+        192.477,
+        192.476,
+        192.478,
+        192.479,
+        192.48,
+        192.484,
+        192.484,
+        192.487,
+        192.489,
+        192.494
+      ],
+      "year_ago": 192.71,
+      "lat": 45.712515603,
+      "lng": 4.998611806,
       "color": "#ef4444"
     },
     {
@@ -33114,10 +33133,8 @@
       "profondeur": 52.55,
       "dept": "69",
       "code_bss": "06995C0271/S",
-      "current": 188.344,
+      "current": 188.462,
       "history": [
-        188.348,
-        188.361,
         188.302,
         188.271,
         188.28,
@@ -33129,7 +33146,9 @@
         188.284,
         188.294,
         188.313,
-        188.344
+        188.344,
+        188.392,
+        188.462
       ],
       "year_ago": 188.72,
       "lat": 45.748776223,
@@ -33137,32 +33156,61 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Genas",
-      "libelle": "Piezometre - Sous Voirie (Genas  - Brgm 69) - Bsh",
-      "masse_eau": "Couloirs de l'Est lyonnais (Meyzieu, Décines, Mions) et allu",
-      "profondeur": 35.0,
+      "nom": "Vourles",
+      "libelle": "Puits - Verger (Vourles - Brgm 69) - Bsh",
+      "masse_eau": "Alluvions du Garon et bassin source de la Mouche",
+      "profondeur": 40.8,
       "dept": "69",
-      "code_bss": "07224X0102/S",
-      "current": 192.494,
+      "code_bss": "07221D0023/S",
+      "current": 178.016,
       "history": [
-        192.476,
-        192.476,
-        192.477,
-        192.479,
-        192.477,
-        192.476,
-        192.478,
-        192.479,
-        192.48,
-        192.484,
-        192.484,
-        192.487,
-        192.489,
-        192.494
+        177.99,
+        178.032,
+        177.988,
+        177.981,
+        178.032,
+        178.016,
+        178.044,
+        178.036,
+        178.045,
+        178.036,
+        178.044,
+        178.028,
+        178.041,
+        178.016
       ],
-      "year_ago": 192.71,
-      "lat": 45.712515603,
-      "lng": 4.998611806,
+      "year_ago": 178.84,
+      "lat": 45.650593,
+      "lng": 4.759366,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Villeurbanne",
+      "libelle": "Piezometre - La Doua (Villeurbanne - Brgm 69) - Bsh",
+      "masse_eau": "Alluvions du Rhône agglomération lyonnaise et extension sud",
+      "profondeur": 10.3,
+      "dept": "69",
+      "code_bss": "06987A0186/S",
+      "current": 163.947,
+      "history": [
+        163.467,
+        163.509,
+        163.552,
+        163.594,
+        163.65,
+        163.728,
+        163.812,
+        163.882,
+        163.927,
+        163.96,
+        163.974,
+        163.976,
+        163.962,
+        163.947
+      ],
+      "year_ago": 164.04,
+      "lat": 45.779492241,
+      "lng": 4.864856477,
       "color": "#ef4444"
     },
     {
@@ -33189,67 +33237,9 @@
         164.292,
         164.3
       ],
-      "year_ago": 165.65,
+      "year_ago": 165.66,
       "lat": 45.632318431,
       "lng": 4.782069094,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Vourles",
-      "libelle": "Puits - Verger (Vourles - Brgm 69) - Bsh",
-      "masse_eau": "Alluvions du Garon et bassin source de la Mouche",
-      "profondeur": 40.8,
-      "dept": "69",
-      "code_bss": "07221D0023/S",
-      "current": 178.028,
-      "history": [
-        178.02,
-        178.01,
-        177.99,
-        178.032,
-        177.988,
-        177.981,
-        178.032,
-        178.016,
-        178.044,
-        178.036,
-        178.045,
-        178.036,
-        178.044,
-        178.028
-      ],
-      "year_ago": 178.84,
-      "lat": 45.650593,
-      "lng": 4.759366,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Villeurbanne",
-      "libelle": "Piezometre - La Doua (Villeurbanne - Brgm 69) - Bsh",
-      "masse_eau": "Alluvions du Rhône agglomération lyonnaise et extension sud",
-      "profondeur": 10.3,
-      "dept": "69",
-      "code_bss": "06987A0186/S",
-      "current": 163.976,
-      "history": [
-        163.38,
-        163.422,
-        163.467,
-        163.509,
-        163.552,
-        163.594,
-        163.65,
-        163.728,
-        163.812,
-        163.882,
-        163.927,
-        163.96,
-        163.974,
-        163.976
-      ],
-      "year_ago": 164.02,
-      "lat": 45.779492241,
-      "lng": 4.864856477,
       "color": "#ef4444"
     },
     {
@@ -33261,8 +33251,6 @@
       "code_bss": "07224X0106/S",
       "current": 209.831,
       "history": [
-        209.803,
-        209.797,
         209.809,
         209.818,
         209.815,
@@ -33274,6 +33262,8 @@
         209.827,
         209.827,
         209.819,
+        209.831,
+        209.826,
         209.831
       ],
       "year_ago": 210.1,
@@ -33284,79 +33274,7 @@
   ],
   "air": [
     {
-      "zone": "Décines-Charpieu",
-      "dept": "69",
-      "date": "2026-11-29",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Yzeron",
-      "dept": "69",
-      "date": "2026-11-29",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Chaponnay",
+      "zone": "Toussieu",
       "dept": "69",
       "date": "2026-11-29",
       "indice": 4,
@@ -33392,7 +33310,7 @@
       }
     },
     {
-      "zone": "Chassieu",
+      "zone": "Colombier",
       "dept": "69",
       "date": "2026-11-29",
       "indice": 4,
@@ -33428,7 +33346,7 @@
       }
     },
     {
-      "zone": "Communay",
+      "zone": "69381",
       "dept": "69",
       "date": "2026-11-29",
       "indice": 4,
@@ -33447,9 +33365,81 @@
           "color": "#10b981"
         },
         "PM10": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "69382",
+      "dept": "69",
+      "date": "2026-11-29",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "69383",
+      "dept": "69",
+      "date": "2026-11-29",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "PM2.5": {
           "indice": 4,
