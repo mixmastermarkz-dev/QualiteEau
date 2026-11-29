@@ -3,7 +3,7 @@
   "nom": "Loire",
   "slug": "loire",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "28/11/2026 à 18:55",
+  "updated": "29/11/2026 à 19:29",
   "score_eau": 96,
   "nb_communes": 326,
   "potable": [
@@ -41466,12 +41466,129 @@
       "score_label": "Moyenne"
     }
   ],
-  "nappes": [],
+  "nappes": [
+    {
+      "nom": "Saint-Galmier",
+      "libelle": "Piezometre - Serres (Saint-Galmier - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": 15.5,
+      "dept": "42",
+      "code_bss": "07208X0197/F1C",
+      "current": 372.537,
+      "history": [
+        372.537,
+        372.51,
+        372.525,
+        372.538,
+        372.568,
+        372.565,
+        372.554,
+        372.54,
+        372.534,
+        372.529,
+        372.529,
+        372.525,
+        372.533,
+        372.537
+      ],
+      "year_ago": 372.5,
+      "lat": 45.605448412,
+      "lng": 4.306255162,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Saint-André-le-Puy",
+      "libelle": "Piezometre - Sous Chemin (St-Andre-Le-Puy - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": null,
+      "dept": "42",
+      "code_bss": "07204X0105/F",
+      "current": 355.718,
+      "history": [
+        355.717,
+        355.686,
+        355.681,
+        355.71,
+        355.762,
+        355.783,
+        355.779,
+        355.763,
+        355.749,
+        355.735,
+        355.722,
+        355.709,
+        355.721,
+        355.718
+      ],
+      "year_ago": 355.9,
+      "lat": 45.647921327,
+      "lng": 4.246544955,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Cleppé",
+      "libelle": "Piezometre - Step (Cleppe - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": null,
+      "dept": "42",
+      "code_bss": "06967X0100/F",
+      "current": 323.649,
+      "history": [
+        323.578,
+        323.59,
+        323.594,
+        323.617,
+        323.636,
+        323.641,
+        323.641,
+        323.635,
+        323.636,
+        323.636,
+        323.635,
+        323.637,
+        323.646,
+        323.649
+      ],
+      "year_ago": 323.99,
+      "lat": 45.769951628,
+      "lng": 4.183823819,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Chalain-le-Comtal",
+      "libelle": "Forage - Parcelle Agricole (Chalain-Le-Comtal - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": 10.0,
+      "dept": "42",
+      "code_bss": "07203X0168/PZ",
+      "current": 338.862,
+      "history": [
+        338.955,
+        339.033,
+        338.975,
+        338.917,
+        338.895,
+        338.884,
+        338.894,
+        338.892,
+        338.888,
+        338.88,
+        338.875,
+        338.866,
+        338.875,
+        338.862
+      ],
+      "year_ago": 338.93,
+      "lat": 45.649419482,
+      "lng": 4.190529903,
+      "color": "#ef4444"
+    }
+  ],
   "air": [
     {
-      "zone": "Gumières",
+      "zone": "Le Cergne",
       "dept": "42",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -41505,90 +41622,18 @@
       }
     },
     {
-      "zone": "Grézolles",
+      "zone": "Unias",
       "dept": "42",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Grézieux-le-Fromental",
-      "dept": "42",
-      "date": "2026-11-29",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "La Gresle",
-      "dept": "42",
-      "date": "2026-11-29",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "O₃": {
           "indice": 1,
@@ -41613,9 +41658,9 @@
       }
     },
     {
-      "zone": "La Grand-Croix",
+      "zone": "Cellieu",
       "dept": "42",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "indice": 4,
       "label": "Mauvais",
       "color": "#ff5050",
@@ -41640,6 +41685,78 @@
           "indice": 4,
           "label": "Mauvais",
           "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vareilles",
+      "dept": "42",
+      "date": "2026-12-01",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Unieux",
+      "dept": "42",
+      "date": "2026-12-01",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,

@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "28/11/2026 à 18:55",
+  "updated": "29/11/2026 à 19:29",
   "score_eau": 98,
   "nb_communes": 514,
   "potable": [
@@ -35419,45 +35419,14 @@
   ],
   "nappes": [
     {
-      "nom": "Gresswiller",
-      "libelle": "Champ De Fractures De Saverne À Gresswiller (Pz1)",
-      "masse_eau": "Champ de fractures alsacien de Saverne",
-      "profondeur": 152.0,
-      "dept": "67",
-      "code_bss": "02713X0105/PZ1",
-      "current": 197.383,
-      "history": [
-        197.313,
-        197.391,
-        197.392,
-        197.346,
-        197.31,
-        197.385,
-        197.327,
-        197.376,
-        197.362,
-        197.378,
-        197.347,
-        197.353,
-        197.324,
-        197.383
-      ],
-      "year_ago": 197.9,
-      "lat": 48.520713416,
-      "lng": 7.415360799,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Haegen",
       "libelle": "Grès Vosgien À Haegen",
       "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
       "profondeur": 200.0,
       "dept": "67",
       "code_bss": "02332X0198/F3",
-      "current": 206.999,
+      "current": 207.076,
       "history": [
-        207.383,
-        207.41,
         207.433,
         207.345,
         207.371,
@@ -35469,19 +35438,122 @@
         207.375,
         206.904,
         207.039,
-        206.999
+        206.999,
+        207.221,
+        207.076
       ],
-      "year_ago": 207.18,
+      "year_ago": 207.24,
       "lat": 48.714388864,
       "lng": 7.311970754,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Gresswiller",
+      "libelle": "Champ De Fractures De Saverne À Gresswiller (Pz1)",
+      "masse_eau": "Champ de fractures alsacien de Saverne",
+      "profondeur": 152.0,
+      "dept": "67",
+      "code_bss": "02713X0105/PZ1",
+      "current": 197.278,
+      "history": [
+        197.392,
+        197.346,
+        197.31,
+        197.385,
+        197.327,
+        197.376,
+        197.362,
+        197.378,
+        197.347,
+        197.353,
+        197.324,
+        197.383,
+        197.295,
+        197.278
+      ],
+      "year_ago": 197.93,
+      "lat": 48.520713416,
+      "lng": 7.415360799,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Nothalten",
+      "zone": "Waldersbach",
       "dept": "67",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Waldhambach",
+      "dept": "67",
+      "date": "2026-11-30",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Waldolwisheim",
+      "dept": "67",
+      "date": "2026-11-30",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -35515,9 +35587,9 @@
       }
     },
     {
-      "zone": "Obenheim",
+      "zone": "Waltenheim-sur-Zorn",
       "dept": "67",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -35551,81 +35623,9 @@
       }
     },
     {
-      "zone": "Betschdorf",
+      "zone": "Wangen",
       "dept": "67",
-      "date": "2026-11-29",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#FF5050",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Oberbronn",
-      "dept": "67",
-      "date": "2026-11-29",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#FF5050",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Oberdorf-Spachbach",
-      "dept": "67",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
