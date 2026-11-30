@@ -3,7 +3,7 @@
   "nom": "Loire",
   "slug": "loire",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 96,
   "nb_communes": 326,
   "potable": [
@@ -41474,10 +41474,8 @@
       "profondeur": 15.5,
       "dept": "42",
       "code_bss": "07208X0197/F1C",
-      "current": 372.537,
+      "current": 372.53,
       "history": [
-        372.537,
-        372.51,
         372.525,
         372.538,
         372.568,
@@ -41489,7 +41487,9 @@
         372.529,
         372.525,
         372.533,
-        372.537
+        372.537,
+        372.539,
+        372.53
       ],
       "year_ago": 372.5,
       "lat": 45.605448412,
@@ -41503,10 +41503,8 @@
       "profondeur": null,
       "dept": "42",
       "code_bss": "07204X0105/F",
-      "current": 355.718,
+      "current": 355.702,
       "history": [
-        355.717,
-        355.686,
         355.681,
         355.71,
         355.762,
@@ -41518,9 +41516,11 @@
         355.722,
         355.709,
         355.721,
-        355.718
+        355.718,
+        355.715,
+        355.702
       ],
-      "year_ago": 355.9,
+      "year_ago": 355.89,
       "lat": 45.647921327,
       "lng": 4.246544955,
       "color": "#ef4444"
@@ -41532,10 +41532,8 @@
       "profondeur": null,
       "dept": "42",
       "code_bss": "06967X0100/F",
-      "current": 323.649,
+      "current": 323.646,
       "history": [
-        323.578,
-        323.59,
         323.594,
         323.617,
         323.636,
@@ -41547,9 +41545,11 @@
         323.635,
         323.637,
         323.646,
-        323.649
+        323.649,
+        323.644,
+        323.646
       ],
-      "year_ago": 323.99,
+      "year_ago": 324.0,
       "lat": 45.769951628,
       "lng": 4.183823819,
       "color": "#ef4444"
@@ -41561,10 +41561,8 @@
       "profondeur": 10.0,
       "dept": "42",
       "code_bss": "07203X0168/PZ",
-      "current": 338.862,
+      "current": 338.858,
       "history": [
-        338.955,
-        339.033,
         338.975,
         338.917,
         338.895,
@@ -41576,7 +41574,9 @@
         338.875,
         338.866,
         338.875,
-        338.862
+        338.862,
+        338.865,
+        338.858
       ],
       "year_ago": 338.93,
       "lat": 45.649419482,
@@ -41586,9 +41586,117 @@
   ],
   "air": [
     {
-      "zone": "Le Cergne",
+      "zone": "Urbise",
       "dept": "42",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#f0e641",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Usson-en-Forez",
+      "dept": "42",
+      "date": "2026-12-02",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50f0e6",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Valeille",
+      "dept": "42",
+      "date": "2026-12-02",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#f0e641",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Valfleury",
+      "dept": "42",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -41605,42 +41713,6 @@
           "color": "#10b981"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Unias",
-      "dept": "42",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
@@ -41658,48 +41730,12 @@
       }
     },
     {
-      "zone": "Cellieu",
+      "zone": "La Valla-sur-Rochefort",
       "dept": "42",
-      "date": "2026-12-01",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Vareilles",
-      "dept": "42",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
+      "date": "2026-12-02",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50f0e6",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
@@ -41718,45 +41754,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Unieux",
-      "dept": "42",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,

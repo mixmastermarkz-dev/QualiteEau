@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -66,7 +66,7 @@
       "nom": "AIGUES-VIVES",
       "dept": "09",
       "insee": "09002",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1443,7 +1443,7 @@
       "nom": "AUZAT",
       "dept": "09",
       "insee": "09030",
-      "restric": "Alerte renforcée",
+      "restric": "Crise",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux limites de qualité et non conforme aux références de qualité.",
       "parametres": {
@@ -4057,7 +4057,7 @@
       "nom": "CARLA-DE-ROQUEFORT",
       "dept": "09",
       "insee": "09080",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -6943,7 +6943,7 @@
       "nom": "ILHAT",
       "dept": "09",
       "insee": "09142",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -8181,7 +8181,7 @@
       "nom": "LIEURAC",
       "dept": "09",
       "insee": "09168",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -11330,7 +11330,7 @@
       "nom": "PRADETTES",
       "dept": "09",
       "insee": "09233",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -13597,7 +13597,7 @@
       "nom": "SAUTEL",
       "dept": "09",
       "insee": "09281",
-      "restric": "Crise",
+      "restric": "Alerte",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -38975,8 +38975,6 @@
       "code_bss": "10357X0021/F",
       "current": 240.516,
       "history": [
-        240.522,
-        240.521,
         240.52,
         240.519,
         240.519,
@@ -38987,6 +38985,8 @@
         240.52,
         240.519,
         240.518,
+        240.517,
+        240.516,
         240.517,
         240.516
       ],
@@ -39019,39 +39019,10 @@
         253.945,
         253.946
       ],
-      "year_ago": 254.33,
+      "year_ago": 254.32,
       "lat": 43.209411174,
       "lng": 1.692949596,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Balaguères",
-      "libelle": "Baget",
-      "masse_eau": "Terrains plissés du bassin versant de la Garonne - partie Es",
-      "profondeur": null,
-      "dept": "09",
-      "code_bss": "10734X0010/HY",
-      "current": 496.04,
-      "history": [
-        495.99,
-        496,
-        496.01,
-        496.02,
-        496.02,
-        496.03,
-        496.03,
-        496.03,
-        496.03,
-        496.03,
-        496.04,
-        496.04,
-        496.04,
-        496.04
-      ],
-      "year_ago": 496.02,
-      "lat": 42.955443654,
-      "lng": 1.030378406,
-      "color": "#3b82f6"
     },
     {
       "nom": "Verniolle",
@@ -39060,10 +39031,8 @@
       "profondeur": 11.0,
       "dept": "09",
       "code_bss": "10577X0159/F",
-      "current": 314.821,
+      "current": 314.815,
       "history": [
-        314.829,
-        314.828,
         314.827,
         314.825,
         314.825,
@@ -39075,12 +39044,43 @@
         314.832,
         314.829,
         314.826,
-        314.821
+        314.821,
+        314.816,
+        314.815
       ],
       "year_ago": 315.07,
       "lat": 43.081693662,
       "lng": 1.648900398,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Balaguères",
+      "libelle": "Baget",
+      "masse_eau": "Terrains plissés du bassin versant de la Garonne - partie Es",
+      "profondeur": null,
+      "dept": "09",
+      "code_bss": "10734X0010/HY",
+      "current": 496.05,
+      "history": [
+        496.03,
+        496.03,
+        496.04,
+        496.04,
+        496.04,
+        496.04,
+        496.04,
+        496.04,
+        496.05,
+        496.05,
+        496.05,
+        496.05,
+        496.05,
+        496.05
+      ],
+      "year_ago": 496.0,
+      "lat": 42.955443654,
+      "lng": 1.030378406,
+      "color": "#3b82f6"
     },
     {
       "nom": "Cazavet",
@@ -39089,34 +39089,34 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0011/HY",
-      "current": 440.487,
+      "current": 440.336,
       "history": [
-        440.355,
-        440.368,
-        440.379,
-        440.387,
-        440.396,
-        440.405,
-        440.413,
-        440.421,
         440.429,
         440.439,
         440.451,
         440.462,
         440.474,
-        440.487
+        440.487,
+        440.5,
+        440.516,
+        440.531,
+        440.54,
+        440.281,
+        440.284,
+        440.312,
+        440.336
       ],
-      "year_ago": 440.41,
+      "year_ago": 440.35,
       "lat": 42.990315316,
       "lng": 1.048876492,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     }
   ],
   "air": [
     {
       "zone": "Saint-Martin",
       "dept": "09",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -39152,7 +39152,7 @@
     {
       "zone": "Vieux-Habitants",
       "dept": "09",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -39188,7 +39188,7 @@
     {
       "zone": "Vieux-Fort",
       "dept": "09",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -39224,7 +39224,7 @@
     {
       "zone": "Trois-Rivières",
       "dept": "09",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -39260,7 +39260,7 @@
     {
       "zone": "Terre-de-Haut",
       "dept": "09",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -39298,10 +39298,10 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-11-30",
-      "indice_global": 1,
-      "label_global": "Très faible",
-      "color_global": "#10b981",
+      "date": "2026-12-01",
+      "indice_global": 2,
+      "label_global": "Faible",
+      "color_global": "#a3e635",
       "taxa": {
         "Graminées": {
           "indice": 0,
@@ -39314,9 +39314,9 @@
           "color": "#94a3b8"
         },
         "Cyprès": {
-          "indice": 1,
-          "label": "Très faible",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Faible",
+          "color": "#a3e635"
         },
         "Platane": {
           "indice": 0,
@@ -39324,9 +39324,9 @@
           "color": "#94a3b8"
         },
         "Ambroisie": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Frêne": {
           "indice": 1,
@@ -39339,9 +39339,9 @@
           "color": "#10b981"
         },
         "Urticacées": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Bouleau": {
           "indice": 0,

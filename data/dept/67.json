@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 98,
   "nb_communes": 514,
   "potable": [
@@ -35419,45 +35419,14 @@
   ],
   "nappes": [
     {
-      "nom": "Haegen",
-      "libelle": "Grès Vosgien À Haegen",
-      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
-      "profondeur": 200.0,
-      "dept": "67",
-      "code_bss": "02332X0198/F3",
-      "current": 207.076,
-      "history": [
-        207.433,
-        207.345,
-        207.371,
-        207.352,
-        207.381,
-        207.276,
-        207.376,
-        207.369,
-        207.375,
-        206.904,
-        207.039,
-        206.999,
-        207.221,
-        207.076
-      ],
-      "year_ago": 207.24,
-      "lat": 48.714388864,
-      "lng": 7.311970754,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Gresswiller",
       "libelle": "Champ De Fractures De Saverne À Gresswiller (Pz1)",
       "masse_eau": "Champ de fractures alsacien de Saverne",
       "profondeur": 152.0,
       "dept": "67",
       "code_bss": "02713X0105/PZ1",
-      "current": 197.278,
+      "current": 197.339,
       "history": [
-        197.392,
-        197.346,
         197.31,
         197.385,
         197.327,
@@ -35469,64 +35438,59 @@
         197.324,
         197.383,
         197.295,
-        197.278
+        197.278,
+        197.328,
+        197.339
       ],
-      "year_ago": 197.93,
+      "year_ago": 197.91,
       "lat": 48.520713416,
       "lng": 7.415360799,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Haegen",
+      "libelle": "Grès Vosgien À Haegen",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 200.0,
+      "dept": "67",
+      "code_bss": "02332X0198/F3",
+      "current": 207.027,
+      "history": [
+        207.371,
+        207.352,
+        207.381,
+        207.276,
+        207.376,
+        207.369,
+        207.375,
+        206.904,
+        207.039,
+        206.999,
+        207.221,
+        207.076,
+        207.258,
+        207.027
+      ],
+      "year_ago": 207.22,
+      "lat": 48.714388864,
+      "lng": 7.311970754,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Waldersbach",
+      "zone": "Plobsheim",
       "dept": "67",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "indice": 3,
       "label": "Dégradé",
       "color": "#F0E641",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Waldhambach",
-      "dept": "67",
-      "date": "2026-11-30",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#F0E641",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "O₃": {
           "indice": 1,
@@ -35551,9 +35515,45 @@
       }
     },
     {
-      "zone": "Waldolwisheim",
+      "zone": "Preuschdorf",
       "dept": "67",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Printzheim",
+      "dept": "67",
+      "date": "2026-12-01",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -35587,12 +35587,12 @@
       }
     },
     {
-      "zone": "Waltenheim-sur-Zorn",
+      "zone": "Puberg",
       "dept": "67",
-      "date": "2026-11-30",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#FF5050",
+      "date": "2026-12-01",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -35611,9 +35611,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -35623,18 +35623,18 @@
       }
     },
     {
-      "zone": "Wangen",
+      "zone": "Quatzenheim",
       "dept": "67",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,

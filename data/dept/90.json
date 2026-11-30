@@ -3,7 +3,7 @@
   "nom": "Territoire de Belfort",
   "slug": "territoire-de-belfort",
   "region": "Bourgogne-Franche-Comté",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 98,
   "nb_communes": 100,
   "potable": [
@@ -23346,10 +23346,8 @@
       "profondeur": null,
       "dept": "90",
       "code_bss": "04434X0089/P",
-      "current": 383.441,
+      "current": 383.439,
       "history": [
-        383.479,
-        383.474,
         383.48,
         383.475,
         383.469,
@@ -23361,12 +23359,14 @@
         383.447,
         383.445,
         383.443,
-        383.441
+        383.441,
+        383.44,
+        383.439
       ],
       "year_ago": 383.44,
       "lat": 47.675931312,
       "lng": 6.836792836,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     },
     {
       "nom": "Florimont",
@@ -23375,10 +23375,8 @@
       "profondeur": 34.0,
       "dept": "90",
       "code_bss": "04447X0028/S",
-      "current": 380.328,
+      "current": 380.325,
       "history": [
-        380.335,
-        380.329,
         380.33,
         380.334,
         380.341,
@@ -23390,9 +23388,11 @@
         380.322,
         380.323,
         380.326,
-        380.328
+        380.328,
+        380.324,
+        380.325
       ],
-      "year_ago": 380.37,
+      "year_ago": 380.36,
       "lat": 47.542387181,
       "lng": 7.055132727,
       "color": "#ef4444"
@@ -23400,84 +23400,12 @@
   ],
   "air": [
     {
-      "zone": "Trétudans",
-      "dept": "90",
-      "date": "2026-12-01",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "ATMO Bourgogne-Franche-Comté",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Châtenois-les-Forges",
-      "dept": "90",
-      "date": "2026-12-01",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "ATMO Bourgogne-Franche-Comté",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
       "zone": "Vézelois",
       "dept": "90",
-      "date": "2026-12-01",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
       "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
@@ -23496,9 +23424,45 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vétrigne",
+      "dept": "90",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -23510,16 +23474,16 @@
     {
       "zone": "Vellescot",
       "dept": "90",
-      "date": "2026-12-01",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
       "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -23532,9 +23496,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -23546,10 +23510,46 @@
     {
       "zone": "Vauthiermont",
       "dept": "90",
-      "date": "2026-12-01",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Valdoie",
+      "dept": "90",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
       "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
@@ -23568,9 +23568,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,

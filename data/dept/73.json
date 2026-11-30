@@ -3,7 +3,7 @@
   "nom": "Savoie",
   "slug": "savoie",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 99,
   "nb_communes": 274,
   "potable": [
@@ -27950,10 +27950,8 @@
       "profondeur": 8.37,
       "dept": "73",
       "code_bss": "07266X0052/PS4",
-      "current": 294.088,
+      "current": 294.046,
       "history": [
-        293.763,
-        294.135,
         294.307,
         294.317,
         294.302,
@@ -27965,9 +27963,11 @@
         294.148,
         294.129,
         294.109,
-        294.088
+        294.088,
+        294.067,
+        294.046
       ],
-      "year_ago": 294.05,
+      "year_ago": 293.99,
       "lat": 45.566444711,
       "lng": 6.245431548,
       "color": "#3b82f6"
@@ -27979,10 +27979,8 @@
       "profondeur": 16.0,
       "dept": "73",
       "code_bss": "07256X0095/CHAMBE",
-      "current": 265.634,
+      "current": 265.48,
       "history": [
-        265.521,
-        265.934,
         265.869,
         265.762,
         265.636,
@@ -27994,9 +27992,11 @@
         265.6,
         265.645,
         265.602,
-        265.634
+        265.634,
+        265.514,
+        265.48
       ],
-      "year_ago": 265.41,
+      "year_ago": 265.35,
       "lat": 45.56905872,
       "lng": 5.915799718,
       "color": "#3b82f6"
@@ -28008,10 +28008,8 @@
       "profondeur": 28.0,
       "dept": "73",
       "code_bss": "07494X0026/CRUET",
-      "current": 269.888,
+      "current": 269.791,
       "history": [
-        270.147,
-        271.039,
         270.856,
         270.699,
         270.485,
@@ -28023,9 +28021,11 @@
         270.128,
         270.068,
         269.948,
-        269.888
+        269.888,
+        269.815,
+        269.791
       ],
-      "year_ago": 269.97,
+      "year_ago": 269.85,
       "lat": 45.522193195,
       "lng": 6.104556772,
       "color": "#ef4444"
@@ -28033,12 +28033,12 @@
   ],
   "air": [
     {
-      "zone": "Les Chapelles",
+      "zone": "Cléry",
       "dept": "73",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
@@ -28052,50 +28052,14 @@
           "color": "#eab308"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "les Avanchers",
-      "dept": "73",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -28107,7 +28071,7 @@
     {
       "zone": "Avressieux",
       "dept": "73",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 3,
       "label": "Dégradé",
       "color": "#f0e641",
@@ -28141,9 +28105,9 @@
       }
     },
     {
-      "zone": "Arith",
+      "zone": "La Chapelle-Saint-Martin",
       "dept": "73",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -28155,9 +28119,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 2,
@@ -28177,9 +28141,9 @@
       }
     },
     {
-      "zone": "Arvillard",
+      "zone": "Avrieux",
       "dept": "73",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -28199,6 +28163,42 @@
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Arvillard",
+      "dept": "73",
+      "date": "2026-12-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 2,

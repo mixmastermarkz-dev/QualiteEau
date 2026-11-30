@@ -3,7 +3,7 @@
   "nom": "Ardèche",
   "slug": "ardeche",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "29/11/2026 à 19:29",
+  "updated": "01/12/2026 à 00:05",
   "score_eau": 97,
   "nb_communes": 337,
   "potable": [
@@ -29218,10 +29218,8 @@
       "profondeur": 160.0,
       "dept": "07",
       "code_bss": "BSS003GPIS/X",
-      "current": 245.291,
+      "current": 245.208,
       "history": [
-        245.227,
-        245.152,
         245.136,
         245.147,
         245.159,
@@ -29233,9 +29231,11 @@
         245.375,
         245.346,
         245.324,
-        245.291
+        245.291,
+        245.246,
+        245.208
       ],
-      "year_ago": 243.88,
+      "year_ago": 243.81,
       "lat": 44.46354371,
       "lng": 4.214386619,
       "color": "#3b82f6"
@@ -29247,10 +29247,8 @@
       "profondeur": 104.0,
       "dept": "07",
       "code_bss": "08651X0038/0038",
-      "current": 297.578,
+      "current": 297.641,
       "history": [
-        297.339,
-        297.315,
         297.323,
         297.377,
         297.431,
@@ -29262,9 +29260,11 @@
         297.536,
         297.539,
         297.551,
-        297.578
+        297.578,
+        297.616,
+        297.641
       ],
-      "year_ago": 294.56,
+      "year_ago": 294.49,
       "lat": 44.619744152,
       "lng": 4.39032624,
       "color": "#3b82f6"
@@ -29293,7 +29293,7 @@
         442.06,
         442.06
       ],
-      "year_ago": 441.78,
+      "year_ago": 441.81,
       "lat": 44.733838457,
       "lng": 4.561214887,
       "color": "#3b82f6"
@@ -29301,33 +29301,33 @@
   ],
   "air": [
     {
-      "zone": "Les Chapelles",
+      "zone": "Fleurville",
       "dept": "07",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -29337,33 +29337,33 @@
       }
     },
     {
-      "zone": "les Avanchers",
+      "zone": "Virey-le-Grand",
       "dept": "07",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -29373,18 +29373,18 @@
       }
     },
     {
-      "zone": "Avressieux",
+      "zone": "Viré",
       "dept": "07",
-      "date": "2026-12-01",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -29397,9 +29397,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -29409,23 +29409,23 @@
       }
     },
     {
-      "zone": "Arith",
+      "zone": "Vinzelles",
       "dept": "07",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 2,
@@ -29433,9 +29433,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -29445,13 +29445,13 @@
       }
     },
     {
-      "zone": "Arvillard",
+      "zone": "Vincelles",
       "dept": "07",
-      "date": "2026-12-01",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-02",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "ATMO Bourgogne-Franche-Comté",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29459,19 +29459,19 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
