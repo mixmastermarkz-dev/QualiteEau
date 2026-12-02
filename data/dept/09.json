@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "01/12/2026 à 00:05",
+  "updated": "02/12/2026 à 08:31",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -3579,7 +3579,7 @@
       "nom": "CALMONT",
       "dept": "09",
       "insee": "31100",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -3916,7 +3916,7 @@
       "nom": "CARBONNE",
       "dept": "09",
       "insee": "31107",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -6778,7 +6778,7 @@
       "nom": "HERRAN",
       "dept": "09",
       "insee": "31236",
-      "restric": "Crise",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -38967,18 +38967,43 @@
   ],
   "nappes": [
     {
+      "nom": "Mazères",
+      "libelle": "Solferino",
+      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
+      "profondeur": 5.72,
+      "dept": "09",
+      "code_bss": "10357X0213/F",
+      "current": 253.94,
+      "history": [
+        253.943,
+        253.942,
+        253.942,
+        253.942,
+        253.942,
+        253.944,
+        253.945,
+        253.946,
+        253.946,
+        253.944,
+        253.943,
+        253.943,
+        253.942,
+        253.94
+      ],
+      "year_ago": 254.33,
+      "lat": 43.209411174,
+      "lng": 1.692949596,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Montaut",
       "libelle": "Montaut",
       "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
       "profondeur": 8.5,
       "dept": "09",
       "code_bss": "10357X0021/F",
-      "current": 240.516,
+      "current": 240.515,
       "history": [
-        240.52,
-        240.519,
-        240.519,
-        240.519,
         240.519,
         240.518,
         240.52,
@@ -38988,40 +39013,15 @@
         240.517,
         240.516,
         240.517,
-        240.516
+        240.516,
+        240.516,
+        240.516,
+        240.515,
+        240.515
       ],
       "year_ago": 240.6,
       "lat": 43.225456979,
       "lng": 1.62794485,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Mazères",
-      "libelle": "Solferino",
-      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
-      "profondeur": 5.72,
-      "dept": "09",
-      "code_bss": "10357X0213/F",
-      "current": 253.946,
-      "history": [
-        253.935,
-        253.932,
-        253.931,
-        253.933,
-        253.937,
-        253.94,
-        253.943,
-        253.942,
-        253.942,
-        253.942,
-        253.942,
-        253.944,
-        253.945,
-        253.946
-      ],
-      "year_ago": 254.32,
-      "lat": 43.209411174,
-      "lng": 1.692949596,
       "color": "#ef4444"
     },
     {
@@ -39031,12 +39031,8 @@
       "profondeur": 11.0,
       "dept": "09",
       "code_bss": "10577X0159/F",
-      "current": 314.815,
+      "current": 314.808,
       "history": [
-        314.827,
-        314.825,
-        314.825,
-        314.823,
         314.821,
         314.819,
         314.817,
@@ -39046,7 +39042,11 @@
         314.826,
         314.821,
         314.816,
-        314.815
+        314.815,
+        314.813,
+        314.812,
+        314.81,
+        314.808
       ],
       "year_ago": 315.07,
       "lat": 43.081693662,
@@ -39060,24 +39060,24 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0010/HY",
-      "current": 496.05,
+      "current": 496.04,
       "history": [
-        496.03,
-        496.03,
-        496.04,
-        496.04,
-        496.04,
-        496.04,
-        496.04,
-        496.04,
         496.05,
         496.05,
         496.05,
         496.05,
         496.05,
-        496.05
+        496.05,
+        496.05,
+        496.05,
+        496.04,
+        496.04,
+        496.04,
+        496.04,
+        496.04,
+        496.04
       ],
-      "year_ago": 496.0,
+      "year_ago": 496.02,
       "lat": 42.955443654,
       "lng": 1.030378406,
       "color": "#3b82f6"
@@ -39089,74 +39089,38 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0011/HY",
-      "current": 440.336,
+      "current": 440.422,
       "history": [
-        440.429,
-        440.439,
-        440.451,
-        440.462,
-        440.474,
-        440.487,
-        440.5,
-        440.516,
         440.531,
         440.54,
         440.281,
         440.284,
         440.312,
-        440.336
+        440.336,
+        440.351,
+        440.366,
+        440.379,
+        440.39,
+        440.398,
+        440.406,
+        440.414,
+        440.422
       ],
-      "year_ago": 440.35,
+      "year_ago": 440.39,
       "lat": 42.990315316,
       "lng": 1.048876492,
-      "color": "#ef4444"
+      "color": "#3b82f6"
     }
   ],
   "air": [
     {
-      "zone": "Saint-Martin",
+      "zone": "TSINGONI",
       "dept": "09",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "O₃": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM10": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM2.5": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Vieux-Habitants",
-      "dept": "09",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39164,14 +39128,14 @@
           "color": "#10b981"
         },
         "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "PM2.5": {
           "indice": 1,
@@ -39186,13 +39150,13 @@
       }
     },
     {
-      "zone": "Vieux-Fort",
+      "zone": "SADA",
       "dept": "09",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39200,14 +39164,14 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 1,
@@ -39222,13 +39186,13 @@
       }
     },
     {
-      "zone": "Trois-Rivières",
+      "zone": "PAMANDZI",
       "dept": "09",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39236,14 +39200,14 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 1,
@@ -39258,13 +39222,13 @@
       }
     },
     {
-      "zone": "Terre-de-Haut",
+      "zone": "OUANGANI",
       "dept": "09",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39272,14 +39236,50 @@
           "color": "#10b981"
         },
         "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
         },
-        "PM10": {
+        "PM2.5": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "M TSANGAMOUJI",
+      "dept": "09",
+      "date": "2026-12-03",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Hawa Mayotte",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 1,
@@ -39298,10 +39298,10 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-12-01",
-      "indice_global": 2,
-      "label_global": "Faible",
-      "color_global": "#a3e635",
+      "date": "2026-12-02",
+      "indice_global": 1,
+      "label_global": "Très faible",
+      "color_global": "#10b981",
       "taxa": {
         "Graminées": {
           "indice": 0,
@@ -39314,9 +39314,9 @@
           "color": "#94a3b8"
         },
         "Cyprès": {
-          "indice": 2,
-          "label": "Faible",
-          "color": "#a3e635"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Platane": {
           "indice": 0,
@@ -39339,9 +39339,9 @@
           "color": "#10b981"
         },
         "Urticacées": {
-          "indice": 1,
-          "label": "Très faible",
-          "color": "#10b981"
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
         },
         "Bouleau": {
           "indice": 0,

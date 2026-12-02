@@ -3,7 +3,7 @@
   "nom": "Charente-Maritime",
   "slug": "charente-maritime",
   "region": "Nouvelle-Aquitaine",
-  "updated": "01/12/2026 à 00:05",
+  "updated": "02/12/2026 à 08:31",
   "score_eau": 92,
   "nb_communes": 464,
   "potable": [
@@ -16600,7 +16600,7 @@
       "nom": "SAINT-FRAIGNE",
       "dept": "17",
       "insee": "16317",
-      "restric": "Crise",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -80092,47 +80092,14 @@
   ],
   "nappes": [
     {
-      "nom": "Salles-sur-Mer",
-      "libelle": "Salles",
-      "masse_eau": "Calcaires du Jurassique supérieur des bassins versants de la",
-      "profondeur": 26.5,
-      "dept": "17",
-      "code_bss": "06345X0027/F2",
-      "current": 1.136,
-      "history": [
-        0.986,
-        1.036,
-        1.044,
-        1.054,
-        1.06,
-        1.096,
-        0.726,
-        1.107,
-        1.098,
-        1.098,
-        0.732,
-        1.131,
-        1.127,
-        1.136
-      ],
-      "year_ago": 0.91,
-      "lat": 46.104539451,
-      "lng": -1.055141568,
-      "color": "#3b82f6"
-    },
-    {
       "nom": "Saint-Martin-de-Juillers",
       "libelle": "Juillers",
       "masse_eau": "Calcaires du Jurassique supérieur du bassin versant de l'Ant",
       "profondeur": 50.0,
       "dept": "17",
       "code_bss": "06605X0004/F3",
-      "current": 53.229,
+      "current": 53.071,
       "history": [
-        51.833,
-        52.312,
-        52.739,
-        53,
         53.165,
         53.253,
         53.278,
@@ -80142,11 +80109,44 @@
         53.248,
         53.255,
         53.248,
-        53.229
+        53.229,
+        53.206,
+        53.171,
+        53.124,
+        53.071
       ],
-      "year_ago": 58.71,
+      "year_ago": 58.93,
       "lat": 45.927252376,
       "lng": -0.354638353,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Salles-sur-Mer",
+      "libelle": "Salles",
+      "masse_eau": "Calcaires du Jurassique supérieur des bassins versants de la",
+      "profondeur": 26.5,
+      "dept": "17",
+      "code_bss": "06345X0027/F2",
+      "current": 0.776,
+      "history": [
+        1.06,
+        1.096,
+        0.726,
+        1.107,
+        1.098,
+        1.098,
+        0.732,
+        1.131,
+        1.127,
+        1.136,
+        1.134,
+        0.769,
+        1.135,
+        0.776
+      ],
+      "year_ago": 0.9,
+      "lat": 46.104539451,
+      "lng": -1.055141568,
       "color": "#ef4444"
     },
     {
@@ -80156,12 +80156,8 @@
       "profondeur": null,
       "dept": "17",
       "code_bss": "06334X0023/F",
-      "current": 13.923,
+      "current": 13.628,
       "history": [
-        13.664,
-        13.766,
-        13.725,
-        13.613,
         13.502,
         13.705,
         14.308,
@@ -80171,9 +80167,13 @@
         14.302,
         14.173,
         14.034,
-        13.923
+        13.923,
+        13.832,
+        13.76,
+        13.69,
+        13.628
       ],
-      "year_ago": 16.62,
+      "year_ago": 16.64,
       "lat": 46.223084674,
       "lng": -1.129944483,
       "color": "#ef4444"
@@ -80185,12 +80185,8 @@
       "profondeur": 240.0,
       "dept": "17",
       "code_bss": "06607X0024/F",
-      "current": 94.197,
+      "current": 94.233,
       "history": [
-        92.124,
-        92.488,
-        92.82,
-        93.084,
         93.302,
         93.46,
         93.597,
@@ -80200,9 +80196,13 @@
         94.046,
         94.116,
         94.162,
-        94.197
+        94.197,
+        94.221,
+        94.236,
+        94.237,
+        94.233
       ],
-      "year_ago": 98.84,
+      "year_ago": 98.94,
       "lat": 45.981424584,
       "lng": -0.153932963,
       "color": "#ef4444"
@@ -80214,12 +80214,8 @@
       "profondeur": 103.0,
       "dept": "17",
       "code_bss": "06813X0035/F",
-      "current": 2.769,
+      "current": 2.886,
       "history": [
-        3.656,
-        3.659,
-        3.66,
-        3.66,
         3.657,
         3.655,
         3.582,
@@ -80229,11 +80225,44 @@
         2.88,
         2.867,
         2.78,
-        2.769
+        2.769,
+        2.804,
+        2.809,
+        2.878,
+        2.886
       ],
-      "year_ago": 3.65,
+      "year_ago": 3.66,
       "lat": 45.861248816,
       "lng": -1.204659732,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Césaire",
+      "libelle": "Cesaire",
+      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
+      "profondeur": 115.0,
+      "dept": "17",
+      "code_bss": "06837X0017/F",
+      "current": 20.715,
+      "history": [
+        20.806,
+        20.692,
+        19.959,
+        20.351,
+        20.493,
+        20.568,
+        20.581,
+        20.549,
+        20.699,
+        20.624,
+        20.685,
+        20.726,
+        20.685,
+        20.715
+      ],
+      "year_ago": 27.72,
+      "lat": 45.75864571,
+      "lng": -0.502516829,
       "color": "#ef4444"
     },
     {
@@ -80243,12 +80272,8 @@
       "profondeur": 28.0,
       "dept": "17",
       "code_bss": "06823X0100/PIEZO",
-      "current": 9.43,
+      "current": 9.362,
       "history": [
-        9.642,
-        9.659,
-        9.681,
-        9.669,
         9.644,
         9.618,
         9.601,
@@ -80258,9 +80283,13 @@
         9.519,
         9.5,
         9.456,
-        9.43
+        9.43,
+        9.418,
+        9.411,
+        9.388,
+        9.362
       ],
-      "year_ago": 10.24,
+      "year_ago": 10.25,
       "lat": 45.847918673,
       "lng": -0.879104448,
       "color": "#ef4444"
@@ -80272,12 +80301,8 @@
       "profondeur": 10.0,
       "dept": "17",
       "code_bss": "06331X0010/S",
-      "current": 1.231,
+      "current": 1.18,
       "history": [
-        1.362,
-        1.349,
-        1.337,
-        1.321,
         1.302,
         1.283,
         1.267,
@@ -80287,98 +80312,15 @@
         1.244,
         1.241,
         1.238,
-        1.231
+        1.231,
+        1.226,
+        1.212,
+        1.199,
+        1.18
       ],
-      "year_ago": 1.5,
+      "year_ago": 1.48,
       "lat": 46.221612021,
       "lng": -1.432316178,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Courçon",
-      "libelle": "Courcon",
-      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
-      "profondeur": 19.4,
-      "dept": "17",
-      "code_bss": "06344X0040/S",
-      "current": 8.598,
-      "history": [
-        8.566,
-        8.568,
-        8.571,
-        8.571,
-        8.574,
-        8.575,
-        8.578,
-        8.579,
-        8.581,
-        8.586,
-        8.588,
-        8.594,
-        8.597,
-        8.598
-      ],
-      "year_ago": 14.19,
-      "lat": 46.236770942,
-      "lng": -0.798082713,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "La Villedieu",
-      "libelle": "Poimier",
-      "masse_eau": "Calcaires du Jurassique supérieur du bassin versant de la Bo",
-      "profondeur": 40.0,
-      "dept": "17",
-      "code_bss": "06601X0012/S",
-      "current": 56.594,
-      "history": [
-        56.348,
-        56.418,
-        56.47,
-        56.51,
-        56.542,
-        56.56,
-        56.582,
-        56.61,
-        56.625,
-        56.631,
-        56.63,
-        56.622,
-        56.608,
-        56.594
-      ],
-      "year_ago": 57.86,
-      "lat": 46.068881395,
-      "lng": -0.344149749,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Georges-du-Bois",
-      "libelle": "Stgeorge",
-      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
-      "profondeur": 19.5,
-      "dept": "17",
-      "code_bss": "06344X0042/S",
-      "current": 22.259,
-      "history": [
-        20.81,
-        20.983,
-        21.147,
-        21.29,
-        21.408,
-        21.523,
-        21.664,
-        21.792,
-        21.901,
-        21.993,
-        22.083,
-        22.154,
-        22.205,
-        22.259
-      ],
-      "year_ago": 24.74,
-      "lat": 46.176083123,
-      "lng": -0.760507583,
       "color": "#ef4444"
     },
     {
@@ -80388,12 +80330,8 @@
       "profondeur": 40.0,
       "dept": "17",
       "code_bss": "06357X0062/S",
-      "current": 45.855,
+      "current": 44.753,
       "history": [
-        48.628,
-        48.908,
-        48.89,
-        48.618,
         48.265,
         47.86,
         47.508,
@@ -80403,11 +80341,44 @@
         46.633,
         46.388,
         46.125,
-        45.855
+        45.855,
+        45.605,
+        45.313,
+        45.025,
+        44.753
       ],
-      "year_ago": 48.67,
+      "year_ago": 48.7,
       "lat": 46.087669001,
       "lng": -0.474064883,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Georges-du-Bois",
+      "libelle": "Stgeorge",
+      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
+      "profondeur": 19.5,
+      "dept": "17",
+      "code_bss": "06344X0042/S",
+      "current": 22.438,
+      "history": [
+        21.408,
+        21.523,
+        21.664,
+        21.792,
+        21.901,
+        21.993,
+        22.083,
+        22.154,
+        22.205,
+        22.259,
+        22.308,
+        22.362,
+        22.401,
+        22.438
+      ],
+      "year_ago": 24.69,
+      "lat": 46.176083123,
+      "lng": -0.760507583,
       "color": "#ef4444"
     },
     {
@@ -80417,12 +80388,8 @@
       "profondeur": 101.0,
       "dept": "17",
       "code_bss": "06822X0013/S",
-      "current": 4.538,
+      "current": 4.525,
       "history": [
-        4.66,
-        4.643,
-        4.648,
-        4.644,
         4.636,
         4.612,
         4.596,
@@ -80432,69 +80399,44 @@
         4.567,
         4.562,
         4.554,
-        4.538
+        4.538,
+        4.536,
+        4.535,
+        4.533,
+        4.525
       ],
-      "year_ago": 6.79,
+      "year_ago": 6.95,
       "lat": 45.880617058,
       "lng": -0.972404224,
       "color": "#ef4444"
     },
     {
-      "nom": "Saint-Césaire",
-      "libelle": "Cesaire",
-      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
-      "profondeur": 115.0,
-      "dept": "17",
-      "code_bss": "06837X0017/F",
-      "current": 20.624,
-      "history": [
-        20.673,
-        20.679,
-        20.532,
-        20.638,
-        20.806,
-        20.692,
-        19.959,
-        20.351,
-        20.493,
-        20.568,
-        20.581,
-        20.549,
-        20.699,
-        20.624
-      ],
-      "year_ago": 27.61,
-      "lat": 45.75864571,
-      "lng": -0.502516829,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Salignac-sur-Charente",
-      "libelle": "Salignac",
+      "nom": "Biron",
+      "libelle": "Biron",
       "masse_eau": "Multicouches calcaire captif du Turonien-Coniacien-Santonien",
-      "profondeur": 140.0,
+      "profondeur": 200.0,
       "dept": "17",
-      "code_bss": "07074X0014/S",
-      "current": 3.679,
+      "code_bss": "07077X0023/S",
+      "current": 11.25,
       "history": [
-        3.491,
-        3.525,
-        3.556,
-        3.582,
-        3.615,
-        3.614,
-        3.63,
-        3.624,
-        3.646,
-        3.648,
-        3.671,
-        3.662,
-        3.69,
-        3.679
+        11.11,
+        11.14,
+        11.19,
+        11.23,
+        11.25,
+        11.26,
+        11.29,
+        11.27,
+        11.27,
+        11.26,
+        11.27,
+        11.26,
+        11.26,
+        11.25
       ],
-      "year_ago": 4.7,
-      "lat": 45.669210008,
-      "lng": -0.439482755,
+      "year_ago": 14.7,
+      "lat": 45.570215145,
+      "lng": -0.481540407,
       "color": "#ef4444"
     },
     {
@@ -80504,12 +80446,8 @@
       "profondeur": 126.0,
       "dept": "17",
       "code_bss": "06828X0024/S",
-      "current": 20.888,
+      "current": 20.876,
       "history": [
-        20.575,
-        20.635,
-        20.601,
-        20.63,
         20.576,
         21.041,
         21.227,
@@ -80519,9 +80457,13 @@
         20.865,
         20.978,
         20.821,
-        20.888
+        20.888,
+        20.879,
+        20.936,
+        20.848,
+        20.876
       ],
-      "year_ago": 21.19,
+      "year_ago": 21.24,
       "lat": 45.722883996,
       "lng": -0.755265598,
       "color": "#ef4444"
@@ -80533,12 +80475,8 @@
       "profondeur": 70.0,
       "dept": "17",
       "code_bss": "07312X0034/S",
-      "current": 28.084,
+      "current": 28.081,
       "history": [
-        28.133,
-        28.156,
-        28.184,
-        28.176,
         28.156,
         28.129,
         28.118,
@@ -80548,11 +80486,102 @@
         28.111,
         28.105,
         28.088,
-        28.084
+        28.084,
+        28.093,
+        28.094,
+        28.086,
+        28.081
       ],
-      "year_ago": 29.1,
+      "year_ago": 29.11,
       "lat": 45.508010166,
       "lng": -0.599015361,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Courçon",
+      "libelle": "Courcon",
+      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
+      "profondeur": 19.4,
+      "dept": "17",
+      "code_bss": "06344X0040/S",
+      "current": 8.619,
+      "history": [
+        8.574,
+        8.575,
+        8.578,
+        8.579,
+        8.581,
+        8.586,
+        8.588,
+        8.594,
+        8.597,
+        8.598,
+        8.606,
+        8.611,
+        8.615,
+        8.619
+      ],
+      "year_ago": 14.25,
+      "lat": 46.236770942,
+      "lng": -0.798082713,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Salignac-sur-Charente",
+      "libelle": "Salignac",
+      "masse_eau": "Multicouches calcaire captif du Turonien-Coniacien-Santonien",
+      "profondeur": 140.0,
+      "dept": "17",
+      "code_bss": "07074X0014/S",
+      "current": 3.713,
+      "history": [
+        3.63,
+        3.624,
+        3.646,
+        3.648,
+        3.671,
+        3.662,
+        3.69,
+        3.679,
+        3.685,
+        3.682,
+        3.706,
+        3.709,
+        3.717,
+        3.713
+      ],
+      "year_ago": 4.7,
+      "lat": 45.669210008,
+      "lng": -0.439482755,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "La Villedieu",
+      "libelle": "Poimier",
+      "masse_eau": "Calcaires du Jurassique supérieur du bassin versant de la Bo",
+      "profondeur": 40.0,
+      "dept": "17",
+      "code_bss": "06601X0012/S",
+      "current": 56.533,
+      "history": [
+        56.542,
+        56.56,
+        56.582,
+        56.61,
+        56.625,
+        56.631,
+        56.63,
+        56.622,
+        56.608,
+        56.594,
+        56.583,
+        56.569,
+        56.553,
+        56.533
+      ],
+      "year_ago": 57.85,
+      "lat": 46.068881395,
+      "lng": -0.344149749,
       "color": "#ef4444"
     },
     {
@@ -80564,10 +80593,6 @@
       "code_bss": "07803X0505/S",
       "current": 18.169,
       "history": [
-        18.313,
-        18.329,
-        18.337,
-        18.305,
         18.291,
         18.262,
         18.251,
@@ -80577,48 +80602,59 @@
         18.203,
         18.189,
         18.174,
+        18.169,
+        18.181,
+        18.183,
+        18.175,
         18.169
       ],
       "year_ago": 18.16,
       "lat": 45.123837453,
       "lng": -0.161448284,
       "color": "#3b82f6"
-    },
-    {
-      "nom": "Biron",
-      "libelle": "Biron",
-      "masse_eau": "Multicouches calcaire captif du Turonien-Coniacien-Santonien",
-      "profondeur": 200.0,
-      "dept": "17",
-      "code_bss": "07077X0023/S",
-      "current": 11.26,
-      "history": [
-        10.9,
-        11,
-        11.06,
-        11.09,
-        11.11,
-        11.14,
-        11.19,
-        11.23,
-        11.25,
-        11.26,
-        11.29,
-        11.27,
-        11.27,
-        11.26
-      ],
-      "year_ago": 14.73,
-      "lat": 45.570215145,
-      "lng": -0.481540407,
-      "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Semoussac",
+      "zone": "La Couarde-sur-Mer",
       "dept": "17",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Nouvelle-Aquitaine",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "L'Houmeau",
+      "dept": "17",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -80652,9 +80688,81 @@
       }
     },
     {
-      "zone": "Chaunac",
+      "zone": "Saint-Maigrin",
       "dept": "17",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Nouvelle-Aquitaine",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "La Jarrie-Audouin",
+      "dept": "17",
+      "date": "2026-12-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Nouvelle-Aquitaine",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "La Laigne",
+      "dept": "17",
+      "date": "2026-12-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -80679,114 +80787,6 @@
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Néré",
-      "dept": "17",
-      "date": "2026-12-01",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "Atmo Nouvelle-Aquitaine",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Bazauges",
-      "dept": "17",
-      "date": "2026-12-01",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "Atmo Nouvelle-Aquitaine",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Poursay-Garnaud",
-      "dept": "17",
-      "date": "2026-12-01",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "Atmo Nouvelle-Aquitaine",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
