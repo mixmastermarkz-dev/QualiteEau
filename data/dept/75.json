@@ -3,7 +3,7 @@
   "nom": "Paris",
   "slug": "paris",
   "region": "Île-de-France",
-  "updated": "02/12/2026 à 08:31",
+  "updated": "03/12/2026 à 13:15",
   "score_eau": 91,
   "nb_communes": 3,
   "potable": [
@@ -187,16 +187,37 @@
       "lon": 2.381542365,
       "nom_cours_eau": "LA SEINE",
       "parametres": {
-        "Nitrates": {
-          "valeur": 13.1,
-          "unite": "mg/L",
-          "color": "#f59e0b",
-          "date": "2026-08-14",
-          "realtime": false
-        },
         "pH": {
           "valeur": 8.1,
           "unite": "pH",
+          "color": "#10b981",
+          "date": "2026-08-14",
+          "realtime": false
+        },
+        "O2 saturation": {
+          "valeur": 101.2,
+          "unite": "%",
+          "color": "#10b981",
+          "date": "2026-08-14",
+          "realtime": false
+        },
+        "Phosphore": {
+          "valeur": 0.141,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-08-14",
+          "realtime": false
+        },
+        "Temp. eau": {
+          "valeur": 25.7,
+          "unite": "°C",
+          "color": "#ef4444",
+          "date": "2026-08-14",
+          "realtime": false
+        },
+        "Conductivité": {
+          "valeur": 8.3,
+          "unite": "µS/cm",
           "color": "#10b981",
           "date": "2026-08-14",
           "realtime": false
@@ -215,63 +236,15 @@
           "date": "2026-08-14",
           "realtime": false
         },
-        "Temp. eau": {
-          "valeur": 25.7,
-          "unite": "°C",
-          "color": "#ef4444",
-          "date": "2026-08-14",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 8.3,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2026-08-14",
-          "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 101.2,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2026-08-14",
-          "realtime": false
-        },
-        "Phosphore": {
-          "valeur": 0.141,
+        "Nitrates": {
+          "valeur": 13.1,
           "unite": "mg/L",
-          "color": "#10b981",
+          "color": "#f59e0b",
           "date": "2026-08-14",
           "realtime": false
         }
       },
       "historique": {
-        "Nitrates": [
-          {
-            "date": "2026-08-14",
-            "valeur": 13.1,
-            "color": "#f59e0b"
-          },
-          {
-            "date": "2026-06-17",
-            "valeur": 22.1,
-            "color": "#f59e0b"
-          },
-          {
-            "date": "2026-04-14",
-            "valeur": 28.0,
-            "color": "#ef4444"
-          },
-          {
-            "date": "2026-02-18",
-            "valeur": 19.0,
-            "color": "#f59e0b"
-          },
-          {
-            "date": "2025-12-15",
-            "valeur": 23.0,
-            "color": "#f59e0b"
-          }
-        ],
         "pH": [
           {
             "date": "2026-08-14",
@@ -296,6 +269,114 @@
           {
             "date": "2025-12-15",
             "valeur": 8.0,
+            "color": "#10b981"
+          }
+        ],
+        "O2 saturation": [
+          {
+            "date": "2026-08-14",
+            "valeur": 101.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-06-17",
+            "valeur": 99.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-04-14",
+            "valeur": 105.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-18",
+            "valeur": 93.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-15",
+            "valeur": 100.4,
+            "color": "#10b981"
+          }
+        ],
+        "Phosphore": [
+          {
+            "date": "2026-08-14",
+            "valeur": 0.141,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-06-17",
+            "valeur": 0.114,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-04-14",
+            "valeur": 0.069,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-18",
+            "valeur": 0.188,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-15",
+            "valeur": 0.106,
+            "color": "#10b981"
+          }
+        ],
+        "Temp. eau": [
+          {
+            "date": "2026-08-14",
+            "valeur": 25.7,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-06-17",
+            "valeur": 22.3,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-04-14",
+            "valeur": 14.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-18",
+            "valeur": 7.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-15",
+            "valeur": 10.1,
+            "color": "#10b981"
+          }
+        ],
+        "Conductivité": [
+          {
+            "date": "2026-08-14",
+            "valeur": 8.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-06-17",
+            "valeur": 8.6,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-04-14",
+            "valeur": 10.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-18",
+            "valeur": 11.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-15",
+            "valeur": 11.8,
             "color": "#10b981"
           }
         ],
@@ -353,112 +434,31 @@
             "color": "#ef4444"
           }
         ],
-        "Temp. eau": [
+        "Nitrates": [
           {
             "date": "2026-08-14",
-            "valeur": 25.7,
-            "color": "#ef4444"
+            "valeur": 13.1,
+            "color": "#f59e0b"
           },
           {
             "date": "2026-06-17",
-            "valeur": 22.3,
+            "valeur": 22.1,
             "color": "#f59e0b"
           },
           {
             "date": "2026-04-14",
-            "valeur": 14.3,
-            "color": "#10b981"
+            "valeur": 28.0,
+            "color": "#ef4444"
           },
           {
             "date": "2026-02-18",
-            "valeur": 7.4,
-            "color": "#10b981"
+            "valeur": 19.0,
+            "color": "#f59e0b"
           },
           {
             "date": "2025-12-15",
-            "valeur": 10.1,
-            "color": "#10b981"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2026-08-14",
-            "valeur": 8.3,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-06-17",
-            "valeur": 8.6,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-04-14",
-            "valeur": 10.8,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-02-18",
-            "valeur": 11.1,
-            "color": "#10b981"
-          },
-          {
-            "date": "2025-12-15",
-            "valeur": 11.8,
-            "color": "#10b981"
-          }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2026-08-14",
-            "valeur": 101.2,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-06-17",
-            "valeur": 99.2,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-04-14",
-            "valeur": 105.3,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-02-18",
-            "valeur": 93.1,
-            "color": "#10b981"
-          },
-          {
-            "date": "2025-12-15",
-            "valeur": 100.4,
-            "color": "#10b981"
-          }
-        ],
-        "Phosphore": [
-          {
-            "date": "2026-08-14",
-            "valeur": 0.141,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-06-17",
-            "valeur": 0.114,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-04-14",
-            "valeur": 0.069,
-            "color": "#10b981"
-          },
-          {
-            "date": "2026-02-18",
-            "valeur": 0.188,
-            "color": "#10b981"
-          },
-          {
-            "date": "2025-12-15",
-            "valeur": 0.106,
-            "color": "#10b981"
+            "valeur": 23.0,
+            "color": "#f59e0b"
           }
         ]
       },
@@ -470,18 +470,18 @@
   "nappes": [],
   "air": [
     {
-      "zone": "Paris 15e Arrondissement",
+      "zone": "Paris 9e Arrondissement",
       "dept": "75",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-04",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -489,86 +489,14 @@
           "color": "#10b981"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
         },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 18e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 20e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
@@ -580,16 +508,16 @@
     {
       "zone": "Paris 11e Arrondissement",
       "dept": "75",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-04",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -597,14 +525,50 @@
           "color": "#10b981"
         },
         "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Paris 10e Arrondissement",
+      "dept": "75",
+      "date": "2026-12-04",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
@@ -616,16 +580,16 @@
     {
       "zone": "Paris 6e Arrondissement",
       "dept": "75",
-      "date": "2026-12-02",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-04",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -633,14 +597,50 @@
           "color": "#10b981"
         },
         "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Paris 12e Arrondissement",
+      "dept": "75",
+      "date": "2026-12-04",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
