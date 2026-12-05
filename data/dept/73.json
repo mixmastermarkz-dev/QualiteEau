@@ -3,7 +3,7 @@
   "nom": "Savoie",
   "slug": "savoie",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "04/12/2026 à 19:41",
+  "updated": "05/12/2026 à 19:36",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -12135,10 +12135,8 @@
       "profondeur": 8.37,
       "dept": "73",
       "code_bss": "07266X0052/PS4",
-      "current": 293.906,
+      "current": 293.887,
       "history": [
-        294.148,
-        294.129,
         294.109,
         294.088,
         294.067,
@@ -12150,9 +12148,11 @@
         293.952,
         293.934,
         293.918,
-        293.906
+        293.906,
+        293.895,
+        293.887
       ],
-      "year_ago": 293.94,
+      "year_ago": 293.92,
       "lat": 45.566444711,
       "lng": 6.245431548,
       "color": "#ef4444"
@@ -12164,10 +12164,8 @@
       "profondeur": 16.0,
       "dept": "73",
       "code_bss": "07256X0095/CHAMBE",
-      "current": 265.336,
+      "current": 265.281,
       "history": [
-        265.6,
-        265.645,
         265.602,
         265.634,
         265.514,
@@ -12179,12 +12177,14 @@
         265.373,
         265.411,
         265.315,
-        265.336
+        265.336,
+        265.248,
+        265.281
       ],
-      "year_ago": 265.31,
+      "year_ago": 265.29,
       "lat": 45.56905872,
       "lng": 5.915799718,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     },
     {
       "nom": "Cruet",
@@ -12210,7 +12210,7 @@
         269.736,
         269.787
       ],
-      "year_ago": 269.82,
+      "year_ago": 269.8,
       "lat": 45.522193195,
       "lng": 6.104556772,
       "color": "#ef4444"
@@ -12218,9 +12218,81 @@
   ],
   "air": [
     {
-      "zone": "Avressieux",
+      "zone": "Cevins",
       "dept": "73",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#f0e641",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Césarches",
+      "dept": "73",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#f0e641",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Brison-Saint-Innocent",
+      "dept": "73",
+      "date": "2026-12-07",
       "indice": 4,
       "label": "Mauvais",
       "color": "#ff5050",
@@ -12254,9 +12326,45 @@
       }
     },
     {
-      "zone": "Aussois",
+      "zone": "Conjux",
       "dept": "73",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Brides-les-Bains",
+      "dept": "73",
+      "date": "2026-12-07",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -12268,42 +12376,6 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Chindrieux",
-      "dept": "73",
-      "date": "2026-12-06",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
@@ -12314,81 +12386,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "les Avanchers",
-      "dept": "73",
-      "date": "2026-12-06",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Les Chapelles",
-      "dept": "73",
-      "date": "2026-12-06",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,

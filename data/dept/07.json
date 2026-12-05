@@ -3,7 +3,7 @@
   "nom": "Ardèche",
   "slug": "ardeche",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "04/12/2026 à 19:41",
+  "updated": "05/12/2026 à 19:36",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -10886,64 +10886,6 @@
   ],
   "nappes": [
     {
-      "nom": "Aubenas",
-      "libelle": "Provisoire-02 _Rha_Forage - Constantine_Aubenas",
-      "masse_eau": "Grès Trias ardéchois",
-      "profondeur": 104.0,
-      "dept": "07",
-      "code_bss": "08651X0038/0038",
-      "current": 297.815,
-      "history": [
-        297.536,
-        297.539,
-        297.551,
-        297.578,
-        297.616,
-        297.641,
-        297.665,
-        297.694,
-        297.71,
-        297.724,
-        297.751,
-        297.766,
-        297.785,
-        297.815
-      ],
-      "year_ago": 294.5,
-      "lat": 44.619744152,
-      "lng": 4.39032624,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Lablachère",
-      "libelle": "Provisoire-01 _Rha_Forage - Le Bieuzet_Lablachère",
-      "masse_eau": "Grès Trias ardéchois",
-      "profondeur": 160.0,
-      "dept": "07",
-      "code_bss": "BSS003GPIS/X",
-      "current": 245.047,
-      "history": [
-        245.375,
-        245.346,
-        245.324,
-        245.291,
-        245.246,
-        245.208,
-        245.192,
-        245.171,
-        245.155,
-        245.125,
-        245.116,
-        245.09,
-        245.066,
-        245.047
-      ],
-      "year_ago": 243.89,
-      "lat": 44.46354371,
-      "lng": 4.214386619,
-      "color": "#3b82f6"
-    },
-    {
       "nom": "Veyras",
       "libelle": "Forage - Captage Des Tombes Antiques (Veyras - Brgm 07)",
       "masse_eau": "Grès Trias ardéchois",
@@ -10967,21 +10909,79 @@
         442.06,
         442.06
       ],
-      "year_ago": 441.78,
+      "year_ago": 441.79,
       "lat": 44.733838457,
       "lng": 4.561214887,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Lablachère",
+      "libelle": "Provisoire-01 _Rha_Forage - Le Bieuzet_Lablachère",
+      "masse_eau": "Grès Trias ardéchois",
+      "profondeur": 160.0,
+      "dept": "07",
+      "code_bss": "BSS003GPIS/X",
+      "current": 245.052,
+      "history": [
+        245.324,
+        245.291,
+        245.246,
+        245.208,
+        245.192,
+        245.171,
+        245.155,
+        245.125,
+        245.116,
+        245.09,
+        245.066,
+        245.047,
+        245.041,
+        245.052
+      ],
+      "year_ago": 243.98,
+      "lat": 44.46354371,
+      "lng": 4.214386619,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Aubenas",
+      "libelle": "Provisoire-02 _Rha_Forage - Constantine_Aubenas",
+      "masse_eau": "Grès Trias ardéchois",
+      "profondeur": 104.0,
+      "dept": "07",
+      "code_bss": "08651X0038/0038",
+      "current": 297.895,
+      "history": [
+        297.551,
+        297.578,
+        297.616,
+        297.641,
+        297.665,
+        297.694,
+        297.71,
+        297.724,
+        297.751,
+        297.766,
+        297.785,
+        297.815,
+        297.848,
+        297.895
+      ],
+      "year_ago": 294.42,
+      "lat": 44.619744152,
+      "lng": 4.39032624,
       "color": "#3b82f6"
     }
   ],
   "air": [
     {
-      "zone": "Mairie des Salelles",
+      "zone": "Yvré-l'Évêque",
       "dept": "07",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "mauvais",
+      "color": "#ff5050",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -10994,45 +10994,9 @@
           "color": "#10b981"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Avressieux",
-      "dept": "07",
-      "date": "2026-12-06",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
         },
         "PM2.5": {
           "indice": 4,
@@ -11047,13 +11011,13 @@
       }
     },
     {
-      "zone": "Sceautres",
+      "zone": "Volnay",
       "dept": "07",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "mauvais",
+      "color": "#ff5050",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -11061,19 +11025,19 @@
           "color": "#10b981"
         },
         "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
         },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -11083,13 +11047,13 @@
       }
     },
     {
-      "zone": "Saint-Bauzile",
+      "zone": "Tresson",
       "dept": "07",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "mauvais",
+      "color": "#ff5050",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -11097,19 +11061,19 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -11119,23 +11083,23 @@
       }
     },
     {
-      "zone": "Saint-Jeure-d'Andaure",
+      "zone": "Trangé",
       "dept": "07",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "mauvais",
+      "color": "#ff5050",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 2,
@@ -11143,9 +11107,45 @@
           "color": "#eab308"
         },
         "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Torcé-en-Vallée",
+      "dept": "07",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "mauvais",
+      "color": "#ff5050",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,

@@ -3,7 +3,7 @@
   "nom": "Alpes-Maritimes",
   "slug": "alpes-maritimes",
   "region": "Provence-Alpes-Côte d'Azur",
-  "updated": "04/12/2026 à 19:41",
+  "updated": "05/12/2026 à 19:36",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -6085,27 +6085,6 @@
           "color": "#10b981",
           "date": "2025-11-24",
           "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 112.0,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2024-12-04",
-          "realtime": false
-        },
-        "MES": {
-          "valeur": 399.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-04",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 10.2,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2024-12-04",
-          "realtime": false
         }
       },
       "historique": {
@@ -6189,32 +6168,11 @@
             "valeur": 0.046,
             "color": "#10b981"
           }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2024-12-04",
-            "valeur": 112.0,
-            "color": "#10b981"
-          }
-        ],
-        "MES": [
-          {
-            "date": "2024-12-04",
-            "valeur": 399.0,
-            "color": "#ef4444"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2024-12-04",
-            "valeur": 10.2,
-            "color": "#10b981"
-          }
         ]
       },
-      "score": 75,
-      "score_color": "#f59e0b",
-      "score_label": "Moyenne"
+      "score": 83,
+      "score_color": "#10b981",
+      "score_label": "Bonne"
     },
     {
       "nom": "PRISE D'EAU ROUSSET (CANAL EDF)",
@@ -10089,10 +10047,8 @@
       "profondeur": 29.3,
       "dept": "06",
       "code_bss": "09724X0023/P2",
-      "current": 102.642,
+      "current": 102.653,
       "history": [
-        102.213,
-        102.277,
         102.338,
         102.382,
         102.421,
@@ -10104,11 +10060,42 @@
         102.596,
         102.616,
         102.629,
-        102.642
+        102.642,
+        102.656,
+        102.653
       ],
-      "year_ago": 102.03,
+      "year_ago": 102.06,
       "lat": 43.831616009,
       "lng": 7.188887934,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Villeneuve-Loubet",
+      "libelle": "Villeneuve-Loubet - Pied De Digue",
+      "masse_eau": "Calcaires jurassiques de la région de Villeneuve-Loubet",
+      "profondeur": 323.0,
+      "dept": "06",
+      "code_bss": "09998X0199/PZ_PID",
+      "current": 19.01,
+      "history": [
+        19.13,
+        19.09,
+        19.1,
+        19.07,
+        19.09,
+        19.05,
+        19.07,
+        19.04,
+        19.05,
+        19.03,
+        19.02,
+        19.01,
+        19.01,
+        19.01
+      ],
+      "year_ago": 18.9,
+      "lat": 43.640614714,
+      "lng": 7.125900921,
       "color": "#3b82f6"
     },
     {
@@ -10135,38 +10122,9 @@
         12.23,
         12.21
       ],
-      "year_ago": 11.91,
+      "year_ago": 11.94,
       "lat": 43.691448072,
       "lng": 7.193977883,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Villeneuve-Loubet",
-      "libelle": "Villeneuve-Loubet - Pied De Digue",
-      "masse_eau": "Calcaires jurassiques de la région de Villeneuve-Loubet",
-      "profondeur": 323.0,
-      "dept": "06",
-      "code_bss": "09998X0199/PZ_PID",
-      "current": 19.01,
-      "history": [
-        19.18,
-        19.13,
-        19.13,
-        19.09,
-        19.1,
-        19.07,
-        19.09,
-        19.05,
-        19.07,
-        19.04,
-        19.05,
-        19.03,
-        19.02,
-        19.01
-      ],
-      "year_ago": 18.9,
-      "lat": 43.640614714,
-      "lng": 7.125900921,
       "color": "#3b82f6"
     },
     {
@@ -10176,10 +10134,8 @@
       "profondeur": 18.5,
       "dept": "06",
       "code_bss": "09995X0028/F",
-      "current": 10.15,
+      "current": 10.004,
       "history": [
-        10.537,
-        10.281,
         10.283,
         10.078,
         10.149,
@@ -10191,12 +10147,14 @@
         10.127,
         10.141,
         10.169,
-        10.15
+        10.15,
+        10.173,
+        10.004
       ],
-      "year_ago": 9.74,
+      "year_ago": 10.02,
       "lat": 43.587762053,
       "lng": 6.926141257,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     },
     {
       "nom": "Gilette",
@@ -10205,10 +10163,8 @@
       "profondeur": 36.5,
       "dept": "06",
       "code_bss": "BSS004FHCY/X",
-      "current": 102.91,
+      "current": 102.92,
       "history": [
-        102.43,
-        102.5,
         102.57,
         102.62,
         102.66,
@@ -10220,9 +10176,11 @@
         102.86,
         102.88,
         102.9,
-        102.91
+        102.91,
+        102.92,
+        102.92
       ],
-      "year_ago": 102.23,
+      "year_ago": 102.26,
       "lat": 43.831748442,
       "lng": 7.188607593,
       "color": "#3b82f6"
@@ -10230,64 +10188,28 @@
   ],
   "air": [
     {
-      "zone": "Saint-Jean-Saint-Gervais",
+      "zone": "Saint-Agnan-sur-Sarthe",
       "dept": "06",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Morancé",
-      "dept": "06",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "indice": 4,
       "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
       "polluants": {
         "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
         "PM10": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 4,
@@ -10302,13 +10224,13 @@
       }
     },
     {
-      "zone": "Saint-Germain-Lembron",
+      "zone": "Saint-André-de-Briouze",
       "dept": "06",
-      "date": "2026-12-06",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -10326,9 +10248,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -10338,13 +10260,13 @@
       }
     },
     {
-      "zone": "Orléat",
+      "zone": "Saint-André-de-Messei",
       "dept": "06",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -10352,9 +10274,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 2,
@@ -10362,9 +10284,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
@@ -10374,13 +10296,13 @@
       }
     },
     {
-      "zone": "Saint-Bonnet-le-Bourg",
+      "zone": "Saint-Aquilin-de-Corbion",
       "dept": "06",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -10393,14 +10315,50 @@
           "color": "#eab308"
         },
         "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Aubin-d'Appenai",
+      "dept": "06",
+      "date": "2026-12-07",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
+      "polluants": {
+        "NO₂": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
         },
-        "PM2.5": {
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,
