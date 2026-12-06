@@ -3,7 +3,7 @@
   "nom": "Orne",
   "slug": "orne",
   "region": "Normandie",
-  "updated": "05/12/2026 à 19:36",
+  "updated": "06/12/2026 à 19:30",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -23485,10 +23485,8 @@
       "profondeur": 29.8,
       "dept": "61",
       "code_bss": "02144X0005/S1",
-      "current": 203.045,
+      "current": 203.019,
       "history": [
-        203.08,
-        203.086,
         203.147,
         203.118,
         203.11,
@@ -23500,9 +23498,11 @@
         203.069,
         203.064,
         203.051,
-        203.045
+        203.045,
+        203.03,
+        203.019
       ],
-      "year_ago": 204.23,
+      "year_ago": 204.24,
       "lat": 48.766362664,
       "lng": 0.658047665,
       "color": "#ef4444"
@@ -23543,10 +23543,8 @@
       "profondeur": 37.5,
       "dept": "61",
       "code_bss": "01776X0023/P",
-      "current": 118.071,
+      "current": 118.067,
       "history": [
-        118.103,
-        118.102,
         118.099,
         118.097,
         118.097,
@@ -23558,7 +23556,9 @@
         118.082,
         118.077,
         118.074,
-        118.071
+        118.071,
+        118.071,
+        118.067
       ],
       "year_ago": 118.38,
       "lat": 48.803924391,
@@ -23568,45 +23568,9 @@
   ],
   "air": [
     {
-      "zone": "Saint-Agnan-sur-Sarthe",
-      "dept": "61",
-      "date": "2026-12-07",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#FF5050",
-      "source": "Atmo Normandie",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
       "zone": "Saint-André-de-Briouze",
       "dept": "61",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -23642,7 +23606,7 @@
     {
       "zone": "Saint-André-de-Messei",
       "dept": "61",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -23678,7 +23642,7 @@
     {
       "zone": "Saint-Aquilin-de-Corbion",
       "dept": "61",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",
@@ -23714,7 +23678,43 @@
     {
       "zone": "Saint-Aubin-d'Appenai",
       "dept": "61",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#FF5050",
+      "source": "Atmo Normandie",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Aubin-de-Bonneval",
+      "dept": "61",
+      "date": "2026-12-08",
       "indice": 4,
       "label": "Mauvais",
       "color": "#FF5050",

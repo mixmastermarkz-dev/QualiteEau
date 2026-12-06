@@ -3,7 +3,7 @@
   "nom": "Loire",
   "slug": "loire",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "05/12/2026 à 19:36",
+  "updated": "06/12/2026 à 19:30",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -25679,45 +25679,14 @@
   ],
   "nappes": [
     {
-      "nom": "Saint-Galmier",
-      "libelle": "Piezometre - Serres (Saint-Galmier - Brgm 42) - Bsh",
-      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
-      "profondeur": 15.5,
-      "dept": "42",
-      "code_bss": "07208X0197/F1C",
-      "current": 372.539,
-      "history": [
-        372.533,
-        372.537,
-        372.539,
-        372.53,
-        372.537,
-        372.54,
-        372.538,
-        372.533,
-        372.537,
-        372.531,
-        372.529,
-        372.531,
-        372.54,
-        372.539
-      ],
-      "year_ago": 372.49,
-      "lat": 45.605448412,
-      "lng": 4.306255162,
-      "color": "#3b82f6"
-    },
-    {
       "nom": "Cleppé",
       "libelle": "Piezometre - Step (Cleppe - Brgm 42) - Bsh",
       "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
       "profondeur": null,
       "dept": "42",
       "code_bss": "06967X0100/F",
-      "current": 323.666,
+      "current": 323.658,
       "history": [
-        323.646,
-        323.649,
         323.644,
         323.646,
         323.652,
@@ -25729,9 +25698,11 @@
         323.652,
         323.664,
         323.661,
-        323.666
+        323.666,
+        323.663,
+        323.658
       ],
-      "year_ago": 324.05,
+      "year_ago": 324.06,
       "lat": 45.769951628,
       "lng": 4.183823819,
       "color": "#ef4444"
@@ -25743,10 +25714,8 @@
       "profondeur": null,
       "dept": "42",
       "code_bss": "07204X0105/F",
-      "current": 355.709,
+      "current": 355.693,
       "history": [
-        355.721,
-        355.718,
         355.715,
         355.702,
         355.708,
@@ -25758,12 +25727,43 @@
         355.691,
         355.697,
         355.704,
-        355.709
+        355.709,
+        355.707,
+        355.693
       ],
-      "year_ago": 355.99,
+      "year_ago": 355.98,
       "lat": 45.647921327,
       "lng": 4.246544955,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Galmier",
+      "libelle": "Piezometre - Serres (Saint-Galmier - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": 15.5,
+      "dept": "42",
+      "code_bss": "07208X0197/F1C",
+      "current": 372.529,
+      "history": [
+        372.539,
+        372.53,
+        372.537,
+        372.54,
+        372.538,
+        372.533,
+        372.537,
+        372.531,
+        372.529,
+        372.531,
+        372.54,
+        372.539,
+        372.536,
+        372.529
+      ],
+      "year_ago": 372.49,
+      "lat": 45.605448412,
+      "lng": 4.306255162,
+      "color": "#3b82f6"
     },
     {
       "nom": "Chalain-le-Comtal",
@@ -25774,8 +25774,6 @@
       "code_bss": "07203X0168/PZ",
       "current": 338.852,
       "history": [
-        338.875,
-        338.862,
         338.865,
         338.858,
         338.861,
@@ -25787,9 +25785,11 @@
         338.858,
         338.852,
         338.861,
+        338.852,
+        338.853,
         338.852
       ],
-      "year_ago": 339.07,
+      "year_ago": 339.02,
       "lat": 45.649419482,
       "lng": 4.190529903,
       "color": "#ef4444"
@@ -25797,9 +25797,117 @@
   ],
   "air": [
     {
+      "zone": "Saint-Joseph",
+      "dept": "42",
+      "date": "2026-12-08",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Julien-d'Oddes",
+      "dept": "42",
+      "date": "2026-12-08",
+      "indice": 4,
+      "label": "Mauvais",
+      "color": "#ff5050",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 4,
+          "label": "Mauvais",
+          "color": "#f97316"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Julien-la-Vêtre",
+      "dept": "42",
+      "date": "2026-12-08",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#f0e641",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
       "zone": "Saint-Julien-Molin-Molette",
       "dept": "42",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "indice": 3,
       "label": "Dégradé",
       "color": "#f0e641",
@@ -25835,7 +25943,7 @@
     {
       "zone": "Saint-Just-en-Bas",
       "dept": "42",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -25860,114 +25968,6 @@
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Just-en-Chevalet",
-      "dept": "42",
-      "date": "2026-12-07",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Just-la-Pendue",
-      "dept": "42",
-      "date": "2026-12-07",
-      "indice": 3,
-      "label": "Dégradé",
-      "color": "#f0e641",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Laurent-la-Conche",
-      "dept": "42",
-      "date": "2026-12-07",
-      "indice": 4,
-      "label": "Mauvais",
-      "color": "#ff5050",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 3,
-          "label": "Dégradé",
-          "color": "#f59e0b"
-        },
-        "PM2.5": {
-          "indice": 4,
-          "label": "Mauvais",
-          "color": "#f97316"
         },
         "SO₂": {
           "indice": 0,

@@ -3,7 +3,7 @@
   "nom": "Moselle",
   "slug": "moselle",
   "region": "Grand Est",
-  "updated": "05/12/2026 à 19:36",
+  "updated": "06/12/2026 à 19:30",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -7415,135 +7415,38 @@
       "score": 56,
       "score_color": "#f59e0b",
       "score_label": "Moyenne"
-    },
-    {
-      "nom": "LE SANON A LAGARDE",
-      "dept": "57",
-      "lat": 48.688525422,
-      "lon": 6.717505246,
-      "nom_cours_eau": "LE SANON",
-      "parametres": {
-        "pH": {
-          "valeur": 8.2,
-          "unite": "pH",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 11.4,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "Phosphore": {
-          "valeur": 0.14,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "MES": {
-          "valeur": 875.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 89.6,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "Nitrates": {
-          "valeur": 9.4,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "Ammonium": {
-          "valeur": 6.7,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-05",
-          "realtime": false
-        },
-        "Temp. eau": {
-          "valeur": 5.1,
-          "unite": "°C",
-          "color": "#10b981",
-          "date": "2024-12-05",
-          "realtime": false
-        }
-      },
-      "historique": {
-        "pH": [
-          {
-            "date": "2024-12-05",
-            "valeur": 8.2,
-            "color": "#10b981"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2024-12-05",
-            "valeur": 11.4,
-            "color": "#10b981"
-          }
-        ],
-        "Phosphore": [
-          {
-            "date": "2024-12-05",
-            "valeur": 0.14,
-            "color": "#10b981"
-          }
-        ],
-        "MES": [
-          {
-            "date": "2024-12-05",
-            "valeur": 875.0,
-            "color": "#ef4444"
-          }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2024-12-05",
-            "valeur": 89.6,
-            "color": "#10b981"
-          }
-        ],
-        "Nitrates": [
-          {
-            "date": "2024-12-05",
-            "valeur": 9.4,
-            "color": "#10b981"
-          }
-        ],
-        "Ammonium": [
-          {
-            "date": "2024-12-05",
-            "valeur": 6.7,
-            "color": "#ef4444"
-          }
-        ],
-        "Temp. eau": [
-          {
-            "date": "2024-12-05",
-            "valeur": 5.1,
-            "color": "#10b981"
-          }
-        ]
-      },
-      "score": 75,
-      "score_color": "#f59e0b",
-      "score_label": "Moyenne"
     }
   ],
   "nappes": [
+    {
+      "nom": "Cattenom",
+      "libelle": "Alluvions De La Moselle À Cattenom",
+      "masse_eau": "Alluvions de la Meurthe, de la Moselle et de leurs affluents",
+      "profondeur": 4.55,
+      "dept": "57",
+      "code_bss": "01146X0070/P1",
+      "current": 148.317,
+      "history": [
+        148.362,
+        148.355,
+        148.351,
+        148.348,
+        148.345,
+        148.342,
+        148.339,
+        148.335,
+        148.33,
+        148.329,
+        148.326,
+        148.326,
+        148.32,
+        148.317
+      ],
+      "year_ago": 149.1,
+      "lat": 49.395430934,
+      "lng": 6.228284187,
+      "color": "#ef4444"
+    },
     {
       "nom": "Boulange",
       "libelle": "N12 - Pz Dogger Supérieur - Calcaires Du Dogger À Boulange",
@@ -7551,10 +7454,8 @@
       "profondeur": 182.0,
       "dept": "57",
       "code_bss": "01137X0173/PZ-12",
-      "current": 272.428,
+      "current": 272.417,
       "history": [
-        272.338,
-        272.347,
         272.363,
         272.357,
         272.378,
@@ -7566,9 +7467,11 @@
         272.407,
         272.415,
         272.421,
-        272.428
+        272.428,
+        272.426,
+        272.417
       ],
-      "year_ago": 278.77,
+      "year_ago": 278.8,
       "lat": 49.386018164,
       "lng": 5.97117343,
       "color": "#ef4444"
@@ -7580,10 +7483,8 @@
       "profondeur": 42.0,
       "dept": "57",
       "code_bss": "01396X0060/P2",
-      "current": 214.461,
+      "current": 214.53,
       "history": [
-        213.764,
-        214.161,
         208.796,
         214.435,
         213.965,
@@ -7595,9 +7496,11 @@
         208.795,
         214.494,
         208.795,
-        214.461
+        214.461,
+        214.585,
+        214.53
       ],
-      "year_ago": 215.03,
+      "year_ago": 215.07,
       "lat": 49.224141237,
       "lng": 6.637705072,
       "color": "#ef4444"
@@ -7609,10 +7512,8 @@
       "profondeur": 141.0,
       "dept": "57",
       "code_bss": "01137X0172/PZ-13",
-      "current": 273.091,
+      "current": 273.082,
       "history": [
-        272.996,
-        273.009,
         273.018,
         273.017,
         273.036,
@@ -7624,9 +7525,11 @@
         273.066,
         273.076,
         273.084,
-        273.091
+        273.091,
+        273.085,
+        273.082
       ],
-      "year_ago": 279.42,
+      "year_ago": 279.46,
       "lat": 49.385998466,
       "lng": 5.971227137,
       "color": "#ef4444"
@@ -7638,10 +7541,8 @@
       "profondeur": 163.0,
       "dept": "57",
       "code_bss": "01377X0205/F3",
-      "current": 227.582,
+      "current": 227.554,
       "history": [
-        227.807,
-        227.79,
         227.78,
         227.752,
         227.729,
@@ -7653,9 +7554,11 @@
         227.626,
         227.605,
         227.594,
-        227.582
+        227.582,
+        227.572,
+        227.554
       ],
-      "year_ago": 230.89,
+      "year_ago": 230.94,
       "lat": 49.144145915,
       "lng": 6.012910987,
       "color": "#ef4444"
@@ -7667,10 +7570,8 @@
       "profondeur": 100.0,
       "dept": "57",
       "code_bss": "01653X0101/F4",
-      "current": 226.964,
+      "current": 226.962,
       "history": [
-        226.98,
-        226.984,
         227.01,
         226.972,
         226.966,
@@ -7682,9 +7583,11 @@
         226.946,
         226.941,
         226.946,
-        226.964
+        226.964,
+        226.972,
+        226.962
       ],
-      "year_ago": 227.24,
+      "year_ago": 227.23,
       "lat": 49.106406717,
       "lng": 6.688656059,
       "color": "#ef4444"
@@ -7696,10 +7599,8 @@
       "profondeur": 257.48,
       "dept": "57",
       "code_bss": "01137X0175/PTS-5",
-      "current": 207.976,
+      "current": 207.975,
       "history": [
-        207.963,
-        207.966,
         207.967,
         207.965,
         207.969,
@@ -7711,9 +7612,11 @@
         207.97,
         207.973,
         207.973,
-        207.976
+        207.976,
+        207.975,
+        207.975
       ],
-      "year_ago": 208.2,
+      "year_ago": 208.19,
       "lat": 49.386257643,
       "lng": 5.971287672,
       "color": "#ef4444"
@@ -7742,7 +7645,7 @@
         205.017,
         205.028
       ],
-      "year_ago": 205.17,
+      "year_ago": 205.19,
       "lat": 49.345030259,
       "lng": 6.028596616,
       "color": "#ef4444"
@@ -7771,7 +7674,7 @@
         153.744,
         153.745
       ],
-      "year_ago": 154.59,
+      "year_ago": 154.6,
       "lat": 49.303646063,
       "lng": 6.17820514,
       "color": "#ef4444"
@@ -7783,10 +7686,8 @@
       "profondeur": 10.5,
       "dept": "57",
       "code_bss": "01137X0174/PZ-16",
-      "current": 206.936,
+      "current": 206.93,
       "history": [
-        206.985,
-        206.98,
         206.976,
         206.97,
         206.966,
@@ -7798,40 +7699,13 @@
         206.945,
         206.942,
         206.939,
-        206.936
+        206.936,
+        206.933,
+        206.93
       ],
-      "year_ago": 207.1,
+      "year_ago": 207.11,
       "lat": 49.34456191,
       "lng": 6.023821251,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Cattenom",
-      "libelle": "Alluvions De La Moselle À Cattenom",
-      "masse_eau": "Alluvions de la Meurthe, de la Moselle et de leurs affluents",
-      "profondeur": 4.55,
-      "dept": "57",
-      "code_bss": "01146X0070/P1",
-      "current": 148.326,
-      "history": [
-        148.368,
-        148.364,
-        148.362,
-        148.355,
-        148.351,
-        148.348,
-        148.345,
-        148.342,
-        148.339,
-        148.335,
-        148.33,
-        148.329,
-        148.326,
-        148.326
-      ],
-      "year_ago": 149.1,
-      "lat": 49.395430934,
-      "lng": 6.228284187,
       "color": "#ef4444"
     },
     {
@@ -7841,10 +7715,12 @@
       "profondeur": 150.0,
       "dept": "57",
       "code_bss": "01137X0160/F",
-      "current": 236.793,
+      "current": 236.755,
       "history": [
         236.804,
-        236.793
+        236.793,
+        236.789,
+        236.755
       ],
       "year_ago": null,
       "lat": 49.353352,
@@ -7858,10 +7734,8 @@
       "profondeur": 80.0,
       "dept": "57",
       "code_bss": "02327X0032/F",
-      "current": 288.48,
+      "current": 288.44,
       "history": [
-        284.06,
-        288.49,
         284.06,
         288.54,
         284.06,
@@ -7873,9 +7747,11 @@
         284.05,
         288.58,
         284.06,
-        288.48
+        288.48,
+        284.06,
+        288.44
       ],
-      "year_ago": 289.29,
+      "year_ago": 289.19,
       "lat": 48.652400227,
       "lng": 7.079600689,
       "color": "#ef4444"
@@ -7887,10 +7763,8 @@
       "profondeur": 40.0,
       "dept": "57",
       "code_bss": "01644X0013/F",
-      "current": 257.196,
+      "current": 257.184,
       "history": [
-        257.266,
-        257.279,
         257.287,
         257.245,
         257.233,
@@ -7902,115 +7776,13 @@
         257.17,
         257.178,
         257.17,
-        257.196
+        257.196,
+        257.189,
+        257.184
       ],
-      "year_ago": 257.69,
+      "year_ago": 257.7,
       "lat": 49.078374444,
       "lng": 6.445344501,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Puttelange-aux-Lacs",
-      "libelle": "Grès Du Trias Inférieur Sous Couverture À Puttelange-Aux-Lacs",
-      "masse_eau": "Grès du Trias inférieur du bassin houiller lorrain",
-      "profondeur": 545.0,
-      "dept": "57",
-      "code_bss": "01665X0026/F",
-      "current": 202.79,
-      "history": [
-        202.84,
-        202.82,
-        202.86,
-        202.81,
-        202.82,
-        202.81,
-        202.83,
-        202.82,
-        202.82,
-        202.8,
-        202.79,
-        202.78,
-        202.79,
-        202.79
-      ],
-      "year_ago": 202.56,
-      "lat": 49.0458216,
-      "lng": 6.921881205,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Moussey",
-      "libelle": "Grès Du Trias Inférieur Captif À Moussey",
-      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
-      "profondeur": 340.0,
-      "dept": "57",
-      "code_bss": "02318X0008/F",
-      "current": 238.168,
-      "history": [
-        230.943,
-        238.27,
-        230.942,
-        238.211,
-        230.945,
-        238.253,
-        230.949,
-        238.251,
-        230.945,
-        234.212,
-        230.945,
-        238.238,
-        230.947,
-        238.168
-      ],
-      "year_ago": 239.63,
-      "lat": 48.673703494,
-      "lng": 6.782487721,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Schorbach",
-      "libelle": "Grès Du Trias Inférieur (Gti) À Schorbach",
-      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
-      "profondeur": 45.0,
-      "dept": "57",
-      "code_bss": "01673X0009/F",
-      "current": 277.066,
-      "history": [
-        272.309,
-        277.083,
-        271.502,
-        277.077,
-        277.031,
-        277.098,
-        276.617,
-        277.074,
-        272.332,
-        277.095,
-        277.017,
-        277.081,
-        276.585,
-        277.066
-      ],
-      "year_ago": 277.77,
-      "lat": 49.079250425,
-      "lng": 7.405802437,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Fontoy",
-      "libelle": "N21 - Pz Fontoy Sud - Calcaires Du Dogger À Fontoy",
-      "masse_eau": "Calcaires du Dogger des côtes de Moselle versant Rhin",
-      "profondeur": 100.0,
-      "dept": "57",
-      "code_bss": "01137X0159/F",
-      "current": 246.726,
-      "history": [
-        246.745,
-        246.726
-      ],
-      "year_ago": null,
-      "lat": 49.345434562,
-      "lng": 5.98110056,
       "color": "#ef4444"
     },
     {
@@ -8020,10 +7792,8 @@
       "profondeur": 250.0,
       "dept": "57",
       "code_bss": "01644X0033/F",
-      "current": 214.845,
+      "current": 214.833,
       "history": [
-        214.897,
-        214.883,
         214.907,
         214.869,
         214.876,
@@ -8035,19 +7805,127 @@
         214.847,
         214.838,
         214.841,
-        214.845
+        214.845,
+        214.851,
+        214.833
       ],
-      "year_ago": 215.01,
+      "year_ago": 215.02,
       "lat": 49.078282549,
       "lng": 6.451647933,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Puttelange-aux-Lacs",
+      "libelle": "Grès Du Trias Inférieur Sous Couverture À Puttelange-Aux-Lacs",
+      "masse_eau": "Grès du Trias inférieur du bassin houiller lorrain",
+      "profondeur": 545.0,
+      "dept": "57",
+      "code_bss": "01665X0026/F",
+      "current": 202.78,
+      "history": [
+        202.86,
+        202.81,
+        202.82,
+        202.81,
+        202.83,
+        202.82,
+        202.82,
+        202.8,
+        202.79,
+        202.78,
+        202.79,
+        202.79,
+        202.8,
+        202.78
+      ],
+      "year_ago": 202.57,
+      "lat": 49.0458216,
+      "lng": 6.921881205,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Moussey",
+      "libelle": "Grès Du Trias Inférieur Captif À Moussey",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 340.0,
+      "dept": "57",
+      "code_bss": "02318X0008/F",
+      "current": 238.29,
+      "history": [
+        230.942,
+        238.211,
+        230.945,
+        238.253,
+        230.949,
+        238.251,
+        230.945,
+        234.212,
+        230.945,
+        238.238,
+        230.947,
+        238.168,
+        230.945,
+        238.29
+      ],
+      "year_ago": 239.65,
+      "lat": 48.673703494,
+      "lng": 6.782487721,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Fontoy",
+      "libelle": "N21 - Pz Fontoy Sud - Calcaires Du Dogger À Fontoy",
+      "masse_eau": "Calcaires du Dogger des côtes de Moselle versant Rhin",
+      "profondeur": 100.0,
+      "dept": "57",
+      "code_bss": "01137X0159/F",
+      "current": 246.654,
+      "history": [
+        246.745,
+        246.726,
+        246.69,
+        246.654
+      ],
+      "year_ago": null,
+      "lat": 49.345434562,
+      "lng": 5.98110056,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Schorbach",
+      "libelle": "Grès Du Trias Inférieur (Gti) À Schorbach",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 45.0,
+      "dept": "57",
+      "code_bss": "01673X0009/F",
+      "current": 277.072,
+      "history": [
+        271.502,
+        277.077,
+        277.031,
+        277.098,
+        276.617,
+        277.074,
+        272.332,
+        277.095,
+        277.017,
+        277.081,
+        276.585,
+        277.066,
+        277.05,
+        277.072
+      ],
+      "year_ago": 277.74,
+      "lat": 49.079250425,
+      "lng": 7.405802437,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Thionville",
+      "zone": "Ranguevaux",
       "dept": "57",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -8081,9 +7959,9 @@
       }
     },
     {
-      "zone": "Thonville",
+      "zone": "Raville",
       "dept": "57",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -8117,12 +7995,12 @@
       }
     },
     {
-      "zone": "Tincry",
+      "zone": "Réchicourt-le-Château",
       "dept": "57",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -8141,9 +8019,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
@@ -8153,18 +8031,18 @@
       }
     },
     {
-      "zone": "Torcheville",
+      "zone": "Rédange",
       "dept": "57",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -8177,9 +8055,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
@@ -8189,12 +8067,12 @@
       }
     },
     {
-      "zone": "Tragny",
+      "zone": "Réding",
       "dept": "57",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -8213,9 +8091,9 @@
           "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,

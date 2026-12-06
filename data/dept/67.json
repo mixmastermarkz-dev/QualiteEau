@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "05/12/2026 à 19:36",
+  "updated": "06/12/2026 à 19:30",
   "score_eau": null,
   "nb_communes": 0,
   "potable": [],
@@ -9194,12 +9194,8 @@
       "profondeur": 152.0,
       "dept": "67",
       "code_bss": "02713X0105/PZ1",
-      "current": 197.408,
+      "current": 197.441,
       "history": [
-        197.324,
-        197.383,
-        197.295,
-        197.278,
         197.328,
         197.339,
         197.296,
@@ -9209,9 +9205,13 @@
         197.372,
         197.438,
         197.356,
-        197.408
+        197.408,
+        197.379,
+        197.493,
+        197.399,
+        197.441
       ],
-      "year_ago": 198.08,
+      "year_ago": 198.07,
       "lat": 48.520713416,
       "lng": 7.415360799,
       "color": "#ef4444"
@@ -9223,10 +9223,8 @@
       "profondeur": 200.0,
       "dept": "67",
       "code_bss": "02332X0198/F3",
-      "current": 207.323,
+      "current": 207.337,
       "history": [
-        207.221,
-        207.076,
         207.258,
         207.027,
         207.24,
@@ -9238,9 +9236,11 @@
         207.307,
         207.264,
         207.311,
-        207.323
+        207.323,
+        207.338,
+        207.337
       ],
-      "year_ago": 207.31,
+      "year_ago": 207.33,
       "lat": 48.714388864,
       "lng": 7.311970754,
       "color": "#3b82f6"
@@ -9248,9 +9248,45 @@
   ],
   "air": [
     {
-      "zone": "Rauwiller",
+      "zone": "Waldersbach",
       "dept": "67",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Waldhambach",
+      "dept": "67",
+      "date": "2026-12-07",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -9284,81 +9320,9 @@
       }
     },
     {
-      "zone": "Reichsfeld",
+      "zone": "Waldolwisheim",
       "dept": "67",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Reichshoffen",
-      "dept": "67",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Reichstett",
-      "dept": "67",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "indice": 3,
       "label": "Dégradé",
       "color": "#F0E641",
@@ -9392,12 +9356,12 @@
       }
     },
     {
-      "zone": "Reinhardsmunster",
+      "zone": "Waltenheim-sur-Zorn",
       "dept": "67",
-      "date": "2026-12-06",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -9416,9 +9380,45 @@
           "color": "#eab308"
         },
         "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Wangen",
+      "dept": "67",
+      "date": "2026-12-07",
+      "indice": 3,
+      "label": "Dégradé",
+      "color": "#F0E641",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 3,
+          "label": "Dégradé",
+          "color": "#f59e0b"
         },
         "SO₂": {
           "indice": 0,
