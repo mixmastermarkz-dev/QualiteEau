@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "08/12/2026 à 22:43",
+  "updated": "10/12/2026 à 01:33",
   "score_eau": 98,
   "nb_communes": 514,
   "potable": [
@@ -35289,132 +35289,6 @@
       "score": 75,
       "score_color": "#f59e0b",
       "score_label": "Moyenne"
-    },
-    {
-      "nom": "LE CANAL DU RHONE AU RHIN A MACKENHEIM",
-      "dept": "67",
-      "lat": 48.187449061,
-      "lon": 7.548804345,
-      "nom_cours_eau": "LE CANAL DU RHONE",
-      "parametres": {
-        "Nitrates": {
-          "valeur": 11.0,
-          "unite": "mg/L",
-          "color": "#f59e0b",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 11.8,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "MES": {
-          "valeur": 430.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 97.4,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "Phosphore": {
-          "valeur": 0.012,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "Ammonium": {
-          "valeur": 1.6,
-          "unite": "mg/L",
-          "color": "#f59e0b",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "Temp. eau": {
-          "valeur": 7.0,
-          "unite": "°C",
-          "color": "#10b981",
-          "date": "2024-12-09",
-          "realtime": false
-        },
-        "pH": {
-          "valeur": 8.1,
-          "unite": "pH",
-          "color": "#10b981",
-          "date": "2024-12-09",
-          "realtime": false
-        }
-      },
-      "historique": {
-        "Nitrates": [
-          {
-            "date": "2024-12-09",
-            "valeur": 11.0,
-            "color": "#f59e0b"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2024-12-09",
-            "valeur": 11.8,
-            "color": "#10b981"
-          }
-        ],
-        "MES": [
-          {
-            "date": "2024-12-09",
-            "valeur": 430.0,
-            "color": "#ef4444"
-          }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2024-12-09",
-            "valeur": 97.4,
-            "color": "#10b981"
-          }
-        ],
-        "Phosphore": [
-          {
-            "date": "2024-12-09",
-            "valeur": 0.012,
-            "color": "#10b981"
-          }
-        ],
-        "Ammonium": [
-          {
-            "date": "2024-12-09",
-            "valeur": 1.6,
-            "color": "#f59e0b"
-          }
-        ],
-        "Temp. eau": [
-          {
-            "date": "2024-12-09",
-            "valeur": 7.0,
-            "color": "#10b981"
-          }
-        ],
-        "pH": [
-          {
-            "date": "2024-12-09",
-            "valeur": 8.1,
-            "color": "#10b981"
-          }
-        ]
-      },
-      "score": 75,
-      "score_color": "#f59e0b",
-      "score_label": "Moyenne"
     }
   ],
   "nappes": [
@@ -35425,10 +35299,8 @@
       "profondeur": 152.0,
       "dept": "67",
       "code_bss": "02713X0105/PZ1",
-      "current": 197.477,
+      "current": 197.506,
       "history": [
-        197.359,
-        197.417,
         197.372,
         197.438,
         197.356,
@@ -35440,9 +35312,11 @@
         197.349,
         197.4,
         197.381,
-        197.477
+        197.477,
+        197.43,
+        197.506
       ],
-      "year_ago": 197.97,
+      "year_ago": 198.01,
       "lat": 48.520713416,
       "lng": 7.415360799,
       "color": "#ef4444"
@@ -35454,10 +35328,8 @@
       "profondeur": 200.0,
       "dept": "67",
       "code_bss": "02332X0198/F3",
-      "current": 207.343,
+      "current": 207.316,
       "history": [
-        207.297,
-        207.291,
         207.313,
         207.297,
         207.307,
@@ -35469,19 +35341,21 @@
         207.344,
         207.338,
         207.35,
-        207.343
+        207.343,
+        207.364,
+        207.316
       ],
-      "year_ago": 207.31,
+      "year_ago": 207.32,
       "lat": 48.714388864,
       "lng": 7.311970754,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Niedersteinbach",
+      "zone": "Achenheim",
       "dept": "67",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -35515,12 +35389,12 @@
       }
     },
     {
-      "zone": "Nordheim",
+      "zone": "Adamswiller",
       "dept": "67",
-      "date": "2026-12-09",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-10",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -35539,9 +35413,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -35551,12 +35425,12 @@
       }
     },
     {
-      "zone": "Nordhouse",
+      "zone": "Albé",
       "dept": "67",
-      "date": "2026-12-09",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-10",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -35575,9 +35449,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -35587,12 +35461,12 @@
       }
     },
     {
-      "zone": "Nothalten",
+      "zone": "Sommerau",
       "dept": "67",
-      "date": "2026-12-09",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-10",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -35611,9 +35485,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -35623,9 +35497,9 @@
       }
     },
     {
-      "zone": "Obenheim",
+      "zone": "Alteckendorf",
       "dept": "67",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",

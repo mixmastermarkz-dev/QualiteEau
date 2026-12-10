@@ -3,7 +3,7 @@
   "nom": "Val-de-Marne",
   "slug": "val-de-marne",
   "region": "Île-de-France",
-  "updated": "08/12/2026 à 22:43",
+  "updated": "10/12/2026 à 01:33",
   "score_eau": 99,
   "nb_communes": 54,
   "potable": [
@@ -140,7 +140,7 @@
       "nom": "BOISSY-SAINT-LEGER",
       "dept": "94",
       "insee": "94004",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -183,7 +183,7 @@
       "nom": "BONNEUIL-SUR-MARNE",
       "dept": "94",
       "insee": "94011",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -956,7 +956,7 @@
       "nom": "LIMEIL-BREVANNES",
       "dept": "94",
       "insee": "94044",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1042,7 +1042,7 @@
       "nom": "MANDRES-LES-ROSES",
       "dept": "94",
       "insee": "94047",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1097,7 +1097,7 @@
       "nom": "MAROLLES-EN-BRIE",
       "dept": "94",
       "insee": "94048",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1189,7 +1189,7 @@
       "nom": "NOISEAU",
       "dept": "94",
       "insee": "94053",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1330,7 +1330,7 @@
       "nom": "ORMESSON-SUR-MARNE",
       "dept": "94",
       "insee": "94055",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1477,7 +1477,7 @@
       "nom": "PLESSIS-TREVISE (LE)",
       "dept": "94",
       "insee": "94059",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1575,7 +1575,7 @@
       "nom": "QUEUE-EN-BRIE (LA)",
       "dept": "94",
       "insee": "94060",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux limites de qualité et non conforme aux références de qualité.",
       "parametres": {
@@ -1796,7 +1796,7 @@
       "nom": "SANTENY",
       "dept": "94",
       "insee": "94070",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -1894,7 +1894,7 @@
       "nom": "SUCY-EN-BRIE",
       "dept": "94",
       "insee": "94071",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -2127,7 +2127,7 @@
       "nom": "VILLECRESNES",
       "dept": "94",
       "insee": "94075",
-      "restric": "Alerte",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -10505,9 +10505,45 @@
   "nappes": [],
   "air": [
     {
-      "zone": "Chennevières-Sur-Marne",
+      "zone": "Périgny",
       "dept": "94",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Joinville-Le-Pont",
+      "dept": "94",
+      "date": "2026-12-10",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -10529,71 +10565,35 @@
           "color": "#10b981"
         },
         "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Fresnes",
+      "dept": "94",
+      "date": "2026-12-10",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Sucy-En-Brie",
-      "dept": "94",
-      "date": "2026-12-09",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Le Kremlin-Bicêtre",
-      "dept": "94",
-      "date": "2026-12-09",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -10615,43 +10615,7 @@
     {
       "zone": "Maisons-Alfort",
       "dept": "94",
-      "date": "2026-12-09",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Santeny",
-      "dept": "94",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
@@ -10666,6 +10630,42 @@
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Santeny",
+      "dept": "94",
+      "date": "2026-12-10",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,

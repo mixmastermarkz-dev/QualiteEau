@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "08/12/2026 à 22:43",
+  "updated": "10/12/2026 à 01:33",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -38973,10 +38973,8 @@
       "profondeur": 5.72,
       "dept": "09",
       "code_bss": "10357X0213/F",
-      "current": 253.921,
+      "current": 253.919,
       "history": [
-        253.942,
-        253.94,
         253.938,
         253.936,
         253.934,
@@ -38988,7 +38986,9 @@
         253.925,
         253.924,
         253.923,
-        253.921
+        253.921,
+        253.92,
+        253.919
       ],
       "year_ago": 254.3,
       "lat": 43.209411174,
@@ -39005,8 +39005,6 @@
       "current": 240.511,
       "history": [
         240.515,
-        240.515,
-        240.515,
         240.514,
         240.514,
         240.514,
@@ -39016,6 +39014,8 @@
         240.512,
         240.513,
         240.513,
+        240.512,
+        240.511,
         240.512,
         240.511
       ],
@@ -39031,10 +39031,8 @@
       "profondeur": 11.0,
       "dept": "09",
       "code_bss": "10577X0159/F",
-      "current": 314.784,
+      "current": 314.779,
       "history": [
-        314.81,
-        314.808,
         314.805,
         314.803,
         314.802,
@@ -39046,12 +39044,43 @@
         314.789,
         314.787,
         314.785,
-        314.784
+        314.784,
+        314.781,
+        314.779
       ],
-      "year_ago": 315.11,
+      "year_ago": 315.13,
       "lat": 43.081693662,
       "lng": 1.648900398,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Cazavet",
+      "libelle": "Aliou",
+      "masse_eau": "Terrains plissés du bassin versant de la Garonne - partie Es",
+      "profondeur": null,
+      "dept": "09",
+      "code_bss": "10734X0011/HY",
+      "current": 440.736,
+      "history": [
+        440.713,
+        440.715,
+        440.718,
+        440.72,
+        440.723,
+        440.723,
+        440.725,
+        440.727,
+        440.73,
+        440.731,
+        440.732,
+        440.733,
+        440.735,
+        440.736
+      ],
+      "year_ago": 440.51,
+      "lat": 42.990315316,
+      "lng": 1.048876492,
+      "color": "#3b82f6"
     },
     {
       "nom": "Balaguères",
@@ -39077,86 +39106,21 @@
         496.08,
         496.08
       ],
-      "year_ago": 496.03,
+      "year_ago": 496.05,
       "lat": 42.955443654,
       "lng": 1.030378406,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Cazavet",
-      "libelle": "Aliou",
-      "masse_eau": "Terrains plissés du bassin versant de la Garonne - partie Es",
-      "profondeur": null,
-      "dept": "09",
-      "code_bss": "10734X0011/HY",
-      "current": 440.723,
-      "history": [
-        440.685,
-        440.688,
-        440.692,
-        440.697,
-        440.701,
-        440.704,
-        440.706,
-        440.71,
-        440.713,
-        440.715,
-        440.718,
-        440.72,
-        440.723,
-        440.723
-      ],
-      "year_ago": 440.42,
-      "lat": 42.990315316,
-      "lng": 1.048876492,
       "color": "#3b82f6"
     }
   ],
   "air": [
     {
-      "zone": "Saint-Martin",
+      "zone": "TSINGONI",
       "dept": "09",
-      "date": "2026-12-10",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "O₃": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM10": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM2.5": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Vieux-Habitants",
-      "dept": "09",
-      "date": "2026-12-10",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "date": "2026-12-11",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39164,9 +39128,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -39186,13 +39150,13 @@
       }
     },
     {
-      "zone": "Vieux-Fort",
+      "zone": "SADA",
       "dept": "09",
-      "date": "2026-12-10",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "date": "2026-12-11",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39200,9 +39164,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -39222,13 +39186,13 @@
       }
     },
     {
-      "zone": "Trois-Rivières",
+      "zone": "PAMANDZI",
       "dept": "09",
-      "date": "2026-12-10",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "date": "2026-12-11",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39236,9 +39200,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -39258,13 +39222,13 @@
       }
     },
     {
-      "zone": "Terre-de-Haut",
+      "zone": "OUANGANI",
       "dept": "09",
-      "date": "2026-12-10",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Gwad'Air",
+      "date": "2026-12-11",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Hawa Mayotte",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39272,9 +39236,45 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "M TSANGAMOUJI",
+      "dept": "09",
+      "date": "2026-12-11",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Hawa Mayotte",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -39298,7 +39298,7 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "indice_global": 1,
       "label_global": "Très faible",
       "color_global": "#10b981",
@@ -39339,9 +39339,9 @@
           "color": "#10b981"
         },
         "Urticacées": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Bouleau": {
           "indice": 0,
