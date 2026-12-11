@@ -3,7 +3,7 @@
   "nom": "Lot",
   "slug": "lot",
   "region": "Occitanie",
-  "updated": "10/12/2026 à 01:33",
+  "updated": "11/12/2026 à 04:00",
   "score_eau": 98,
   "nb_communes": 313,
   "potable": [
@@ -53217,45 +53217,14 @@
   ],
   "nappes": [
     {
-      "nom": "Rueyres",
-      "libelle": "Terrou",
-      "masse_eau": "Calcaires, dolomies et grès du Lias du bassin versant de la ",
-      "profondeur": 52.0,
-      "dept": "46",
-      "code_bss": "08341X0031/F",
-      "current": 319.736,
-      "history": [
-        319.747,
-        319.744,
-        319.74,
-        319.744,
-        319.744,
-        319.748,
-        319.744,
-        319.742,
-        319.736,
-        319.738,
-        319.732,
-        319.732,
-        319.732,
-        319.736
-      ],
-      "year_ago": 322.62,
-      "lat": 44.73939269,
-      "lng": 1.854328973,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Cézac",
       "libelle": "Cézac",
       "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
       "profondeur": 184.0,
       "dept": "46",
       "code_bss": "08807X0011/F",
-      "current": 189.573,
+      "current": 189.672,
       "history": [
-        189.148,
-        189.169,
         189.194,
         189.237,
         189.269,
@@ -53267,9 +53236,11 @@
         189.466,
         189.49,
         189.542,
-        189.573
+        189.573,
+        189.642,
+        189.672
       ],
-      "year_ago": 194.12,
+      "year_ago": 194.22,
       "lat": 44.3518,
       "lng": 1.3255,
       "color": "#ef4444"
@@ -53281,10 +53252,8 @@
       "profondeur": 9.0,
       "dept": "46",
       "code_bss": "08103X0004/F",
-      "current": 472.84,
+      "current": 472.852,
       "history": [
-        472.759,
-        472.765,
         472.775,
         472.783,
         472.79,
@@ -53296,11 +53265,42 @@
         472.827,
         472.832,
         472.835,
-        472.84
+        472.84,
+        472.845,
+        472.852
       ],
-      "year_ago": 474.19,
+      "year_ago": 474.11,
       "lat": 44.94139878,
       "lng": 1.988763702,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Rueyres",
+      "libelle": "Terrou",
+      "masse_eau": "Calcaires, dolomies et grès du Lias du bassin versant de la ",
+      "profondeur": 52.0,
+      "dept": "46",
+      "code_bss": "08341X0031/F",
+      "current": 319.741,
+      "history": [
+        319.74,
+        319.744,
+        319.744,
+        319.748,
+        319.744,
+        319.742,
+        319.736,
+        319.738,
+        319.732,
+        319.732,
+        319.732,
+        319.736,
+        319.737,
+        319.741
+      ],
+      "year_ago": 322.79,
+      "lat": 44.73939269,
+      "lng": 1.854328973,
       "color": "#ef4444"
     },
     {
@@ -53310,12 +53310,8 @@
       "profondeur": null,
       "dept": "46",
       "code_bss": "08344X0024/F",
-      "current": 626.801,
+      "current": 626.789,
       "history": [
-        626.853,
-        626.848,
-        626.843,
-        626.838,
         626.836,
         626.831,
         626.827,
@@ -53325,9 +53321,13 @@
         626.812,
         626.809,
         626.804,
-        626.801
+        626.801,
+        626.797,
+        626.795,
+        626.792,
+        626.789
       ],
-      "year_ago": 627.85,
+      "year_ago": 627.87,
       "lat": 44.772138029,
       "lng": 2.094242289,
       "color": "#ef4444"
@@ -53339,10 +53339,8 @@
       "profondeur": 8.4,
       "dept": "46",
       "code_bss": "08585X0019/F",
-      "current": 146.953,
+      "current": 146.712,
       "history": [
-        146.686,
-        146.714,
         146.682,
         146.855,
         146.783,
@@ -53354,9 +53352,11 @@
         146.872,
         147.027,
         146.821,
-        146.953
+        146.953,
+        146.738,
+        146.712
       ],
-      "year_ago": 146.96,
+      "year_ago": 147.19,
       "lat": 44.491912579,
       "lng": 1.879792351,
       "color": "#ef4444"
@@ -53367,7 +53367,7 @@
     {
       "dept": "46",
       "lib_zone": "LOT",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "indice_global": 1,
       "label_global": "Très faible",
       "color_global": "#10b981",
@@ -53398,9 +53398,9 @@
           "color": "#94a3b8"
         },
         "Frêne": {
-          "indice": 1,
-          "label": "Très faible",
-          "color": "#10b981"
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
         },
         "Chêne": {
           "indice": 1,
@@ -53413,9 +53413,9 @@
           "color": "#94a3b8"
         },
         "Bouleau": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Armoise": {
           "indice": 0,

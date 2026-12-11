@@ -3,7 +3,7 @@
   "nom": "Gers",
   "slug": "gers",
   "region": "Occitanie",
-  "updated": "10/12/2026 à 01:33",
+  "updated": "11/12/2026 à 04:00",
   "score_eau": 99,
   "nb_communes": 467,
   "potable": [
@@ -1625,7 +1625,7 @@
       "nom": "BEAUMONT-DE-LOMAGNE",
       "dept": "32",
       "insee": "82013",
-      "restric": "Aucune",
+      "restric": "Crise",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux limites de qualité et non conforme aux références de qualité.",
       "parametres": {
@@ -62539,11 +62539,6 @@
             "date": "2025-02-03",
             "valeur": 0.091,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-10",
-            "valeur": 0.776,
-            "color": "#ef4444"
           }
         ],
         "Nitrates": [
@@ -62556,11 +62551,6 @@
             "date": "2025-02-03",
             "valeur": 31.0,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-10",
-            "valeur": 18.0,
-            "color": "#f59e0b"
           }
         ],
         "Ammonium": [
@@ -62573,11 +62563,6 @@
             "date": "2025-02-03",
             "valeur": 2.8,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-10",
-            "valeur": 6.7,
-            "color": "#ef4444"
           }
         ],
         "MES": [
@@ -62589,11 +62574,6 @@
           {
             "date": "2025-02-03",
             "valeur": 598.0,
-            "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-10",
-            "valeur": 625.0,
             "color": "#ef4444"
           }
         ]
@@ -65438,11 +65418,6 @@
           {
             "date": "2025-01-20",
             "valeur": 8.0,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-10",
-            "valeur": 7.7,
             "color": "#10b981"
           }
         ],
@@ -71277,10 +71252,8 @@
       "profondeur": 2751.2,
       "dept": "32",
       "code_bss": "10082X0001/F",
-      "current": 109.548,
+      "current": 109.572,
       "history": [
-        109.597,
-        109.587,
         109.573,
         109.573,
         109.573,
@@ -71292,7 +71265,9 @@
         109.549,
         109.534,
         109.549,
-        109.548
+        109.548,
+        109.568,
+        109.572
       ],
       "year_ago": 109.92,
       "lat": 43.521514492,
@@ -71306,10 +71281,8 @@
       "profondeur": 3821.8,
       "dept": "32",
       "code_bss": "10078X0001/F",
-      "current": 171.552,
+      "current": 171.547,
       "history": [
-        171.59,
-        171.586,
         171.585,
         171.58,
         171.578,
@@ -71321,7 +71294,9 @@
         171.56,
         171.558,
         171.556,
-        171.552
+        171.552,
+        171.549,
+        171.547
       ],
       "year_ago": 171.94,
       "lat": 43.386791615,
@@ -71335,10 +71310,8 @@
       "profondeur": 6.0,
       "dept": "32",
       "code_bss": "09793X0011/F",
-      "current": 98.425,
+      "current": 98.422,
       "history": [
-        98.472,
-        98.467,
         98.465,
         98.461,
         98.455,
@@ -71350,9 +71323,11 @@
         98.436,
         98.433,
         98.428,
-        98.425
+        98.425,
+        98.424,
+        98.422
       ],
-      "year_ago": 98.92,
+      "year_ago": 98.88,
       "lat": 43.668135616,
       "lng": -0.112822644,
       "color": "#ef4444"
@@ -71364,10 +71339,8 @@
       "profondeur": 150.0,
       "dept": "32",
       "code_bss": "BSS003AFAC/X",
-      "current": 96.231,
+      "current": 96.243,
       "history": [
-        96.246,
-        96.239,
         96.236,
         96.237,
         96.238,
@@ -71379,9 +71352,11 @@
         96.228,
         96.221,
         96.23,
-        96.231
+        96.231,
+        96.241,
+        96.243
       ],
-      "year_ago": 96.27,
+      "year_ago": 96.29,
       "lat": 43.756145,
       "lng": -0.027202,
       "color": "#ef4444"
@@ -71392,10 +71367,10 @@
     {
       "dept": "32",
       "lib_zone": "GERS",
-      "date": "2026-12-10",
-      "indice_global": 2,
-      "label_global": "Faible",
-      "color_global": "#a3e635",
+      "date": "2026-12-11",
+      "indice_global": 3,
+      "label_global": "Moyen",
+      "color_global": "#f59e0b",
       "taxa": {
         "Graminées": {
           "indice": 0,
@@ -71408,9 +71383,9 @@
           "color": "#94a3b8"
         },
         "Cyprès": {
-          "indice": 2,
-          "label": "Faible",
-          "color": "#a3e635"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Platane": {
           "indice": 0,
@@ -71438,9 +71413,9 @@
           "color": "#94a3b8"
         },
         "Bouleau": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
+          "indice": 3,
+          "label": "Moyen",
+          "color": "#f59e0b"
         },
         "Armoise": {
           "indice": 0,

@@ -3,7 +3,7 @@
   "nom": "Doubs",
   "slug": "doubs",
   "region": "Bourgogne-Franche-Comté",
-  "updated": "10/12/2026 à 01:33",
+  "updated": "11/12/2026 à 04:00",
   "score_eau": 98,
   "nb_communes": 570,
   "potable": [
@@ -41755,16 +41755,43 @@
   ],
   "nappes": [
     {
+      "nom": "Amagney",
+      "libelle": "Forage Communal (Amagney-25)",
+      "masse_eau": "Calcaires profonds des avants-mont dans la vallée du Doubs",
+      "profondeur": 181.0,
+      "dept": "25",
+      "code_bss": "05031X0072/F1",
+      "current": 243.451,
+      "history": [
+        244.912,
+        244.606,
+        244.378,
+        244.381,
+        244.207,
+        244.219,
+        244.002,
+        244.106,
+        243.792,
+        243.71,
+        243.516,
+        243.828,
+        243.478,
+        243.451
+      ],
+      "year_ago": 246.88,
+      "lat": 47.305118991,
+      "lng": 6.151726681,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Gennes",
       "libelle": "Forage Privé (Gennes-25)",
       "masse_eau": "Calcaires jurassiques BV Loue, Lison, Cusancin et RG Doubs d",
       "profondeur": 55.0,
       "dept": "25",
       "code_bss": "05035X0003/P1",
-      "current": 403.15,
+      "current": 404.589,
       "history": [
-        403.232,
-        403.215,
         403.204,
         403.193,
         403.182,
@@ -41776,12 +41803,14 @@
         403.15,
         403.139,
         403.146,
-        403.15
+        403.15,
+        403.163,
+        404.589
       ],
-      "year_ago": 404.01,
+      "year_ago": 403.66,
       "lat": 47.244179747,
       "lng": 6.144849917,
-      "color": "#ef4444"
+      "color": "#3b82f6"
     },
     {
       "nom": "Dommartin",
@@ -41790,10 +41819,8 @@
       "profondeur": 12.0,
       "dept": "25",
       "code_bss": "05573X0084/F.6",
-      "current": 807.81,
+      "current": 807.62,
       "history": [
-        807.844,
-        807.974,
         807.868,
         807.986,
         807.806,
@@ -41805,11 +41832,42 @@
         807.843,
         807.92,
         807.783,
-        807.81
+        807.81,
+        807.695,
+        807.62
       ],
-      "year_ago": 808.81,
+      "year_ago": 808.77,
       "lat": 46.918007558,
       "lng": 6.321361278,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Arc-et-Senans",
+      "libelle": "Forage Privé (Arc Et Senans-25)",
+      "masse_eau": "Alluvions de la basse vallée de la Loue entre Quingey et la ",
+      "profondeur": 10.7,
+      "dept": "25",
+      "code_bss": "05295X0025/Q5-17",
+      "current": 227.022,
+      "history": [
+        227.242,
+        227.211,
+        227.184,
+        227.162,
+        227.139,
+        227.12,
+        227.104,
+        227.088,
+        227.074,
+        227.062,
+        227.049,
+        227.039,
+        227.028,
+        227.022
+      ],
+      "year_ago": 228.06,
+      "lat": 47.018458548,
+      "lng": 5.756521893,
       "color": "#ef4444"
     },
     {
@@ -41836,7 +41894,7 @@
         562.478,
         574.161
       ],
-      "year_ago": 574.38,
+      "year_ago": 574.28,
       "lat": 47.175373697,
       "lng": 6.492803501,
       "color": "#ef4444"
@@ -41848,10 +41906,8 @@
       "profondeur": 80.0,
       "dept": "25",
       "code_bss": "05026X0013/F",
-      "current": 236.754,
+      "current": 237.909,
       "history": [
-        237.665,
-        237.608,
         237.531,
         237.449,
         237.363,
@@ -41863,69 +41919,13 @@
         236.982,
         236.908,
         236.836,
-        236.754
+        236.754,
+        236.745,
+        237.909
       ],
-      "year_ago": 241.06,
+      "year_ago": 240.91,
       "lat": 47.19185164,
       "lng": 5.918543818,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Vit",
-      "libelle": "Forage (Saint Vit-25)",
-      "masse_eau": "Alluvions de la vallée du Doubs",
-      "profondeur": 9.8,
-      "dept": "25",
-      "code_bss": "05025X0138/F",
-      "current": 215.615,
-      "history": [
-        215.842,
-        215.767,
-        215.815,
-        215.693,
-        215.778,
-        215.712,
-        215.759,
-        215.692,
-        215.737,
-        215.629,
-        215.716,
-        215.645,
-        215.69,
-        215.615
-      ],
-      "year_ago": 216.56,
-      "lat": 47.174807608,
-      "lng": 5.816207633,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Branne",
-      "libelle": "Puits Privé (Branne-25)",
-      "masse_eau": "Alluvions de la vallée du Doubs",
-      "profondeur": 4.38,
-      "dept": "25",
-      "code_bss": "04738X0150/P",
-      "current": 273.31,
-      "history": [
-        273.64,
-        273.61,
-        273.59,
-        273.57,
-        273.54,
-        273.52,
-        273.49,
-        273.46,
-        273.44,
-        273.41,
-        273.38,
-        273.36,
-        273.33,
-        273.31
-      ],
-      "year_ago": 273.89,
-      "lat": 47.374874593,
-      "lng": 6.466756673,
       "color": "#ef4444"
     },
     {
@@ -41935,10 +41935,8 @@
       "profondeur": 42.0,
       "dept": "25",
       "code_bss": "05301X0042/CN",
-      "current": 322.055,
+      "current": 323.243,
       "history": [
-        325.487,
-        325.191,
         324.837,
         324.411,
         324.013,
@@ -41950,11 +41948,71 @@
         322.604,
         322.43,
         322.216,
-        322.055
+        322.055,
+        321.901,
+        323.243
       ],
-      "year_ago": 330.4,
+      "year_ago": 329.88,
       "lat": 47.11920619,
       "lng": 6.119971519,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Branne",
+      "libelle": "Puits Privé (Branne-25)",
+      "masse_eau": "Alluvions de la vallée du Doubs",
+      "profondeur": 4.38,
+      "dept": "25",
+      "code_bss": "04738X0150/P",
+      "current": 273.32,
+      "history": [
+        273.59,
+        273.57,
+        273.54,
+        273.52,
+        273.49,
+        273.46,
+        273.44,
+        273.41,
+        273.38,
+        273.36,
+        273.33,
+        273.31,
+        273.29,
+        273.32
+      ],
+      "year_ago": 273.87,
+      "lat": 47.374874593,
+      "lng": 6.466756673,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Vit",
+      "libelle": "Forage (Saint Vit-25)",
+      "masse_eau": "Alluvions de la vallée du Doubs",
+      "profondeur": 9.8,
+      "dept": "25",
+      "code_bss": "05025X0138/F",
+      "current": 215.543,
+      "history": [
+        215.815,
+        215.693,
+        215.778,
+        215.712,
+        215.759,
+        215.692,
+        215.737,
+        215.629,
+        215.716,
+        215.645,
+        215.69,
+        215.615,
+        215.663,
+        215.543
+      ],
+      "year_ago": 216.61,
+      "lat": 47.174807608,
+      "lng": 5.816207633,
       "color": "#ef4444"
     },
     {
@@ -41964,10 +42022,8 @@
       "profondeur": 106.0,
       "dept": "25",
       "code_bss": "04738X0048/P",
-      "current": 272.44,
+      "current": 272.442,
       "history": [
-        272.756,
-        272.873,
         272.764,
         272.828,
         272.684,
@@ -41979,77 +42035,21 @@
         272.433,
         272.345,
         272.375,
-        272.44
+        272.44,
+        272.253,
+        272.442
       ],
-      "year_ago": 274.27,
+      "year_ago": 274.09,
       "lat": 47.376697806,
       "lng": 6.472392909,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Amagney",
-      "libelle": "Forage Communal (Amagney-25)",
-      "masse_eau": "Calcaires profonds des avants-mont dans la vallée du Doubs",
-      "profondeur": 181.0,
-      "dept": "25",
-      "code_bss": "05031X0072/F1",
-      "current": 243.451,
-      "history": [
-        244.912,
-        244.606,
-        244.378,
-        244.381,
-        244.207,
-        244.219,
-        244.002,
-        244.106,
-        243.792,
-        243.71,
-        243.516,
-        243.828,
-        243.478,
-        243.451
-      ],
-      "year_ago": 246.83,
-      "lat": 47.305118991,
-      "lng": 6.151726681,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Arc-et-Senans",
-      "libelle": "Forage Privé (Arc Et Senans-25)",
-      "masse_eau": "Alluvions de la basse vallée de la Loue entre Quingey et la ",
-      "profondeur": 10.7,
-      "dept": "25",
-      "code_bss": "05295X0025/Q5-17",
-      "current": 227.039,
-      "history": [
-        227.314,
-        227.277,
-        227.242,
-        227.211,
-        227.184,
-        227.162,
-        227.139,
-        227.12,
-        227.104,
-        227.088,
-        227.074,
-        227.062,
-        227.049,
-        227.039
-      ],
-      "year_ago": 228.3,
-      "lat": 47.018458548,
-      "lng": 5.756521893,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Abbans-Dessous",
+      "zone": "Adam-lès-Vercel",
       "dept": "25",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -42061,9 +42061,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -42071,9 +42071,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -42083,9 +42083,9 @@
       }
     },
     {
-      "zone": "Abbans-Dessus",
+      "zone": "Aïssey",
       "dept": "25",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -42097,9 +42097,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -42107,9 +42107,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -42119,9 +42119,9 @@
       }
     },
     {
-      "zone": "Abbenans",
+      "zone": "Les Alliés",
       "dept": "25",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -42133,9 +42133,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -42143,9 +42143,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -42155,9 +42155,9 @@
       }
     },
     {
-      "zone": "Abbévillers",
+      "zone": "Amathay-Vésigneux",
       "dept": "25",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -42169,9 +42169,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -42179,9 +42179,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -42191,9 +42191,9 @@
       }
     },
     {
-      "zone": "Accolans",
+      "zone": "Arçon",
       "dept": "25",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -42205,9 +42205,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -42215,9 +42215,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
