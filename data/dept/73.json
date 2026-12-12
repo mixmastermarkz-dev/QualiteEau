@@ -3,7 +3,7 @@
   "nom": "Savoie",
   "slug": "savoie",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "11/12/2026 à 04:00",
+  "updated": "12/12/2026 à 04:00",
   "score_eau": 100,
   "nb_communes": 272,
   "potable": [
@@ -21690,10 +21690,8 @@
       "profondeur": 8.37,
       "dept": "73",
       "code_bss": "07266X0052/PS4",
-      "current": 293.783,
+      "current": 293.76,
       "history": [
-        293.918,
-        293.906,
         293.895,
         293.887,
         293.874,
@@ -21705,7 +21703,9 @@
         293.811,
         293.805,
         293.795,
-        293.783
+        293.783,
+        293.771,
+        293.76
       ],
       "year_ago": 293.82,
       "lat": 45.566444711,
@@ -21719,10 +21719,8 @@
       "profondeur": 16.0,
       "dept": "73",
       "code_bss": "07256X0095/CHAMBE",
-      "current": 265.072,
+      "current": 265.045,
       "history": [
-        265.315,
-        265.336,
         265.248,
         265.281,
         265.234,
@@ -21734,9 +21732,11 @@
         265.182,
         265.15,
         265.115,
-        265.072
+        265.072,
+        264.994,
+        265.045
       ],
-      "year_ago": 265.25,
+      "year_ago": 265.23,
       "lat": 45.56905872,
       "lng": 5.915799718,
       "color": "#ef4444"
@@ -21748,10 +21748,8 @@
       "profondeur": 28.0,
       "dept": "73",
       "code_bss": "07494X0026/CRUET",
-      "current": 269.646,
+      "current": 269.578,
       "history": [
-        269.736,
-        269.787,
         269.886,
         269.851,
         269.744,
@@ -21763,9 +21761,11 @@
         269.795,
         269.789,
         269.755,
-        269.646
+        269.646,
+        269.57,
+        269.578
       ],
-      "year_ago": 269.78,
+      "year_ago": 269.81,
       "lat": 45.522193195,
       "lng": 6.104556772,
       "color": "#ef4444"
@@ -21773,18 +21773,126 @@
   ],
   "air": [
     {
-      "zone": "Chambéry",
+      "zone": "les Avanchers",
       "dept": "73",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Attignat-Oncin",
+      "dept": "73",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Aussois",
+      "dept": "73",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "La Chapelle-du-Mont-du-Chat",
+      "dept": "73",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "O₃": {
           "indice": 1,
@@ -21809,81 +21917,9 @@
       }
     },
     {
-      "zone": "Challes-les-Eaux",
+      "zone": "Arbin",
       "dept": "73",
-      "date": "2026-12-12",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Cevins",
-      "dept": "73",
-      "date": "2026-12-12",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Césarches",
-      "dept": "73",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -21903,42 +21939,6 @@
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Brison-Saint-Innocent",
-      "dept": "73",
-      "date": "2026-12-12",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
         },
         "PM2.5": {
           "indice": 2,

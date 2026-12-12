@@ -3,7 +3,7 @@
   "nom": "Sarthe",
   "slug": "sarthe",
   "region": "Pays de la Loire",
-  "updated": "11/12/2026 à 04:00",
+  "updated": "12/12/2026 à 04:00",
   "score_eau": 93,
   "nb_communes": 351,
   "potable": [
@@ -25532,6 +25532,35 @@
   ],
   "nappes": [
     {
+      "nom": "Cherré-Au",
+      "libelle": "Za Valmer",
+      "masse_eau": "Calcaires de l'Oxfordien dans l'Orne et Sarthe libres",
+      "profondeur": 56.75,
+      "dept": "72",
+      "code_bss": "03234X0535/PZ21",
+      "current": 95.445,
+      "history": [
+        95.459,
+        95.459,
+        95.453,
+        95.449,
+        95.444,
+        95.443,
+        95.438,
+        95.439,
+        95.444,
+        95.45,
+        95.453,
+        95.453,
+        95.46,
+        95.445
+      ],
+      "year_ago": 95.44,
+      "lat": 48.16876397,
+      "lng": 0.674841117,
+      "color": "#3b82f6"
+    },
+    {
       "nom": "Parcé-sur-Sarthe",
       "libelle": "La Richardiere",
       "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
@@ -25561,45 +25590,14 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Cherré-Au",
-      "libelle": "Za Valmer",
-      "masse_eau": "Calcaires de l'Oxfordien dans l'Orne et Sarthe libres",
-      "profondeur": 56.75,
-      "dept": "72",
-      "code_bss": "03234X0535/PZ21",
-      "current": 95.453,
-      "history": [
-        95.456,
-        95.459,
-        95.459,
-        95.459,
-        95.453,
-        95.449,
-        95.444,
-        95.443,
-        95.438,
-        95.439,
-        95.444,
-        95.45,
-        95.453,
-        95.453
-      ],
-      "year_ago": 95.43,
-      "lat": 48.16876397,
-      "lng": 0.674841117,
-      "color": "#3b82f6"
-    },
-    {
       "nom": "Lavernat",
       "libelle": "La Brosse",
       "masse_eau": "Craie du Séno-Turonien de l'unité du Loir libre",
       "profondeur": 65.0,
       "dept": "72",
       "code_bss": "03938X0035/PZ12",
-      "current": 108.626,
+      "current": 108.606,
       "history": [
-        108.478,
-        108.505,
         108.514,
         108.546,
         108.518,
@@ -25611,41 +25609,14 @@
         108.546,
         108.585,
         108.598,
-        108.626
+        108.626,
+        108.668,
+        108.606
       ],
-      "year_ago": 108.43,
+      "year_ago": 108.44,
       "lat": 47.719172037,
       "lng": 0.340983681,
       "color": "#3b82f6"
-    },
-    {
-      "nom": "Saint-Pierre-du-Lorouër",
-      "libelle": "Les Vaux Du Puits",
-      "masse_eau": "Sables et grès du Cénomanien captifs",
-      "profondeur": 104.0,
-      "dept": "72",
-      "code_bss": "03946X0015/PZ22",
-      "current": 74.134,
-      "history": [
-        74.108,
-        74.108,
-        74.108,
-        74.112,
-        74.108,
-        74.105,
-        74.1,
-        74.1,
-        74.099,
-        74.101,
-        74.108,
-        74.116,
-        74.129,
-        74.134
-      ],
-      "year_ago": 74.44,
-      "lat": 47.777476662,
-      "lng": 0.511490567,
-      "color": "#ef4444"
     },
     {
       "nom": "Théligny",
@@ -25654,10 +25625,8 @@
       "profondeur": 22.0,
       "dept": "72",
       "code_bss": "03241X2011/PZ32",
-      "current": 160.172,
+      "current": 160.17,
       "history": [
-        160.176,
-        160.177,
         160.174,
         160.175,
         160.168,
@@ -25669,11 +25638,42 @@
         160.166,
         160.171,
         160.172,
-        160.172
+        160.172,
+        160.178,
+        160.17
       ],
-      "year_ago": 160.33,
+      "year_ago": 160.32,
       "lat": 48.177508863,
       "lng": 0.804284453,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Pierre-du-Lorouër",
+      "libelle": "Les Vaux Du Puits",
+      "masse_eau": "Sables et grès du Cénomanien captifs",
+      "profondeur": 104.0,
+      "dept": "72",
+      "code_bss": "03946X0015/PZ22",
+      "current": 74.155,
+      "history": [
+        74.108,
+        74.112,
+        74.108,
+        74.105,
+        74.1,
+        74.1,
+        74.099,
+        74.101,
+        74.108,
+        74.116,
+        74.129,
+        74.134,
+        74.157,
+        74.155
+      ],
+      "year_ago": 74.44,
+      "lat": 47.777476662,
+      "lng": 0.511490567,
       "color": "#ef4444"
     },
     {
@@ -25683,10 +25683,8 @@
       "profondeur": 12.0,
       "dept": "72",
       "code_bss": "03586X0145/P2",
-      "current": 52.568,
+      "current": 52.558,
       "history": [
-        52.581,
-        52.582,
         52.585,
         52.584,
         52.576,
@@ -25698,69 +25696,13 @@
         52.558,
         52.563,
         52.563,
-        52.568
+        52.568,
+        52.579,
+        52.558
       ],
       "year_ago": 52.58,
       "lat": 47.958210217,
       "lng": 0.140557071,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Pierre-des-Bois",
-      "libelle": "La Culloterie",
-      "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
-      "profondeur": 27.4,
-      "dept": "72",
-      "code_bss": "03577X0012/PZ13",
-      "current": 53.808,
-      "history": [
-        53.801,
-        53.8,
-        53.8,
-        53.8,
-        53.799,
-        53.801,
-        53.799,
-        53.8,
-        53.801,
-        53.803,
-        53.803,
-        53.804,
-        53.806,
-        53.808
-      ],
-      "year_ago": 53.96,
-      "lat": 47.947529293,
-      "lng": -0.133255608,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Conlie",
-      "libelle": "Le Camp Des Bretons",
-      "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
-      "profondeur": 62.5,
-      "dept": "72",
-      "code_bss": "03218X0022/PZ23",
-      "current": 115.496,
-      "history": [
-        115.477,
-        115.481,
-        115.481,
-        115.485,
-        115.487,
-        115.492,
-        115.487,
-        115.487,
-        115.483,
-        115.491,
-        115.486,
-        115.492,
-        115.494,
-        115.496
-      ],
-      "year_ago": 115.72,
-      "lat": 48.132628279,
-      "lng": -0.034581042,
       "color": "#ef4444"
     },
     {
@@ -25770,10 +25712,8 @@
       "profondeur": 36.0,
       "dept": "72",
       "code_bss": "03593X0017/PZ14",
-      "current": 124.097,
+      "current": 124.098,
       "history": [
-        123.971,
-        123.98,
         123.995,
         124.009,
         124,
@@ -25785,11 +25725,71 @@
         124.027,
         124.059,
         124.079,
-        124.097
+        124.097,
+        124.135,
+        124.098
       ],
       "year_ago": 124.53,
       "lat": 47.970855817,
       "lng": 0.542855824,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Conlie",
+      "libelle": "Le Camp Des Bretons",
+      "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
+      "profondeur": 62.5,
+      "dept": "72",
+      "code_bss": "03218X0022/PZ23",
+      "current": 115.503,
+      "history": [
+        115.487,
+        115.492,
+        115.487,
+        115.487,
+        115.483,
+        115.491,
+        115.486,
+        115.492,
+        115.494,
+        115.496,
+        115.493,
+        115.504,
+        115.507,
+        115.503
+      ],
+      "year_ago": 115.71,
+      "lat": 48.132628279,
+      "lng": -0.034581042,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Pierre-des-Bois",
+      "libelle": "La Culloterie",
+      "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
+      "profondeur": 27.4,
+      "dept": "72",
+      "code_bss": "03577X0012/PZ13",
+      "current": 53.813,
+      "history": [
+        53.8,
+        53.8,
+        53.799,
+        53.801,
+        53.799,
+        53.8,
+        53.801,
+        53.803,
+        53.803,
+        53.804,
+        53.806,
+        53.808,
+        53.811,
+        53.813
+      ],
+      "year_ago": 53.96,
+      "lat": 47.947529293,
+      "lng": -0.133255608,
       "color": "#ef4444"
     },
     {
@@ -25799,10 +25799,8 @@
       "profondeur": 85.0,
       "dept": "72",
       "code_bss": "04253X0550/PZ24",
-      "current": 50.17,
+      "current": 50.18,
       "history": [
-        50.03,
-        50.03,
         50.04,
         50.06,
         50.06,
@@ -25814,12 +25812,14 @@
         50.09,
         50.13,
         50.15,
-        50.17
+        50.17,
+        50.22,
+        50.18
       ],
       "year_ago": 50.17,
       "lat": 47.654469501,
       "lng": 0.213676188,
-      "color": "#ef4444"
+      "color": "#3b82f6"
     },
     {
       "nom": "Le Luart",
@@ -25828,10 +25828,8 @@
       "profondeur": 149.0,
       "dept": "72",
       "code_bss": "03237X0021/PZ16",
-      "current": 82.455,
+      "current": 82.501,
       "history": [
-        82.249,
-        82.267,
         82.271,
         82.297,
         82.288,
@@ -25843,40 +25841,13 @@
         82.351,
         82.387,
         82.422,
-        82.455
+        82.455,
+        82.509,
+        82.501
       ],
       "year_ago": 83.62,
       "lat": 48.077359403,
       "lng": 0.598672785,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Coulans-sur-Gée",
-      "libelle": "La Croix Menuaux B",
-      "masse_eau": "Calcaires du Lias et Dogger mayennais et sarthois captifs",
-      "profondeur": 124.0,
-      "dept": "72",
-      "code_bss": "03581X0026/PZ5B",
-      "current": 61.1,
-      "history": [
-        60.936,
-        60.95,
-        60.951,
-        60.973,
-        60.961,
-        60.971,
-        60.96,
-        60.97,
-        60.96,
-        60.99,
-        61.01,
-        61.04,
-        61.07,
-        61.1
-      ],
-      "year_ago": 61.38,
-      "lat": 47.996406482,
-      "lng": 0.019607987,
       "color": "#ef4444"
     },
     {
@@ -25886,10 +25857,8 @@
       "profondeur": 22.5,
       "dept": "72",
       "code_bss": "02873X0005/PZ6",
-      "current": 107.692,
+      "current": 107.693,
       "history": [
-        107.727,
-        107.74,
         107.727,
         107.747,
         107.744,
@@ -25901,11 +25870,42 @@
         107.704,
         107.704,
         107.685,
-        107.692
+        107.692,
+        107.686,
+        107.693
       ],
-      "year_ago": 107.77,
+      "year_ago": 107.78,
       "lat": 48.33179177,
       "lng": 0.261465244,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Coulans-sur-Gée",
+      "libelle": "La Croix Menuaux B",
+      "masse_eau": "Calcaires du Lias et Dogger mayennais et sarthois captifs",
+      "profondeur": 124.0,
+      "dept": "72",
+      "code_bss": "03581X0026/PZ5B",
+      "current": 61.14,
+      "history": [
+        60.951,
+        60.973,
+        60.961,
+        60.971,
+        60.96,
+        60.97,
+        60.96,
+        60.99,
+        61.01,
+        61.04,
+        61.07,
+        61.1,
+        61.15,
+        61.14
+      ],
+      "year_ago": 61.39,
+      "lat": 47.996406482,
+      "lng": 0.019607987,
       "color": "#ef4444"
     },
     {
@@ -25915,10 +25915,8 @@
       "profondeur": 26.0,
       "dept": "72",
       "code_bss": "03228X0048/F",
-      "current": 55.106,
+      "current": 55.103,
       "history": [
-        55.081,
-        55.089,
         55.081,
         55.083,
         55.087,
@@ -25930,7 +25928,9 @@
         55.098,
         55.105,
         55.103,
-        55.106
+        55.106,
+        55.103,
+        55.103
       ],
       "year_ago": 55.09,
       "lat": 48.072632,
@@ -25946,8 +25946,6 @@
       "code_bss": "03213X0011/ST-AEP",
       "current": 123.688,
       "history": [
-        123.685,
-        123.691,
         123.694,
         123.694,
         123.69,
@@ -25958,6 +25956,8 @@
         123.688,
         123.69,
         123.686,
+        123.688,
+        123.688,
         123.688,
         123.688
       ],
@@ -25973,10 +25973,8 @@
       "profondeur": 55.0,
       "dept": "72",
       "code_bss": "03937X0031/PZ",
-      "current": 39.139,
+      "current": 39.163,
       "history": [
-        38.981,
-        38.987,
         39.004,
         39.017,
         39.019,
@@ -25988,9 +25986,11 @@
         39.068,
         39.094,
         39.114,
-        39.139
+        39.139,
+        39.176,
+        39.163
       ],
-      "year_ago": 39.67,
+      "year_ago": 39.68,
       "lat": 47.700221621,
       "lng": 0.196024218,
       "color": "#ef4444"
@@ -26002,10 +26002,8 @@
       "profondeur": 162.0,
       "dept": "72",
       "code_bss": "03593X0055/PZ",
-      "current": 112.213,
+      "current": 112.24,
       "history": [
-        112.196,
-        112.194,
         112.19,
         112.192,
         112.186,
@@ -26017,40 +26015,13 @@
         112.178,
         112.187,
         112.2,
-        112.213
+        112.213,
+        112.237,
+        112.24
       ],
       "year_ago": 112.45,
       "lat": 47.971501323,
       "lng": 0.543302537,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Villaines-sous-Malicorne",
-      "libelle": "Les Lilas",
-      "masse_eau": "Sables et grès du Cénomanien captifs",
-      "profondeur": 120.0,
-      "dept": "72",
-      "code_bss": "03927X0055/PZ",
-      "current": 52.904,
-      "history": [
-        52.849,
-        52.853,
-        52.857,
-        52.862,
-        52.861,
-        52.863,
-        52.863,
-        52.867,
-        52.867,
-        52.874,
-        52.879,
-        52.885,
-        52.895,
-        52.904
-      ],
-      "year_ago": 52.97,
-      "lat": 47.73642944,
-      "lng": -0.116746522,
       "color": "#ef4444"
     },
     {
@@ -26060,10 +26031,8 @@
       "profondeur": 40.0,
       "dept": "72",
       "code_bss": "03928X0026/PZ",
-      "current": 77.075,
+      "current": 77.086,
       "history": [
-        77.045,
-        77.047,
         77.047,
         77.051,
         77.048,
@@ -26075,11 +26044,42 @@
         77.052,
         77.06,
         77.067,
-        77.075
+        77.075,
+        77.087,
+        77.086
       ],
-      "year_ago": 77.16,
+      "year_ago": 77.17,
       "lat": 47.763751629,
       "lng": -0.022459127,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Villaines-sous-Malicorne",
+      "libelle": "Les Lilas",
+      "masse_eau": "Sables et grès du Cénomanien captifs",
+      "profondeur": 120.0,
+      "dept": "72",
+      "code_bss": "03927X0055/PZ",
+      "current": 52.917,
+      "history": [
+        52.857,
+        52.862,
+        52.861,
+        52.863,
+        52.863,
+        52.867,
+        52.867,
+        52.874,
+        52.879,
+        52.885,
+        52.895,
+        52.904,
+        52.914,
+        52.917
+      ],
+      "year_ago": 52.97,
+      "lat": 47.73642944,
+      "lng": -0.116746522,
       "color": "#ef4444"
     },
     {
@@ -26089,10 +26089,8 @@
       "profondeur": 101.0,
       "dept": "72",
       "code_bss": "03936X0056/PZ",
-      "current": 45.079,
+      "current": 45.104,
       "history": [
-        44.991,
-        44.993,
         44.997,
         45.007,
         45.006,
@@ -26104,9 +26102,11 @@
         45.017,
         45.04,
         45.064,
-        45.079
+        45.079,
+        45.112,
+        45.104
       ],
-      "year_ago": 45.21,
+      "year_ago": 45.22,
       "lat": 47.739598242,
       "lng": 0.136412631,
       "color": "#ef4444"
@@ -26118,10 +26118,8 @@
       "profondeur": 182.0,
       "dept": "72",
       "code_bss": "04253X0549/PZ",
-      "current": 40.351,
+      "current": 40.378,
       "history": [
-        40.229,
-        40.238,
         40.247,
         40.258,
         40.258,
@@ -26133,9 +26131,11 @@
         40.309,
         40.322,
         40.336,
-        40.351
+        40.351,
+        40.375,
+        40.378
       ],
-      "year_ago": 41.13,
+      "year_ago": 41.14,
       "lat": 47.654479221,
       "lng": 0.213715748,
       "color": "#ef4444"
@@ -26143,9 +26143,9 @@
   ],
   "air": [
     {
-      "zone": "Aigné",
+      "zone": "Ruaudin",
       "dept": "72",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -26179,9 +26179,9 @@
       }
     },
     {
-      "zone": "Allonnes",
+      "zone": "Pruillé-le-Chétif",
       "dept": "72",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -26215,9 +26215,9 @@
       }
     },
     {
-      "zone": "Ardenay-sur-Mérize",
+      "zone": "Montfort-le-Gesnois",
       "dept": "72",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -26251,9 +26251,9 @@
       }
     },
     {
-      "zone": "Arnage",
+      "zone": "Parigné-l'Évêque",
       "dept": "72",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -26287,9 +26287,9 @@
       }
     },
     {
-      "zone": "Ballon",
+      "zone": "Nuillé-le-Jalais",
       "dept": "72",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",

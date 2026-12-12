@@ -3,7 +3,7 @@
   "nom": "Hautes-Alpes",
   "slug": "hautes-alpes",
   "region": "Provence-Alpes-Côte d'Azur",
-  "updated": "11/12/2026 à 04:00",
+  "updated": "12/12/2026 à 04:00",
   "score_eau": 99,
   "nb_communes": 162,
   "potable": [
@@ -13624,45 +13624,14 @@
       "color": "#3b82f6"
     },
     {
-      "nom": "Aspremont",
-      "libelle": "Aspremont - Parking",
-      "masse_eau": "Alluvions du Buëch",
-      "profondeur": 11.0,
-      "dept": "05",
-      "code_bss": "08688X0023/PZ1",
-      "current": 718.66,
-      "history": [
-        718.74,
-        718.73,
-        718.72,
-        718.72,
-        718.71,
-        718.7,
-        718.7,
-        718.69,
-        718.69,
-        718.68,
-        718.68,
-        718.67,
-        718.66,
-        718.66
-      ],
-      "year_ago": 718.73,
-      "lat": 44.493443917,
-      "lng": 5.728933099,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Saint-Jean-Saint-Nicolas",
       "libelle": "Saint-Jean-Saint-Nicolas - Les Ricous",
       "masse_eau": "Alluvions du Drac amont et Séveraisse",
       "profondeur": 20.0,
       "dept": "05",
       "code_bss": "08466X0009/F2",
-      "current": 1159.05,
+      "current": 1159.03,
       "history": [
-        1159.4,
-        1159.37,
         1159.33,
         1159.3,
         1159.26,
@@ -13674,11 +13643,42 @@
         1159.12,
         1159.1,
         1159.07,
-        1159.05
+        1159.05,
+        1159.04,
+        1159.03
       ],
-      "year_ago": 1159.47,
+      "year_ago": 1159.44,
       "lat": 44.680949438,
       "lng": 6.260818821,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Aspremont",
+      "libelle": "Aspremont - Parking",
+      "masse_eau": "Alluvions du Buëch",
+      "profondeur": 11.0,
+      "dept": "05",
+      "code_bss": "08688X0023/PZ1",
+      "current": 718.66,
+      "history": [
+        718.72,
+        718.72,
+        718.71,
+        718.7,
+        718.7,
+        718.69,
+        718.69,
+        718.68,
+        718.68,
+        718.67,
+        718.66,
+        718.66,
+        718.66,
+        718.66
+      ],
+      "year_ago": 718.71,
+      "lat": 44.493443917,
+      "lng": 5.728933099,
       "color": "#ef4444"
     },
     {
@@ -13688,10 +13688,8 @@
       "profondeur": 15.0,
       "dept": "05",
       "code_bss": "08471X0034/P5",
-      "current": 951.72,
+      "current": 951.69,
       "history": [
-        951.93,
-        951.91,
         951.9,
         951.88,
         951.87,
@@ -13703,7 +13701,9 @@
         951.77,
         951.75,
         951.74,
-        951.72
+        951.72,
+        951.7,
+        951.69
       ],
       "year_ago": 952.16,
       "lat": 44.776271664,
@@ -13717,10 +13717,8 @@
       "profondeur": 6.3,
       "dept": "05",
       "code_bss": "09172X0078/P",
-      "current": 492.05,
+      "current": 492.04,
       "history": [
-        492.19,
-        492.18,
         492.16,
         492.15,
         492.14,
@@ -13732,9 +13730,11 @@
         492.07,
         492.07,
         492.06,
-        492.05
+        492.05,
+        492.04,
+        492.04
       ],
-      "year_ago": 491.65,
+      "year_ago": 491.64,
       "lat": 44.231230139,
       "lng": 5.862949573,
       "color": "#3b82f6"
@@ -13742,13 +13742,13 @@
   ],
   "air": [
     {
-      "zone": "Saxi-Bourdon",
+      "zone": "La Rochette",
       "dept": "05",
-      "date": "2026-12-12",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "ATMO Bourgogne-Franche-Comté",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "AtmoSud",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -13756,9 +13756,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -13778,13 +13778,13 @@
       }
     },
     {
-      "zone": "Sémelay",
+      "zone": "Rosans",
       "dept": "05",
-      "date": "2026-12-12",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "ATMO Bourgogne-Franche-Comté",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "AtmoSud",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -13792,9 +13792,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -13814,13 +13814,13 @@
       }
     },
     {
-      "zone": "Sermages",
+      "zone": "Rousset",
       "dept": "05",
-      "date": "2026-12-12",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "ATMO Bourgogne-Franche-Comté",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "AtmoSud",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -13828,9 +13828,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -13850,13 +13850,13 @@
       }
     },
     {
-      "zone": "Sermoise-sur-Loire",
+      "zone": "Saint-André-d'Embrun",
       "dept": "05",
-      "date": "2026-12-12",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "ATMO Bourgogne-Franche-Comté",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "AtmoSud",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -13864,9 +13864,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -13886,13 +13886,13 @@
       }
     },
     {
-      "zone": "Sichamps",
+      "zone": "Saint-André-de-Rosans",
       "dept": "05",
-      "date": "2026-12-12",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "ATMO Bourgogne-Franche-Comté",
+      "date": "2026-12-13",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "AtmoSud",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -13900,9 +13900,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,

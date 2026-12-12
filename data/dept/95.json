@@ -3,7 +3,7 @@
   "nom": "Val-d'Oise",
   "slug": "val-d-oise",
   "region": "Île-de-France",
-  "updated": "11/12/2026 à 04:00",
+  "updated": "12/12/2026 à 04:00",
   "score_eau": 93,
   "nb_communes": 191,
   "potable": [
@@ -16038,10 +16038,8 @@
       "profondeur": 24.0,
       "dept": "95",
       "code_bss": "01258X0020/S1",
-      "current": 47.155,
+      "current": 47.132,
       "history": [
-        47.427,
-        47.408,
         47.391,
         47.377,
         47.352,
@@ -16053,40 +16051,13 @@
         47.213,
         47.195,
         47.174,
-        47.155
+        47.155,
+        47.151,
+        47.132
       ],
-      "year_ago": 47.93,
+      "year_ago": 47.87,
       "lat": 49.197517023,
       "lng": 1.711584185,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Théméricourt",
-      "libelle": "Piézomètre De La Place Roland Vasseur (Théméricourt - 95)",
-      "masse_eau": "Éocène et Craie du Vexin français",
-      "profondeur": 30.0,
-      "dept": "95",
-      "code_bss": "01522X0069/PZ2008",
-      "current": 64.991,
-      "history": [
-        64.885,
-        64.896,
-        64.905,
-        64.918,
-        64.923,
-        64.93,
-        64.932,
-        64.94,
-        64.942,
-        64.949,
-        64.957,
-        64.967,
-        64.98,
-        64.991
-      ],
-      "year_ago": 67.77,
-      "lat": 49.083846437,
-      "lng": 1.897575713,
       "color": "#ef4444"
     },
     {
@@ -16096,10 +16067,8 @@
       "profondeur": 630.0,
       "dept": "95",
       "code_bss": "01531X0047/F",
-      "current": 45.306,
+      "current": 45.35,
       "history": [
-        45.218,
-        45.219,
         45.213,
         45.228,
         45.221,
@@ -16111,7 +16080,9 @@
         45.242,
         45.264,
         45.298,
-        45.306
+        45.306,
+        45.37,
+        45.35
       ],
       "year_ago": 46.22,
       "lat": 49.105984547,
@@ -16142,20 +16113,49 @@
         81.963,
         81.948
       ],
-      "year_ago": 82.72,
+      "year_ago": 82.73,
       "lat": 49.06908557,
       "lng": 2.488423943,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Théméricourt",
+      "libelle": "Piézomètre De La Place Roland Vasseur (Théméricourt - 95)",
+      "masse_eau": "Éocène et Craie du Vexin français",
+      "profondeur": 30.0,
+      "dept": "95",
+      "code_bss": "01522X0069/PZ2008",
+      "current": 65.012,
+      "history": [
+        64.905,
+        64.918,
+        64.923,
+        64.93,
+        64.932,
+        64.94,
+        64.942,
+        64.949,
+        64.957,
+        64.967,
+        64.98,
+        64.991,
+        65.007,
+        65.012
+      ],
+      "year_ago": 67.77,
+      "lat": 49.083846437,
+      "lng": 1.897575713,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Domont",
+      "zone": "Labbeville",
       "dept": "95",
-      "date": "2026-12-11",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-12",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
@@ -16164,9 +16164,45 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Domont",
+      "dept": "95",
+      "date": "2026-12-12",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -16188,10 +16224,10 @@
     {
       "zone": "Arthies",
       "dept": "95",
-      "date": "2026-12-11",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-12",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
@@ -16200,9 +16236,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -16224,10 +16260,10 @@
     {
       "zone": "Presles",
       "dept": "95",
-      "date": "2026-12-11",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-12",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
@@ -16236,9 +16272,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -16258,12 +16294,12 @@
       }
     },
     {
-      "zone": "Moussy",
+      "zone": "Condécourt",
       "dept": "95",
-      "date": "2026-12-11",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-12",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Airparif",
       "polluants": {
         "NO₂": {
@@ -16272,45 +16308,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Épiais-Lès-Louvres",
-      "dept": "95",
-      "date": "2026-12-11",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
