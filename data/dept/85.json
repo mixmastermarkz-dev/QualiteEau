@@ -3,7 +3,7 @@
   "nom": "Vendée",
   "slug": "vendee",
   "region": "Pays de la Loire",
-  "updated": "12/12/2026 à 04:00",
+  "updated": "13/12/2026 à 02:46",
   "score_eau": 96,
   "nb_communes": 256,
   "potable": [
@@ -42031,140 +42031,50 @@
       "score": 80,
       "score_color": "#10b981",
       "score_label": "Bonne"
-    },
-    {
-      "nom": "LONGEVES A SERIGNE",
-      "dept": "85",
-      "lat": 46.489119623,
-      "lon": -0.857316356,
-      "nom_cours_eau": "LONGEVES",
-      "parametres": {
-        "Phosphore": {
-          "valeur": 0.1,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 94.0,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "pH": {
-          "valeur": 8.0,
-          "unite": "pH",
-          "color": "#10b981",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "Ammonium": {
-          "valeur": 4.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "MES": {
-          "valeur": 471.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 11.7,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "Temp. eau": {
-          "valeur": 6.6,
-          "unite": "°C",
-          "color": "#10b981",
-          "date": "2024-12-12",
-          "realtime": false
-        },
-        "Nitrates": {
-          "valeur": 24.0,
-          "unite": "mg/L",
-          "color": "#f59e0b",
-          "date": "2024-12-12",
-          "realtime": false
-        }
-      },
-      "historique": {
-        "Phosphore": [
-          {
-            "date": "2024-12-12",
-            "valeur": 0.1,
-            "color": "#10b981"
-          }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2024-12-12",
-            "valeur": 94.0,
-            "color": "#10b981"
-          }
-        ],
-        "pH": [
-          {
-            "date": "2024-12-12",
-            "valeur": 8.0,
-            "color": "#10b981"
-          }
-        ],
-        "Ammonium": [
-          {
-            "date": "2024-12-12",
-            "valeur": 4.0,
-            "color": "#ef4444"
-          }
-        ],
-        "MES": [
-          {
-            "date": "2024-12-12",
-            "valeur": 471.0,
-            "color": "#ef4444"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2024-12-12",
-            "valeur": 11.7,
-            "color": "#10b981"
-          }
-        ],
-        "Temp. eau": [
-          {
-            "date": "2024-12-12",
-            "valeur": 6.6,
-            "color": "#10b981"
-          }
-        ],
-        "Nitrates": [
-          {
-            "date": "2024-12-12",
-            "valeur": 24.0,
-            "color": "#f59e0b"
-          }
-        ]
-      },
-      "score": 69,
-      "score_color": "#f59e0b",
-      "score_label": "Moyenne"
     }
   ],
   "nappes": [],
   "air": [
     {
-      "zone": "l'Aiguillon-sur-Vie",
+      "zone": "Doix",
       "dept": "85",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
+      "indice": 1,
+      "label": "bon",
+      "color": "#50f0e6",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Dompierre-sur-Yon",
+      "dept": "85",
+      "date": "2026-12-14",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -42198,9 +42108,9 @@
       }
     },
     {
-      "zone": "Aizenay",
+      "zone": "les Epesses",
       "dept": "85",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -42234,9 +42144,9 @@
       }
     },
     {
-      "zone": "Apremont",
+      "zone": "Falleron",
       "dept": "85",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -42270,45 +42180,9 @@
       }
     },
     {
-      "zone": "Aubigny",
+      "zone": "le Fenouiller",
       "dept": "85",
-      "date": "2026-12-13",
-      "indice": 2,
-      "label": "moyen",
-      "color": "#50ccaa",
-      "source": "Air Pays de la Loire",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Auzay",
-      "dept": "85",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",

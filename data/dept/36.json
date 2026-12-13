@@ -3,7 +3,7 @@
   "nom": "Indre",
   "slug": "indre",
   "region": "Centre-Val de Loire",
-  "updated": "12/12/2026 à 04:00",
+  "updated": "13/12/2026 à 02:46",
   "score_eau": 96,
   "nb_communes": 241,
   "potable": [
@@ -20937,11 +20937,6 @@
             "date": "2025-08-07",
             "valeur": 8.0,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-12",
-            "valeur": 8.2,
-            "color": "#10b981"
           }
         ],
         "Temp. eau": [
@@ -20953,11 +20948,6 @@
           {
             "date": "2025-08-07",
             "valeur": 18.2,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-12",
-            "valeur": 6.8,
             "color": "#10b981"
           }
         ],
@@ -20971,11 +20961,6 @@
             "date": "2025-08-07",
             "valeur": 8.5,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-12",
-            "valeur": 11.6,
-            "color": "#10b981"
           }
         ],
         "MES": [
@@ -20988,11 +20973,6 @@
             "date": "2025-08-07",
             "valeur": 657.0,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-12",
-            "valeur": 576.0,
-            "color": "#ef4444"
           }
         ],
         "O2 saturation": [
@@ -21004,11 +20984,6 @@
           {
             "date": "2025-08-07",
             "valeur": 89.0,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-12",
-            "valeur": 93.6,
             "color": "#10b981"
           }
         ]
@@ -21541,74 +21516,14 @@
   ],
   "nappes": [
     {
-      "nom": "Montgivray",
-      "libelle": "Les Ribattes   Aep Montgivray - 36",
-      "masse_eau": "Grès et arkoses du Berry captifs",
-      "profondeur": 38.5,
-      "dept": "36",
-      "code_bss": "05943X0006/FAEP1",
-      "current": 197.854,
-      "history": [
-        197.802,
-        197.812,
-        197.806,
-        197.803,
-        197.795,
-        197.799,
-        197.792,
-        197.801,
-        197.803,
-        197.818,
-        197.826,
-        197.84,
-        197.863,
-        197.854
-      ],
-      "year_ago": 198.03,
-      "lat": 46.603320222,
-      "lng": 1.982389072,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Nohant-Vic",
-      "libelle": "Nohant-Vic F1",
-      "masse_eau": "Grès et arkoses du Trias du Berry libres",
-      "profondeur": 131.7,
-      "dept": "36",
-      "code_bss": "05716X0008/F1",
-      "current": 206.06,
-      "history": [
-        206,
-        206.01,
-        206,
-        206,
-        205.99,
-        205.99,
-        205.98,
-        205.99,
-        205.99,
-        206,
-        206.02,
-        206.03,
-        206.07,
-        206.06
-      ],
-      "year_ago": 206.3,
-      "lat": 46.638596213,
-      "lng": 1.959874698,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Nohant-Vic",
       "libelle": "Nohant-Vic F2",
       "masse_eau": "Calcaires et marnes du Lias et Dogger mayennais et sarthois ",
       "profondeur": 31.09,
       "dept": "36",
       "code_bss": "05716X0009/F2",
-      "current": 190.43,
+      "current": 190.41,
       "history": [
-        190.37,
-        190.38,
         190.38,
         190.38,
         190.37,
@@ -21620,9 +21535,69 @@
         190.39,
         190.4,
         190.43,
-        190.43
+        190.43,
+        190.43,
+        190.41
       ],
-      "year_ago": 191.79,
+      "year_ago": 191.8,
+      "lat": 46.638596213,
+      "lng": 1.959874698,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Montgivray",
+      "libelle": "Les Ribattes   Aep Montgivray - 36",
+      "masse_eau": "Grès et arkoses du Berry captifs",
+      "profondeur": 38.5,
+      "dept": "36",
+      "code_bss": "05943X0006/FAEP1",
+      "current": 197.832,
+      "history": [
+        197.806,
+        197.803,
+        197.795,
+        197.799,
+        197.792,
+        197.801,
+        197.803,
+        197.818,
+        197.826,
+        197.84,
+        197.863,
+        197.854,
+        197.841,
+        197.832
+      ],
+      "year_ago": 198.0,
+      "lat": 46.603320222,
+      "lng": 1.982389072,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Nohant-Vic",
+      "libelle": "Nohant-Vic F1",
+      "masse_eau": "Grès et arkoses du Trias du Berry libres",
+      "profondeur": 131.7,
+      "dept": "36",
+      "code_bss": "05716X0008/F1",
+      "current": 206.04,
+      "history": [
+        206,
+        206,
+        205.99,
+        205.99,
+        205.98,
+        205.99,
+        205.99,
+        206,
+        206.02,
+        206.03,
+        206.07,
+        206.06,
+        206.07,
+        206.04
+      ],
+      "year_ago": 206.27,
       "lat": 46.638596213,
       "lng": 1.959874698,
       "color": "#ef4444"
@@ -21634,10 +21609,8 @@
       "profondeur": 16.2,
       "dept": "36",
       "code_bss": "05445X0081/P1",
-      "current": 121.151,
+      "current": 121.164,
       "history": [
-        121.043,
-        121.056,
         121.062,
         121.066,
         121.078,
@@ -21649,40 +21622,42 @@
         121.124,
         121.132,
         121.145,
-        121.151
+        121.151,
+        121.156,
+        121.164
       ],
-      "year_ago": 126.23,
+      "year_ago": 126.24,
       "lat": 46.842255252,
       "lng": 1.441728424,
       "color": "#ef4444"
     },
     {
-      "nom": "Arthon",
-      "libelle": "Les Grands Chezeaux (Petit Pont) - Aep N.2 Arthon - 36",
-      "masse_eau": "Calcaires et marnes du Dogger et Jurassique supérieur de l'i",
-      "profondeur": 100.0,
+      "nom": "Maillet",
+      "libelle": "Vavre -  Aep Vavre  N 1 - Parcelle 1369 - Station Maillet - 36",
+      "masse_eau": "Grès et arkoses du Berry captifs",
+      "profondeur": 138.86,
       "dept": "36",
-      "code_bss": "05707X0009/FAEP2",
-      "current": 132.54,
+      "code_bss": "05933X0006/FAEP3",
+      "current": 151.008,
       "history": [
-        132.72,
-        132.68,
-        118.4,
-        132.7,
-        132.64,
-        132.74,
-        118.63,
-        132.72,
-        132.72,
-        132.56,
-        118.36,
-        132.7,
-        132.7,
-        132.54
+        151.415,
+        151.836,
+        152.166,
+        150.892,
+        145.719,
+        149.872,
+        146.036,
+        151.169,
+        152.138,
+        151.023,
+        145.485,
+        146.242,
+        151.555,
+        151.008
       ],
-      "year_ago": 133.55,
-      "lat": 46.693542541,
-      "lng": 1.699383787,
+      "year_ago": 155.93,
+      "lat": 46.573250636,
+      "lng": 1.678606274,
       "color": "#ef4444"
     },
     {
@@ -21709,10 +21684,39 @@
         97.571,
         97.574
       ],
-      "year_ago": 100.17,
+      "year_ago": 100.52,
       "lat": 46.629179138,
       "lng": 1.171335264,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Baudres",
+      "libelle": "Montplaisir F3 Baudres - 36",
+      "masse_eau": "Sables et grès du Cénomanien captifs",
+      "profondeur": 107.5,
+      "dept": "36",
+      "code_bss": "05176X0033/FAEP3",
+      "current": 124.433,
+      "history": [
+        124.41,
+        124.391,
+        124.4,
+        124.384,
+        124.393,
+        124.389,
+        124.414,
+        124.412,
+        124.423,
+        124.433,
+        124.438,
+        124.436,
+        124.44,
+        124.433
+      ],
+      "year_ago": 123.26,
+      "lat": 47.057696687,
+      "lng": 1.578307762,
+      "color": "#3b82f6"
     },
     {
       "nom": "Châtillon-sur-Indre",
@@ -21738,39 +21742,10 @@
         93.078,
         93.078
       ],
-      "year_ago": 94.06,
+      "year_ago": 94.04,
       "lat": 46.984259105,
       "lng": 1.153598151,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Baudres",
-      "libelle": "Montplaisir F3 Baudres - 36",
-      "masse_eau": "Sables et grès du Cénomanien captifs",
-      "profondeur": 107.5,
-      "dept": "36",
-      "code_bss": "05176X0033/FAEP3",
-      "current": 124.436,
-      "history": [
-        124.424,
-        124.404,
-        124.41,
-        124.391,
-        124.4,
-        124.384,
-        124.393,
-        124.389,
-        124.414,
-        124.412,
-        124.423,
-        124.433,
-        124.438,
-        124.436
-      ],
-      "year_ago": 123.24,
-      "lat": 47.057696687,
-      "lng": 1.578307762,
-      "color": "#3b82f6"
     },
     {
       "nom": "Murs",
@@ -21779,10 +21754,8 @@
       "profondeur": 27.0,
       "dept": "36",
       "code_bss": "05432X0003/F",
-      "current": 102.05,
+      "current": 102.06,
       "history": [
-        102.06,
-        102.05,
         102.04,
         102.05,
         102.05,
@@ -21794,40 +21767,13 @@
         102.08,
         102.09,
         102.06,
-        102.05
+        102.05,
+        102.05,
+        102.06
       ],
-      "year_ago": 102.21,
+      "year_ago": 102.18,
       "lat": 46.914332267,
       "lng": 1.16104221,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Maillet",
-      "libelle": "Vavre -  Aep Vavre  N 1 - Parcelle 1369 - Station Maillet - 36",
-      "masse_eau": "Grès et arkoses du Berry captifs",
-      "profondeur": 138.86,
-      "dept": "36",
-      "code_bss": "05933X0006/FAEP3",
-      "current": 146.242,
-      "history": [
-        152.065,
-        150.892,
-        151.415,
-        151.836,
-        152.166,
-        150.892,
-        145.719,
-        149.872,
-        146.036,
-        151.169,
-        152.138,
-        151.023,
-        145.485,
-        146.242
-      ],
-      "year_ago": 156.05,
-      "lat": 46.573250636,
-      "lng": 1.678606274,
       "color": "#ef4444"
     },
     {
@@ -21854,7 +21800,7 @@
         84.882,
         84.874
       ],
-      "year_ago": 86.43,
+      "year_ago": 86.47,
       "lat": 46.851559996,
       "lng": 1.069360186,
       "color": "#ef4444"
@@ -21866,10 +21812,8 @@
       "profondeur": 31.5,
       "dept": "36",
       "code_bss": "05443X0079/F",
-      "current": 158.031,
+      "current": 158.025,
       "history": [
-        158.055,
-        158.053,
         158.051,
         158.048,
         158.044,
@@ -21881,9 +21825,11 @@
         158.035,
         158.034,
         158.031,
-        158.031
+        158.031,
+        158.027,
+        158.025
       ],
-      "year_ago": 159.78,
+      "year_ago": 159.82,
       "lat": 46.937636589,
       "lng": 1.669214704,
       "color": "#ef4444"
@@ -21895,10 +21841,8 @@
       "profondeur": 17.2,
       "dept": "36",
       "code_bss": "05441X0090/P",
-      "current": 144.319,
+      "current": 144.336,
       "history": [
-        144.344,
-        144.334,
         144.323,
         144.315,
         144.307,
@@ -21910,40 +21854,13 @@
         144.299,
         144.303,
         144.314,
-        144.319
+        144.319,
+        144.323,
+        144.336
       ],
-      "year_ago": 144.88,
+      "year_ago": 144.89,
       "lat": 46.898003036,
       "lng": 1.493049791,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Fontgombault",
-      "libelle": "Les Auzannes Fontgombault - 36",
-      "masse_eau": "Calcaires et marnes du Dogger et du jurassique supérieur en ",
-      "profondeur": 44.7,
-      "dept": "36",
-      "code_bss": "05687X0040/P",
-      "current": 73.887,
-      "history": [
-        73.926,
-        73.925,
-        73.921,
-        73.912,
-        73.905,
-        73.901,
-        73.902,
-        73.906,
-        73.907,
-        73.902,
-        73.896,
-        73.89,
-        73.888,
-        73.887
-      ],
-      "year_ago": 74.02,
-      "lat": 46.674291213,
-      "lng": 0.985104548,
       "color": "#ef4444"
     },
     {
@@ -21953,10 +21870,8 @@
       "profondeur": 11.2,
       "dept": "36",
       "code_bss": "05186X0002/P",
-      "current": 155.183,
+      "current": 155.117,
       "history": [
-        155.137,
-        155.136,
         155.133,
         155.129,
         155.125,
@@ -21968,40 +21883,13 @@
         155.116,
         155.119,
         155.141,
-        155.183
+        155.183,
+        155.131,
+        155.117
       ],
-      "year_ago": 156.4,
+      "year_ago": 156.53,
       "lat": 47.038187658,
       "lng": 1.918437233,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Lye",
-      "libelle": "La Muraille Lye - 36",
-      "masse_eau": "Craie du Séno-Turonien du bassin versant du Cher libre",
-      "profondeur": 18.43,
-      "dept": "36",
-      "code_bss": "04905X0053/P",
-      "current": 116.607,
-      "history": [
-        116.601,
-        116.598,
-        116.593,
-        116.593,
-        116.592,
-        116.594,
-        116.597,
-        116.604,
-        116.609,
-        116.616,
-        116.623,
-        116.634,
-        116.618,
-        116.607
-      ],
-      "year_ago": 116.97,
-      "lat": 47.227790288,
-      "lng": 1.473417565,
       "color": "#ef4444"
     },
     {
@@ -22028,38 +21916,9 @@
         130.338,
         130.341
       ],
-      "year_ago": 130.8,
+      "year_ago": 130.79,
       "lat": 46.846319916,
       "lng": 1.540106864,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Ambrault",
-      "libelle": "Bois Ramier Ambrault - 36",
-      "masse_eau": "Calcaires et marnes du Dogger du Berry libres",
-      "profondeur": 21.8,
-      "dept": "36",
-      "code_bss": "05712X0016/P",
-      "current": 145.099,
-      "history": [
-        145.126,
-        145.125,
-        145.123,
-        145.12,
-        145.116,
-        145.113,
-        145.111,
-        145.107,
-        145.105,
-        145.104,
-        145.101,
-        145.1,
-        145.1,
-        145.099
-      ],
-      "year_ago": 145.97,
-      "lat": 46.794581335,
-      "lng": 1.938255924,
       "color": "#ef4444"
     },
     {
@@ -22069,10 +21928,8 @@
       "profondeur": 19.6,
       "dept": "36",
       "code_bss": "05448X0086/P",
-      "current": 145.49,
+      "current": 145.43,
       "history": [
-        146.25,
-        146.16,
         146.09,
         146.03,
         145.95,
@@ -22084,40 +21941,71 @@
         145.58,
         145.53,
         145.49,
-        145.49
+        145.49,
+        145.45,
+        145.43
       ],
-      "year_ago": 147.47,
+      "year_ago": 147.44,
       "lat": 46.853852494,
       "lng": 1.713357906,
       "color": "#ef4444"
     },
     {
-      "nom": "Levroux",
-      "libelle": "La Marmagne St Martin De Lamps - 36",
-      "masse_eau": "Calcaires et marnes du Jurassique supérieur du bassin versan",
-      "profondeur": 11.6,
+      "nom": "Lye",
+      "libelle": "La Muraille Lye - 36",
+      "masse_eau": "Craie du Séno-Turonien du bassin versant du Cher libre",
+      "profondeur": 18.43,
       "dept": "36",
-      "code_bss": "05442X0018/P",
-      "current": 134.7,
+      "code_bss": "04905X0053/P",
+      "current": 116.609,
       "history": [
-        134.701,
-        134.7,
-        134.7,
-        134.7,
-        134.7,
-        134.7,
-        134.701,
-        134.7,
-        134.7,
-        134.701,
-        134.7,
-        134.701,
-        134.699,
-        134.7
+        116.593,
+        116.593,
+        116.592,
+        116.594,
+        116.597,
+        116.604,
+        116.609,
+        116.616,
+        116.623,
+        116.634,
+        116.618,
+        116.607,
+        116.602,
+        116.609
       ],
-      "year_ago": 135.75,
-      "lat": 46.977039236,
-      "lng": 1.612728224,
+      "year_ago": 116.94,
+      "lat": 47.227790288,
+      "lng": 1.473417565,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Ambrault",
+      "libelle": "Bois Ramier Ambrault - 36",
+      "masse_eau": "Calcaires et marnes du Dogger du Berry libres",
+      "profondeur": 21.8,
+      "dept": "36",
+      "code_bss": "05712X0016/P",
+      "current": 145.092,
+      "history": [
+        145.123,
+        145.12,
+        145.116,
+        145.113,
+        145.111,
+        145.107,
+        145.105,
+        145.104,
+        145.101,
+        145.1,
+        145.1,
+        145.099,
+        145.096,
+        145.092
+      ],
+      "year_ago": 146.01,
+      "lat": 46.794581335,
+      "lng": 1.938255924,
       "color": "#ef4444"
     },
     {
@@ -22144,7 +22032,7 @@
         95.405,
         94.176
       ],
-      "year_ago": 98.46,
+      "year_ago": 98.56,
       "lat": 46.70107148,
       "lng": 1.214553523,
       "color": "#ef4444"
@@ -22156,10 +22044,8 @@
       "profondeur": 188.4,
       "dept": "36",
       "code_bss": "05432X0024/F1AEP",
-      "current": 79.715,
+      "current": 78.706,
       "history": [
-        78.766,
-        78.639,
         78.815,
         80.214,
         78.812,
@@ -22171,11 +22057,71 @@
         78.649,
         80.029,
         78.828,
-        79.715
+        79.715,
+        78.872,
+        78.706
       ],
-      "year_ago": 81.76,
+      "year_ago": 81.9,
       "lat": 46.987869936,
       "lng": 1.173647656,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Levroux",
+      "libelle": "La Marmagne St Martin De Lamps - 36",
+      "masse_eau": "Calcaires et marnes du Jurassique supérieur du bassin versan",
+      "profondeur": 11.6,
+      "dept": "36",
+      "code_bss": "05442X0018/P",
+      "current": 134.701,
+      "history": [
+        134.7,
+        134.7,
+        134.701,
+        134.7,
+        134.7,
+        134.701,
+        134.7,
+        134.701,
+        134.699,
+        134.7,
+        134.701,
+        134.701,
+        134.7,
+        134.701
+      ],
+      "year_ago": 135.8,
+      "lat": 46.977039236,
+      "lng": 1.612728224,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Pellevoisin",
+      "libelle": "Le Pouzat Pellevoisin - 36",
+      "masse_eau": "Sables et grès du Cénomanien captifs",
+      "profondeur": 56.0,
+      "dept": "36",
+      "code_bss": "05168X0006/FAEP",
+      "current": 123.62,
+      "history": [
+        123.686,
+        123.694,
+        123.68,
+        123.685,
+        123.673,
+        123.674,
+        123.661,
+        123.649,
+        123.642,
+        123.646,
+        123.66,
+        123.643,
+        123.628,
+        123.62
+      ],
+      "year_ago": 124.08,
+      "lat": 46.983541516,
+      "lng": 1.414169664,
       "color": "#ef4444"
     },
     {
@@ -22185,9 +22131,8 @@
       "profondeur": 113.0,
       "dept": "36",
       "code_bss": "05923X0004/FAEP",
-      "current": 127.527,
+      "current": 127.543,
       "history": [
-        127.508,
         127.5,
         127.501,
         127.485,
@@ -22200,40 +22145,12 @@
         127.534,
         127.516,
         127.535,
-        127.527
+        127.527,
+        127.543
       ],
-      "year_ago": 128.06,
+      "year_ago": 128.04,
       "lat": 46.510157765,
       "lng": 1.30787686,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Pellevoisin",
-      "libelle": "Le Pouzat Pellevoisin - 36",
-      "masse_eau": "Sables et grès du Cénomanien captifs",
-      "profondeur": 56.0,
-      "dept": "36",
-      "code_bss": "05168X0006/FAEP",
-      "current": 123.643,
-      "history": [
-        123.689,
-        123.687,
-        123.686,
-        123.694,
-        123.68,
-        123.685,
-        123.673,
-        123.674,
-        123.661,
-        123.649,
-        123.642,
-        123.646,
-        123.66,
-        123.643
-      ],
-      "year_ago": 124.07,
-      "lat": 46.983541516,
-      "lng": 1.414169664,
       "color": "#ef4444"
     },
     {
@@ -22260,38 +22177,9 @@
         125.16,
         130.16
       ],
-      "year_ago": 131.64,
+      "year_ago": 131.61,
       "lat": 46.733137846,
       "lng": 1.558616502,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Ardentes",
-      "libelle": "Puits Jarrerie Ardentes - 36",
-      "masse_eau": "Calcaires et marnes du Dogger du Berry libres",
-      "profondeur": 29.0,
-      "dept": "36",
-      "code_bss": "05711X0002/PAEP",
-      "current": 154.747,
-      "history": [
-        154.789,
-        154.788,
-        154.783,
-        154.772,
-        154.762,
-        154.759,
-        154.753,
-        154.748,
-        154.746,
-        154.749,
-        154.749,
-        154.747,
-        154.751,
-        154.747
-      ],
-      "year_ago": 156.02,
-      "lat": 46.742190093,
-      "lng": 1.830782034,
       "color": "#ef4444"
     },
     {
@@ -22318,9 +22206,38 @@
         137.422,
         137.418
       ],
-      "year_ago": 137.75,
+      "year_ago": 137.74,
       "lat": 46.554322295,
       "lng": 1.569660622,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Ardentes",
+      "libelle": "Puits Jarrerie Ardentes - 36",
+      "masse_eau": "Calcaires et marnes du Dogger du Berry libres",
+      "profondeur": 29.0,
+      "dept": "36",
+      "code_bss": "05711X0002/PAEP",
+      "current": 154.716,
+      "history": [
+        154.762,
+        154.759,
+        154.753,
+        154.748,
+        154.746,
+        154.749,
+        154.749,
+        154.747,
+        154.751,
+        154.747,
+        154.731,
+        154.719,
+        154.715,
+        154.716
+      ],
+      "year_ago": 156.01,
+      "lat": 46.742190093,
+      "lng": 1.830782034,
       "color": "#ef4444"
     },
     {
@@ -22330,10 +22247,8 @@
       "profondeur": 30.0,
       "dept": "36",
       "code_bss": "05458X0003/PAEP",
-      "current": 138.677,
+      "current": 138.648,
       "history": [
-        138.849,
-        138.836,
         138.821,
         138.805,
         138.791,
@@ -22345,40 +22260,13 @@
         138.713,
         138.697,
         138.689,
-        138.677
+        138.677,
+        138.662,
+        138.648
       ],
-      "year_ago": 140.32,
+      "year_ago": 140.36,
       "lat": 46.89046462,
       "lng": 2.082400148,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Hilaire-sur-Benaize",
-      "libelle": "La Vaudieu Saint-Hilaire-Sur-Benaize - 36",
-      "masse_eau": "Calcaires et marnes du Dogger et du jurassique supérieur en ",
-      "profondeur": 48.2,
-      "dept": "36",
-      "code_bss": "05914X0007/PAEP",
-      "current": 97.294,
-      "history": [
-        97.4,
-        97.389,
-        97.375,
-        97.356,
-        97.338,
-        97.33,
-        97.313,
-        97.31,
-        97.302,
-        97.304,
-        97.308,
-        97.309,
-        97.318,
-        97.294
-      ],
-      "year_ago": 99.43,
-      "lat": 46.562043562,
-      "lng": 1.074823581,
       "color": "#ef4444"
     },
     {
@@ -22388,10 +22276,8 @@
       "profondeur": 88.0,
       "dept": "36",
       "code_bss": "05936X0004/S",
-      "current": 273.358,
+      "current": 273.349,
       "history": [
-        273.324,
-        273.334,
         273.33,
         273.332,
         273.328,
@@ -22403,11 +22289,42 @@
         273.353,
         273.344,
         273.378,
-        273.358
+        273.358,
+        273.375,
+        273.349
       ],
-      "year_ago": 274.41,
+      "year_ago": 274.4,
       "lat": 46.447273614,
       "lng": 1.561362113,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Hilaire-sur-Benaize",
+      "libelle": "La Vaudieu Saint-Hilaire-Sur-Benaize - 36",
+      "masse_eau": "Calcaires et marnes du Dogger et du jurassique supérieur en ",
+      "profondeur": 48.2,
+      "dept": "36",
+      "code_bss": "05914X0007/PAEP",
+      "current": 97.258,
+      "history": [
+        97.375,
+        97.356,
+        97.338,
+        97.33,
+        97.313,
+        97.31,
+        97.302,
+        97.304,
+        97.308,
+        97.309,
+        97.318,
+        97.294,
+        97.274,
+        97.258
+      ],
+      "year_ago": 99.38,
+      "lat": 46.562043562,
+      "lng": 1.074823581,
       "color": "#ef4444"
     },
     {
@@ -22417,10 +22334,8 @@
       "profondeur": 300.0,
       "dept": "36",
       "code_bss": "05446X0136/S",
-      "current": 130.501,
+      "current": 130.471,
       "history": [
-        130.489,
-        130.515,
         130.484,
         130.499,
         130.473,
@@ -22432,9 +22347,11 @@
         130.496,
         130.516,
         130.521,
-        130.501
+        130.501,
+        130.474,
+        130.471
       ],
-      "year_ago": 132.66,
+      "year_ago": 132.67,
       "lat": 46.888370992,
       "lng": 1.585363553,
       "color": "#ef4444"
@@ -22446,10 +22363,8 @@
       "profondeur": 31.0,
       "dept": "36",
       "code_bss": "05452X0107/PZ",
-      "current": 125.333,
+      "current": 125.338,
       "history": [
-        125.372,
-        125.364,
         125.351,
         125.34,
         125.331,
@@ -22461,22 +22376,82 @@
         125.322,
         125.323,
         125.323,
-        125.333
+        125.333,
+        125.334,
+        125.338
       ],
-      "year_ago": 125.63,
+      "year_ago": 125.64,
       "lat": 46.954833927,
       "lng": 1.974980038,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Arthon",
+      "libelle": "Les Grands Chezeaux (Petit Pont) - Aep N.2 Arthon - 36",
+      "masse_eau": "Calcaires et marnes du Dogger et Jurassique supérieur de l'i",
+      "profondeur": 100.0,
+      "dept": "36",
+      "code_bss": "05707X0009/FAEP2",
+      "current": 118.69,
+      "history": [
+        119.02,
+        132.65,
+        132.5,
+        132.69,
+        132.7,
+        118.68,
+        118.61,
+        132.69,
+        132.75,
+        132.63,
+        118.3,
+        132.7,
+        132.69,
+        118.69
+      ],
+      "year_ago": 133.52,
+      "lat": 46.693542541,
+      "lng": 1.699383787,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Fontgombault",
+      "libelle": "Les Auzannes Fontgombault - 36",
+      "masse_eau": "Calcaires et marnes du Dogger et du jurassique supérieur en ",
+      "profondeur": 44.7,
+      "dept": "36",
+      "code_bss": "05687X0040/P",
+      "current": 73.887,
+      "history": [
+        73.926,
+        73.925,
+        73.921,
+        73.912,
+        73.905,
+        73.901,
+        73.902,
+        73.906,
+        73.907,
+        73.902,
+        73.896,
+        73.89,
+        73.888,
+        73.887
+      ],
+      "year_ago": 74.0,
+      "lat": 46.674291213,
+      "lng": 0.985104548,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "ARPHEUILLES",
+      "zone": "VOUILLON",
       "dept": "36",
       "date": "2026-12-13",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Lig'Air",
       "polluants": {
         "NO₂": {
@@ -22485,9 +22460,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -22507,12 +22482,12 @@
       }
     },
     {
-      "zone": "AZAY-LE-FERRON",
+      "zone": "VINEUIL",
       "dept": "36",
       "date": "2026-12-13",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Lig'Air",
       "polluants": {
         "NO₂": {
@@ -22521,9 +22496,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -22543,12 +22518,12 @@
       }
     },
     {
-      "zone": "BEAULIEU",
+      "zone": "VILLEGONGIS",
       "dept": "36",
       "date": "2026-12-13",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Lig'Air",
       "polluants": {
         "NO₂": {
@@ -22557,9 +22532,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -22579,12 +22554,12 @@
       }
     },
     {
-      "zone": "BONNEUIL",
+      "zone": "VILLEDIEU-SUR-INDRE",
       "dept": "36",
       "date": "2026-12-13",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Lig'Air",
       "polluants": {
         "NO₂": {
@@ -22593,9 +22568,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -22615,12 +22590,12 @@
       }
     },
     {
-      "zone": "BUZANÇAIS",
+      "zone": "VIJON",
       "dept": "36",
       "date": "2026-12-13",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Lig'Air",
       "polluants": {
         "NO₂": {
@@ -22629,9 +22604,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
