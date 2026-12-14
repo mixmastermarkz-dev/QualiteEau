@@ -3,7 +3,7 @@
   "nom": "Hautes-Alpes",
   "slug": "hautes-alpes",
   "region": "Provence-Alpes-Côte d'Azur",
-  "updated": "13/12/2026 à 02:46",
+  "updated": "14/12/2026 à 02:32",
   "score_eau": 98,
   "nb_communes": 162,
   "potable": [
@@ -628,7 +628,7 @@
       "nom": "BARCILLONNETTE",
       "dept": "05",
       "insee": "05013",
-      "restric": "Aucune",
+      "restric": "N.D.",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -2590,7 +2590,7 @@
       "nom": "FOUILLOUSE",
       "dept": "05",
       "insee": "05057",
-      "restric": "Aucune",
+      "restric": "N.D.",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -7998,7 +7998,7 @@
       "nom": "TALLARD",
       "dept": "05",
       "insee": "05170",
-      "restric": "Aucune",
+      "restric": "N.D.",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -8902,7 +8902,7 @@
       "nom": "VITROLLES",
       "dept": "05",
       "insee": "05184",
-      "restric": "Aucune",
+      "restric": "N.D.",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -17447,16 +17447,43 @@
   ],
   "nappes": [
     {
+      "nom": "Saint-Jean-Saint-Nicolas",
+      "libelle": "Saint-Jean-Saint-Nicolas - Les Ricous",
+      "masse_eau": "Alluvions du Drac amont et Séveraisse",
+      "profondeur": 20.0,
+      "dept": "05",
+      "code_bss": "08466X0009/F2",
+      "current": 1158.94,
+      "history": [
+        1159.2,
+        1159.17,
+        1159.15,
+        1159.13,
+        1159.12,
+        1159.1,
+        1159.07,
+        1159.05,
+        1159.04,
+        1159.03,
+        1159.01,
+        1158.99,
+        1158.96,
+        1158.94
+      ],
+      "year_ago": 1159.39,
+      "lat": 44.680949438,
+      "lng": 6.260818821,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Aspremont",
       "libelle": "Aspremont - Parking",
       "masse_eau": "Alluvions du Buëch",
       "profondeur": 11.0,
       "dept": "05",
       "code_bss": "08688X0023/PZ1",
-      "current": 718.65,
+      "current": 718.64,
       "history": [
-        718.71,
-        718.7,
         718.7,
         718.69,
         718.69,
@@ -17468,9 +17495,11 @@
         718.66,
         718.66,
         718.66,
-        718.65
+        718.65,
+        718.65,
+        718.64
       ],
-      "year_ago": 718.7,
+      "year_ago": 718.68,
       "lat": 44.493443917,
       "lng": 5.728933099,
       "color": "#ef4444"
@@ -17499,68 +17528,10 @@
         923.57,
         923.55
       ],
-      "year_ago": 923.53,
+      "year_ago": 923.52,
       "lat": 44.738691198,
       "lng": 6.582662145,
       "color": "#3b82f6"
-    },
-    {
-      "nom": "L'Argentière-la-Bessée",
-      "libelle": "L'Argentière-La-Bessée (P5)",
-      "masse_eau": "Alluvions Durance amont",
-      "profondeur": 15.0,
-      "dept": "05",
-      "code_bss": "08471X0034/P5",
-      "current": 951.65,
-      "history": [
-        951.87,
-        951.85,
-        951.84,
-        951.82,
-        951.8,
-        951.78,
-        951.77,
-        951.75,
-        951.74,
-        951.72,
-        951.7,
-        951.69,
-        951.67,
-        951.65
-      ],
-      "year_ago": 952.15,
-      "lat": 44.776271664,
-      "lng": 6.558809418,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Jean-Saint-Nicolas",
-      "libelle": "Saint-Jean-Saint-Nicolas - Les Ricous",
-      "masse_eau": "Alluvions du Drac amont et Séveraisse",
-      "profondeur": 20.0,
-      "dept": "05",
-      "code_bss": "08466X0009/F2",
-      "current": 1158.99,
-      "history": [
-        1159.26,
-        1159.23,
-        1159.2,
-        1159.17,
-        1159.15,
-        1159.13,
-        1159.12,
-        1159.1,
-        1159.07,
-        1159.05,
-        1159.04,
-        1159.03,
-        1159.01,
-        1158.99
-      ],
-      "year_ago": 1159.41,
-      "lat": 44.680949438,
-      "lng": 6.260818821,
-      "color": "#ef4444"
     },
     {
       "nom": "Val Buëch-Méouge",
@@ -17569,10 +17540,8 @@
       "profondeur": 6.3,
       "dept": "05",
       "code_bss": "09172X0078/P",
-      "current": 492.02,
+      "current": 492,
       "history": [
-        492.14,
-        492.12,
         492.11,
         492.1,
         492.09,
@@ -17584,23 +17553,54 @@
         492.04,
         492.04,
         492.03,
-        492.02
+        492.02,
+        492.01,
+        492
       ],
-      "year_ago": 491.63,
+      "year_ago": 491.62,
       "lat": 44.231230139,
       "lng": 5.862949573,
       "color": "#3b82f6"
+    },
+    {
+      "nom": "L'Argentière-la-Bessée",
+      "libelle": "L'Argentière-La-Bessée (P5)",
+      "masse_eau": "Alluvions Durance amont",
+      "profondeur": 15.0,
+      "dept": "05",
+      "code_bss": "08471X0034/P5",
+      "current": 951.61,
+      "history": [
+        951.84,
+        951.82,
+        951.8,
+        951.78,
+        951.77,
+        951.75,
+        951.74,
+        951.72,
+        951.7,
+        951.69,
+        951.67,
+        951.65,
+        951.63,
+        951.61
+      ],
+      "year_ago": 952.13,
+      "lat": 44.776271664,
+      "lng": 6.558809418,
+      "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Yvetot-Bocage",
+      "zone": "Ahuillé",
       "dept": "05",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17630,13 +17630,13 @@
       }
     },
     {
-      "zone": "Yquelon",
+      "zone": "Alexain",
       "dept": "05",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17666,13 +17666,13 @@
       }
     },
     {
-      "zone": "Virandeville",
+      "zone": "Argentré",
       "dept": "05",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17702,13 +17702,13 @@
       }
     },
     {
-      "zone": "Villiers-Fossard",
+      "zone": "Aron",
       "dept": "05",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17738,13 +17738,13 @@
       }
     },
     {
-      "zone": "Villedieu-les-Poêles-Rouffigny",
+      "zone": "la Bazoge-Montpinçon",
       "dept": "05",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
