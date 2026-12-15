@@ -3,7 +3,7 @@
   "nom": "Alpes-de-Haute-Provence",
   "slug": "alpes-de-haute-provence",
   "region": "Provence-Alpes-Côte d'Azur",
-  "updated": "14/12/2026 à 02:32",
+  "updated": "15/12/2026 à 08:17",
   "score_eau": 98,
   "nb_communes": 197,
   "potable": [
@@ -3920,7 +3920,7 @@
       "nom": "FAUCON-DE-BARCELONNETTE",
       "dept": "04",
       "insee": "04086",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux limites de qualité mais dépassement de la référence de qualité pour le paramètre sulfates. L'utilisation de cette eau pour la boisson et la préparation d'aliments est déconseillée pour les nourrissons.",
       "parametres": {
@@ -11044,7 +11044,7 @@
       "nom": "UVERNET-FOURS",
       "dept": "04",
       "insee": "04226",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés. Absence de chlore libre. Une vérification de l'appareil de désinfection est nécessaire. Le taux de chlore libre à atteindre est de 0,3 mg/l en sortie production et de 0,1 mg/l en tout point du réseau.",
       "parametres": {
@@ -11160,7 +11160,7 @@
       "nom": "VAL D'ORONAYE ",
       "dept": "04",
       "insee": "04120",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -18945,18 +18945,43 @@
   ],
   "nappes": [
     {
+      "nom": "Saint-Laurent-du-Verdon",
+      "libelle": "Saint-Laurent-Du-Verdon - Font La Pierre",
+      "masse_eau": "Conglomérats du plateau de Valensole",
+      "profondeur": 61.0,
+      "dept": "04",
+      "code_bss": "09964X0020/PZ1",
+      "current": 30.12,
+      "history": [
+        30.57,
+        30.85,
+        31.08,
+        31.18,
+        31.23,
+        31.14,
+        30.86,
+        30.57,
+        30.42,
+        30.49,
+        30.35,
+        30.16,
+        30.1,
+        30.12
+      ],
+      "year_ago": 31.27,
+      "lat": 43.717335026,
+      "lng": 6.078802455,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Mallemoisson",
       "libelle": "Mallemoisson - Le Stade",
       "masse_eau": "Alluvions de la Bléone",
       "profondeur": 6.0,
       "dept": "04",
       "code_bss": "09441X0013/P1",
-      "current": 491.58,
+      "current": 491.57,
       "history": [
-        491.66,
-        491.65,
-        491.64,
-        491.64,
         491.63,
         491.62,
         491.62,
@@ -18966,9 +18991,13 @@
         491.6,
         491.59,
         491.59,
-        491.58
+        491.58,
+        491.58,
+        491.58,
+        491.57,
+        491.57
       ],
-      "year_ago": 491.54,
+      "year_ago": 491.53,
       "lat": 44.036233418,
       "lng": 6.119957065,
       "color": "#3b82f6"
@@ -18980,12 +19009,8 @@
       "profondeur": 13.5,
       "dept": "04",
       "code_bss": "09692X0128/PZ-3",
-      "current": 353,
+      "current": 352.98,
       "history": [
-        353.09,
-        353.08,
-        353.07,
-        353.06,
         353.06,
         353.05,
         353.04,
@@ -18995,70 +19020,16 @@
         353.02,
         353.01,
         353.01,
-        353
+        353,
+        352.99,
+        352.99,
+        352.99,
+        352.98
       ],
-      "year_ago": 352.82,
+      "year_ago": 352.81,
       "lat": 43.881442345,
       "lng": 5.935545686,
       "color": "#3b82f6"
-    },
-    {
-      "nom": "Montjustin",
-      "libelle": "Montjustin - Les Courbons",
-      "masse_eau": "Formations gréseuses et marno-calcaires tertiaires dans BV B",
-      "profondeur": 100.0,
-      "dept": "04",
-      "code_bss": "09683X0109/PZ1",
-      "current": 449.23,
-      "history": [
-        449.4,
-        449.39,
-        449.37,
-        449.37,
-        449.36,
-        449.35,
-        449.34,
-        449.33,
-        449.32,
-        449.31,
-        449.28,
-        449.27,
-        449.25,
-        449.23
-      ],
-      "year_ago": 446.85,
-      "lat": 43.85942438,
-      "lng": 5.664543858,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Saint-Laurent-du-Verdon",
-      "libelle": "Saint-Laurent-Du-Verdon - Font La Pierre",
-      "masse_eau": "Conglomérats du plateau de Valensole",
-      "profondeur": 61.0,
-      "dept": "04",
-      "code_bss": "09964X0020/PZ1",
-      "current": 30.49,
-      "history": [
-        30.46,
-        30.29,
-        30.19,
-        30.31,
-        30.57,
-        30.85,
-        31.08,
-        31.18,
-        31.23,
-        31.14,
-        30.86,
-        30.57,
-        30.42,
-        30.49
-      ],
-      "year_ago": 31.29,
-      "lat": 43.717335026,
-      "lng": 6.078802455,
-      "color": "#ef4444"
     },
     {
       "nom": "Estoublon",
@@ -19075,47 +19046,18 @@
         505.96,
         505.96,
         505.96,
-        505.96,
-        505.96,
-        505.96,
-        505.96,
         505.95,
         505.95,
         505.95,
+        505.94,
+        505.94,
+        505.94,
+        505.94,
         505.94
       ],
-      "year_ago": 505.42,
+      "year_ago": 505.41,
       "lat": 43.944923314,
       "lng": 6.167609827,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Malijai",
-      "libelle": "Malijai - Sté Perasso",
-      "masse_eau": "Alluvions de la Bléone",
-      "profondeur": 7.5,
-      "dept": "04",
-      "code_bss": "09434X0030/2PMI",
-      "current": 442.45,
-      "history": [
-        442.55,
-        442.54,
-        442.53,
-        442.52,
-        442.51,
-        442.51,
-        442.5,
-        442.49,
-        442.48,
-        442.48,
-        442.47,
-        442.46,
-        442.46,
-        442.45
-      ],
-      "year_ago": 442.25,
-      "lat": 44.044232418,
-      "lng": 6.059220682,
       "color": "#3b82f6"
     },
     {
@@ -19125,12 +19067,8 @@
       "profondeur": null,
       "dept": "04",
       "code_bss": "09172X0094/P",
-      "current": 461.35,
+      "current": 461.34,
       "history": [
-        461.41,
-        461.4,
-        461.4,
-        461.39,
         461.39,
         461.38,
         461.38,
@@ -19140,11 +19078,44 @@
         461.36,
         461.36,
         461.36,
-        461.35
+        461.35,
+        461.35,
+        461.35,
+        461.35,
+        461.34
       ],
-      "year_ago": 461.33,
+      "year_ago": 461.32,
       "lat": 44.215975554,
       "lng": 5.935168133,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Valensole",
+      "libelle": "Valensole - Jardin D'Enfants",
+      "masse_eau": "Conglomérats du plateau de Valensole",
+      "profondeur": 8.0,
+      "dept": "04",
+      "code_bss": "09693X0029/P",
+      "current": 538.45,
+      "history": [
+        538.32,
+        538.43,
+        538.32,
+        538.12,
+        538.08,
+        538.08,
+        538.28,
+        538.3,
+        538.4,
+        538.48,
+        538.36,
+        538.25,
+        538.24,
+        538.45
+      ],
+      "year_ago": 536.91,
+      "lat": 43.837923731,
+      "lng": 5.983968419,
       "color": "#3b82f6"
     },
     {
@@ -19156,10 +19127,6 @@
       "code_bss": "09432X0005/P",
       "current": 379.19,
       "history": [
-        379.22,
-        379.21,
-        379.21,
-        379.21,
         379.21,
         379.2,
         379.2,
@@ -19167,6 +19134,10 @@
         379.2,
         379.2,
         379.2,
+        379.19,
+        379.19,
+        379.19,
+        379.19,
         379.19,
         379.19,
         379.19
@@ -19177,32 +19148,32 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Valensole",
-      "libelle": "Valensole - Jardin D'Enfants",
-      "masse_eau": "Conglomérats du plateau de Valensole",
-      "profondeur": 8.0,
+      "nom": "Malijai",
+      "libelle": "Malijai - Sté Perasso",
+      "masse_eau": "Alluvions de la Bléone",
+      "profondeur": 7.5,
       "dept": "04",
-      "code_bss": "09693X0029/P",
-      "current": 538.48,
+      "code_bss": "09434X0030/2PMI",
+      "current": 442.43,
       "history": [
-        538.42,
-        538.52,
-        538.43,
-        538.52,
-        538.32,
-        538.43,
-        538.32,
-        538.12,
-        538.08,
-        538.08,
-        538.28,
-        538.3,
-        538.4,
-        538.48
+        442.51,
+        442.51,
+        442.5,
+        442.49,
+        442.48,
+        442.48,
+        442.47,
+        442.46,
+        442.46,
+        442.45,
+        442.44,
+        442.44,
+        442.43,
+        442.43
       ],
-      "year_ago": 536.94,
-      "lat": 43.837923731,
-      "lng": 5.983968419,
+      "year_ago": 442.25,
+      "lat": 44.044232418,
+      "lng": 6.059220682,
       "color": "#3b82f6"
     },
     {
@@ -19212,12 +19183,8 @@
       "profondeur": 9.2,
       "dept": "04",
       "code_bss": "09436X0138/1P",
-      "current": 350.12,
+      "current": 350.11,
       "history": [
-        350.17,
-        350.16,
-        350.16,
-        350.15,
         350.14,
         350.14,
         350.14,
@@ -19227,7 +19194,11 @@
         350.13,
         350.12,
         350.12,
-        350.12
+        350.12,
+        350.12,
+        350.12,
+        350.12,
+        350.11
       ],
       "year_ago": 350.24,
       "lat": 43.944959981,
@@ -19241,12 +19212,8 @@
       "profondeur": 8.0,
       "dept": "04",
       "code_bss": "09437X0036/23P",
-      "current": 381.74,
+      "current": 381.71,
       "history": [
-        381.87,
-        381.85,
-        381.84,
-        381.83,
         381.82,
         381.81,
         381.8,
@@ -19256,7 +19223,11 @@
         381.76,
         381.75,
         381.74,
-        381.74
+        381.74,
+        381.73,
+        381.72,
+        381.72,
+        381.71
       ],
       "year_ago": 381.5,
       "lat": 44.008627715,
@@ -19270,12 +19241,8 @@
       "profondeur": 18.0,
       "dept": "04",
       "code_bss": "09691X0120/PIEZ",
-      "current": 300.48,
+      "current": 300.44,
       "history": [
-        300.63,
-        300.62,
-        300.61,
-        300.59,
         300.58,
         300.57,
         300.56,
@@ -19285,9 +19252,13 @@
         300.52,
         300.5,
         300.49,
-        300.48
+        300.48,
+        300.47,
+        300.46,
+        300.45,
+        300.44
       ],
-      "year_ago": 300.05,
+      "year_ago": 300.04,
       "lat": 43.832584588,
       "lng": 5.826959204,
       "color": "#3b82f6"
@@ -19299,12 +19270,8 @@
       "profondeur": 20.5,
       "dept": "04",
       "code_bss": "09692X0122/PIEZ",
-      "current": 337.13,
+      "current": 337.12,
       "history": [
-        337.13,
-        337.13,
-        337.13,
-        337.13,
         337.14,
         337.14,
         337.14,
@@ -19314,7 +19281,11 @@
         337.14,
         337.13,
         337.13,
-        337.13
+        337.13,
+        337.13,
+        337.13,
+        337.12,
+        337.12
       ],
       "year_ago": 336.78,
       "lat": 43.901694284,
@@ -19328,12 +19299,8 @@
       "profondeur": 18.0,
       "dept": "04",
       "code_bss": "09433X0162/PIEZ",
-      "current": 386.86,
+      "current": 386.84,
       "history": [
-        386.99,
-        386.98,
-        386.97,
-        386.96,
         386.95,
         386.93,
         386.92,
@@ -19343,9 +19310,13 @@
         386.89,
         386.88,
         386.87,
-        386.86
+        386.86,
+        386.86,
+        386.85,
+        386.84,
+        386.84
       ],
-      "year_ago": 386.62,
+      "year_ago": 386.61,
       "lat": 44.027765673,
       "lng": 5.946712369,
       "color": "#3b82f6"
@@ -19359,12 +19330,12 @@
       "code_bss": "09695X0205/PIEZ",
       "current": 269.58,
       "history": [
-        269.56,
-        269.56,
-        269.56,
         269.57,
         269.57,
-        269.57,
+        269.58,
+        269.58,
+        269.58,
+        269.58,
         269.58,
         269.58,
         269.58,
@@ -19374,17 +19345,46 @@
         269.58,
         269.58
       ],
-      "year_ago": 269.26,
+      "year_ago": 269.27,
       "lat": 43.774241317,
       "lng": 5.773943731,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Montjustin",
+      "libelle": "Montjustin - Les Courbons",
+      "masse_eau": "Formations gréseuses et marno-calcaires tertiaires dans BV B",
+      "profondeur": 100.0,
+      "dept": "04",
+      "code_bss": "09683X0109/PZ1",
+      "current": 449.17,
+      "history": [
+        449.36,
+        449.35,
+        449.34,
+        449.33,
+        449.32,
+        449.31,
+        449.28,
+        449.27,
+        449.25,
+        449.23,
+        449.22,
+        449.2,
+        449.18,
+        449.17
+      ],
+      "year_ago": 446.83,
+      "lat": 43.85942438,
+      "lng": 5.664543858,
       "color": "#3b82f6"
     }
   ],
   "air": [
     {
-      "zone": "Ancenis",
+      "zone": "Yzernay",
       "dept": "04",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -19418,9 +19418,9 @@
       }
     },
     {
-      "zone": "Arthon-en-Retz",
+      "zone": "Villevêque",
       "dept": "04",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -19454,45 +19454,9 @@
       }
     },
     {
-      "zone": "Basse-Goulaine",
+      "zone": "Vihiers",
       "dept": "04",
-      "date": "2026-12-15",
-      "indice": 1,
-      "label": "bon",
-      "color": "#50f0e6",
-      "source": "Air Pays de la Loire",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "la Bernerie-en-Retz",
-      "dept": "04",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
@@ -19526,18 +19490,18 @@
       }
     },
     {
-      "zone": "Besné",
+      "zone": "Vezins",
       "dept": "04",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "moyen",
       "color": "#50ccaa",
       "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "O₃": {
           "indice": 2,
@@ -19550,9 +19514,45 @@
           "color": "#10b981"
         },
         "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Trémentines",
+      "dept": "04",
+      "date": "2026-12-16",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,

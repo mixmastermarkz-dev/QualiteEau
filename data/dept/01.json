@@ -3,7 +3,7 @@
   "nom": "Ain",
   "slug": "ain",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "14/12/2026 à 02:32",
+  "updated": "15/12/2026 à 08:17",
   "score_eau": 99,
   "nb_communes": 397,
   "potable": [
@@ -8225,7 +8225,7 @@
       "nom": "GROSLEE-SAINT-BENOIT",
       "dept": "01",
       "insee": "01338",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -13344,7 +13344,7 @@
       "nom": "PLANTAY (LE)",
       "dept": "01",
       "insee": "01299",
-      "restric": "N.D.",
+      "restric": "Vigilance",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -51028,76 +51028,14 @@
   ],
   "nappes": [
     {
-      "nom": "Saint-Jean-le-Vieux",
-      "libelle": "Piezometre - Graviere (St-Jean-Le-Vieux - Brgm 01) - Bsh",
-      "masse_eau": "Alluvions plaine de l'Ain Nord",
-      "profondeur": 35.6,
-      "dept": "01",
-      "code_bss": "06754X0077/F1",
-      "current": 236.661,
-      "history": [
-        236.572,
-        236.569,
-        236.569,
-        236.568,
-        236.57,
-        236.576,
-        236.577,
-        236.582,
-        236.588,
-        236.609,
-        236.623,
-        236.634,
-        236.646,
-        236.661
-      ],
-      "year_ago": 237.36,
-      "lat": 46.028101809,
-      "lng": 5.356636752,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Meximieux",
-      "libelle": "Piezometre - Bord Autoroute (Meximieux - Brgm 01) - Bsh",
-      "masse_eau": "Alluvions plaine de l'Ain Sud",
-      "profondeur": 35.22,
-      "dept": "01",
-      "code_bss": "06993X0226/MEXI_2",
-      "current": 206.255,
-      "history": [
-        206.059,
-        206.04,
-        206.036,
-        206.055,
-        206.088,
-        206.106,
-        206.106,
-        206.091,
-        206.071,
-        206.046,
-        206.067,
-        206.134,
-        206.203,
-        206.255
-      ],
-      "year_ago": 206.84,
-      "lat": 45.89573427,
-      "lng": 5.220794945,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Ceyzérieu",
       "libelle": "Piezometre - Marais De Lavours (Ceyzerieu - Brgm 01) - Bsh",
       "masse_eau": "Alluvions Rhône marais de Chautagne et de Lavours",
       "profondeur": 20.0,
       "dept": "01",
       "code_bss": "07004X0046/D6-20",
-      "current": 231.027,
+      "current": 230.985,
       "history": [
-        230.705,
-        230.688,
-        230.671,
-        230.654,
         230.64,
         230.627,
         230.613,
@@ -51107,9 +51045,13 @@
         231.021,
         231.06,
         231.068,
-        231.027
+        231.027,
+        230.978,
+        230.977,
+        231.005,
+        230.985
       ],
-      "year_ago": 230.87,
+      "year_ago": 230.83,
       "lat": 45.828148377,
       "lng": 5.748240913,
       "color": "#3b82f6"
@@ -51123,10 +51065,6 @@
       "code_bss": "06533X0070/F2",
       "current": 487.72,
       "history": [
-        487.68,
-        487.63,
-        487.86,
-        487.63,
         487.88,
         487.66,
         487.9,
@@ -51136,11 +51074,73 @@
         487.97,
         487.72,
         487.83,
+        487.72,
+        487.91,
+        487.71,
+        487.95,
         487.72
       ],
-      "year_ago": 488.09,
+      "year_ago": 488.12,
       "lat": 46.201179685,
       "lng": 5.948977062,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Meximieux",
+      "libelle": "Piezometre - Bord Autoroute (Meximieux - Brgm 01) - Bsh",
+      "masse_eau": "Alluvions plaine de l'Ain Sud",
+      "profondeur": 35.22,
+      "dept": "01",
+      "code_bss": "06993X0226/MEXI_2",
+      "current": 206.314,
+      "history": [
+        206.088,
+        206.106,
+        206.106,
+        206.091,
+        206.071,
+        206.046,
+        206.067,
+        206.134,
+        206.203,
+        206.255,
+        206.282,
+        206.295,
+        206.307,
+        206.314
+      ],
+      "year_ago": 206.81,
+      "lat": 45.89573427,
+      "lng": 5.220794945,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Jean-le-Vieux",
+      "libelle": "Piezometre - Graviere (St-Jean-Le-Vieux - Brgm 01) - Bsh",
+      "masse_eau": "Alluvions plaine de l'Ain Nord",
+      "profondeur": 35.6,
+      "dept": "01",
+      "code_bss": "06754X0077/F1",
+      "current": 236.701,
+      "history": [
+        236.57,
+        236.576,
+        236.577,
+        236.582,
+        236.588,
+        236.609,
+        236.623,
+        236.634,
+        236.646,
+        236.661,
+        236.674,
+        236.686,
+        236.69,
+        236.701
+      ],
+      "year_ago": 237.35,
+      "lat": 46.028101809,
+      "lng": 5.356636752,
       "color": "#ef4444"
     },
     {
@@ -51150,12 +51150,8 @@
       "profondeur": 37.3,
       "dept": "01",
       "code_bss": "06518X0026/P2",
-      "current": 238.372,
+      "current": 238.347,
       "history": [
-        238.403,
-        238.402,
-        238.396,
-        238.4,
         238.4,
         238.4,
         238.406,
@@ -51165,9 +51161,13 @@
         238.383,
         238.368,
         238.364,
-        238.372
+        238.372,
+        238.367,
+        238.357,
+        238.348,
+        238.347
       ],
-      "year_ago": 239.22,
+      "year_ago": 239.25,
       "lat": 46.136402202,
       "lng": 5.313352796,
       "color": "#ef4444"
@@ -51179,12 +51179,8 @@
       "profondeur": 21.0,
       "dept": "01",
       "code_bss": "06993X0087/F6",
-      "current": 200.232,
+      "current": 200.229,
       "history": [
-        200.205,
-        200.204,
-        200.203,
-        200.202,
         200.201,
         200.202,
         200.201,
@@ -51194,7 +51190,11 @@
         200.233,
         200.234,
         200.234,
-        200.232
+        200.232,
+        200.232,
+        200.232,
+        200.231,
+        200.229
       ],
       "year_ago": 200.52,
       "lat": 45.837396649,
@@ -51208,12 +51208,8 @@
       "profondeur": 78.0,
       "dept": "01",
       "code_bss": "06288X0096/SB",
-      "current": 525.398,
+      "current": 525.248,
       "history": [
-        525.046,
-        525.576,
-        525.514,
-        525.285,
         525.365,
         525.31,
         524.585,
@@ -51223,41 +51219,16 @@
         525.07,
         525.509,
         525.559,
-        525.398
+        525.398,
+        525.099,
+        525.646,
+        525.77,
+        525.248
       ],
-      "year_ago": 528.17,
+      "year_ago": 528.49,
       "lat": 46.329030497,
       "lng": 6.069710454,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Villeneuve",
-      "libelle": "Forage - Geothermie (Villeneuve - Brgm 01) - Bsh",
-      "masse_eau": "Formations plioquaternaires et morainiques Dombes",
-      "profondeur": 62.6,
-      "dept": "01",
-      "code_bss": "06742X0001/VILLEN",
-      "current": 235.176,
-      "history": [
-        234.656,
-        234.658,
-        234.851,
-        234.717,
-        234.951,
-        234.743,
-        234.66,
-        235.206,
-        235.225,
-        235.054,
-        235.222,
-        234.617,
-        234.747,
-        235.176
-      ],
-      "year_ago": 235.04,
-      "lat": 46.018340874,
-      "lng": 4.83075421,
-      "color": "#3b82f6"
     },
     {
       "nom": "Anglefort",
@@ -51266,12 +51237,8 @@
       "profondeur": 10.0,
       "dept": "01",
       "code_bss": "06775X0010/BOURSI",
-      "current": 242.6,
+      "current": 242.551,
       "history": [
-        242.842,
-        242.815,
-        242.79,
-        242.768,
         242.748,
         242.727,
         242.706,
@@ -51281,11 +51248,44 @@
         242.638,
         242.626,
         242.614,
-        242.6
+        242.6,
+        242.587,
+        242.573,
+        242.561,
+        242.551
       ],
-      "year_ago": 243.2,
+      "year_ago": 243.14,
       "lat": 45.91963048,
       "lng": 5.823274274,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Villeneuve",
+      "libelle": "Forage - Geothermie (Villeneuve - Brgm 01) - Bsh",
+      "masse_eau": "Formations plioquaternaires et morainiques Dombes",
+      "profondeur": 62.6,
+      "dept": "01",
+      "code_bss": "06742X0001/VILLEN",
+      "current": 234.84,
+      "history": [
+        234.951,
+        234.743,
+        234.66,
+        235.206,
+        235.225,
+        235.054,
+        235.222,
+        234.617,
+        234.747,
+        235.176,
+        234.986,
+        234.74,
+        235.166,
+        234.84
+      ],
+      "year_ago": 235.1,
+      "lat": 46.018340874,
+      "lng": 4.83075421,
       "color": "#ef4444"
     },
     {
@@ -51295,12 +51295,8 @@
       "profondeur": null,
       "dept": "01",
       "code_bss": "BSS004JCEA/X",
-      "current": 193.484,
+      "current": 193.432,
       "history": [
-        193.3,
-        193.303,
-        193.297,
-        193.301,
         193.298,
         193.302,
         193.311,
@@ -51310,9 +51306,13 @@
         193.516,
         193.513,
         193.498,
-        193.484
+        193.484,
+        193.477,
+        193.461,
+        193.445,
+        193.432
       ],
-      "year_ago": 193.66,
+      "year_ago": 193.65,
       "lat": 46.257458,
       "lng": 5.017404,
       "color": "#ef4444"
@@ -51324,12 +51324,8 @@
       "profondeur": 15.0,
       "dept": "01",
       "code_bss": "BSS003EFKG/X",
-      "current": 242.066,
+      "current": 242.346,
       "history": [
-        241.992,
-        241.906,
-        241.822,
-        241.742,
         241.668,
         241.588,
         241.522,
@@ -51339,9 +51335,13 @@
         241.736,
         241.9,
         242.017,
-        242.066
+        242.066,
+        242.107,
+        242.17,
+        242.293,
+        242.346
       ],
-      "year_ago": 242.56,
+      "year_ago": 242.38,
       "lat": 45.8741934,
       "lng": 5.687012357,
       "color": "#ef4444"
@@ -51353,12 +51353,8 @@
       "profondeur": null,
       "dept": "01",
       "code_bss": "BSS003EFOW/X",
-      "current": 195.179,
+      "current": 195.084,
       "history": [
-        194.669,
-        194.801,
-        194.8,
-        194.727,
         194.669,
         194.571,
         194.65,
@@ -51368,9 +51364,13 @@
         194.891,
         195.051,
         195.144,
-        195.179
+        195.179,
+        194.997,
+        195.099,
+        195.087,
+        195.084
       ],
-      "year_ago": 194.82,
+      "year_ago": 194.74,
       "lat": 45.877479614,
       "lng": 5.372372479,
       "color": "#3b82f6"
@@ -51382,12 +51382,8 @@
       "profondeur": 23.0,
       "dept": "01",
       "code_bss": "06512X0037/STREMY",
-      "current": 220.289,
+      "current": 220.27,
       "history": [
-        220.218,
-        220.225,
-        220.196,
-        220.186,
         220.203,
         220.199,
         220.221,
@@ -51397,9 +51393,13 @@
         220.301,
         220.281,
         220.285,
-        220.289
+        220.289,
+        220.306,
+        220.316,
+        220.28,
+        220.27
       ],
-      "year_ago": 220.83,
+      "year_ago": 220.87,
       "lat": 46.190954166,
       "lng": 5.18713263,
       "color": "#ef4444"
@@ -51411,12 +51411,8 @@
       "profondeur": 9.0,
       "dept": "01",
       "code_bss": "06256X0188/PZ",
-      "current": 168.085,
+      "current": 168.16,
       "history": [
-        167.85,
-        167.848,
-        167.84,
-        167.844,
         167.848,
         167.842,
         167.844,
@@ -51426,9 +51422,13 @@
         167.912,
         167.96,
         168.018,
-        168.085
+        168.085,
+        168.137,
+        168.17,
+        168.176,
+        168.16
       ],
-      "year_ago": 169.01,
+      "year_ago": 168.94,
       "lat": 46.292579771,
       "lng": 4.855658262,
       "color": "#ef4444"
@@ -51436,13 +51436,49 @@
   ],
   "air": [
     {
-      "zone": "Pont-d'Ouilly",
+      "zone": "Montrevel-en-Bresse",
       "dept": "01",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Lacapelle-Viescamp",
+      "dept": "01",
+      "date": "2026-12-16",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -51472,13 +51508,49 @@
       }
     },
     {
-      "zone": "Vire Normandie",
+      "zone": "Crottet",
       "dept": "01",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Ladinhac",
+      "dept": "01",
+      "date": "2026-12-16",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -51508,85 +51580,13 @@
       }
     },
     {
-      "zone": "Vimont",
+      "zone": "Ordonnaz",
       "dept": "01",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Villy-Bocage",
-      "dept": "01",
-      "date": "2026-12-15",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Villy-lez-Falaise",
-      "dept": "01",
-      "date": "2026-12-15",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Normandie",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,

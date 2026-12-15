@@ -3,7 +3,7 @@
   "nom": "Haute-Marne",
   "slug": "haute-marne",
   "region": "Grand Est",
-  "updated": "14/12/2026 à 02:32",
+  "updated": "15/12/2026 à 08:17",
   "score_eau": 94,
   "nb_communes": 425,
   "potable": [
@@ -8650,7 +8650,7 @@
       "nom": "EURVILLE-BIENVILLE",
       "dept": "52",
       "insee": "52194",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux exigences de qualité en vigueur pour l'ensemble des paramètres mesurés.",
       "parametres": {
@@ -10738,7 +10738,7 @@
       "nom": "HAUTE-AMANCE",
       "dept": "52",
       "insee": "52242",
-      "restric": "N.D.",
+      "restric": "Aucune",
       "origine": "Nappe ou captage local",
       "conclusion": "Eau d'alimentation conforme aux limites de qualité mais présentant une forte teneur en Carbone Organique Total (COT). Le COT est un indicateur de la qualité générale de l’eau. Il peut révéler un risque de contamination microbiologique, de perturbation de la désinfection et participer à la prolifération de biofilm dans les réseaux. Le goût et la couleur de l’eau sont également susceptibles d’être altérés.",
       "parametres": {
@@ -48999,76 +48999,14 @@
   ],
   "nappes": [
     {
-      "nom": "Val-de-Meuse",
-      "libelle": "Grès Du Rhétien Sous Couverture À Val-De-Meuse",
-      "masse_eau": "Domaine du Lias et du Keuper du plateau lorrain versant Meus",
-      "profondeur": 63.5,
-      "dept": "52",
-      "code_bss": "03732X0002/F1",
-      "current": 354.725,
-      "history": [
-        354.702,
-        354.684,
-        354.702,
-        354.684,
-        354.71,
-        354.696,
-        354.73,
-        354.719,
-        354.763,
-        354.75,
-        354.757,
-        354.722,
-        354.74,
-        354.725
-      ],
-      "year_ago": 355.19,
-      "lat": 48.006281953,
-      "lng": 5.500350919,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Bourbonne-les-Bains",
-      "libelle": "Calcaires Du Muschelkalk Sup À Bourbonne-Les-Bains",
-      "masse_eau": "Calcaires du Muschelkak supérieur et grès rhétiens dans BV S",
-      "profondeur": 3.12,
-      "dept": "52",
-      "code_bss": "03745X0021/P1",
-      "current": 257.344,
-      "history": [
-        257.25,
-        257.246,
-        257.241,
-        257.237,
-        257.234,
-        257.231,
-        257.228,
-        257.232,
-        257.251,
-        257.286,
-        257.327,
-        257.344,
-        257.347,
-        257.344
-      ],
-      "year_ago": 257.69,
-      "lat": 47.949818854,
-      "lng": 5.759766305,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Chaumont",
       "libelle": "Calcaire Du Dogger À Chaumont",
       "masse_eau": "Calcaires du Dogger entre la Seine et limite de district",
       "profondeur": 25.0,
       "dept": "52",
       "code_bss": "03366X0021/P1",
-      "current": 249.832,
+      "current": 249.848,
       "history": [
-        249.283,
-        249.261,
-        249.245,
-        249.229,
         249.216,
         249.2,
         249.192,
@@ -49078,11 +49016,102 @@
         249.589,
         249.714,
         249.784,
-        249.832
+        249.832,
+        249.864,
+        249.876,
+        249.864,
+        249.848
       ],
-      "year_ago": 250.65,
+      "year_ago": 250.58,
       "lat": 48.12121808,
       "lng": 5.160590403,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Bourbonne-les-Bains",
+      "libelle": "Calcaires Du Muschelkalk Sup À Bourbonne-Les-Bains",
+      "masse_eau": "Calcaires du Muschelkak supérieur et grès rhétiens dans BV S",
+      "profondeur": 3.12,
+      "dept": "52",
+      "code_bss": "03745X0021/P1",
+      "current": 257.316,
+      "history": [
+        257.234,
+        257.231,
+        257.228,
+        257.232,
+        257.251,
+        257.286,
+        257.327,
+        257.344,
+        257.347,
+        257.344,
+        257.338,
+        257.332,
+        257.324,
+        257.316
+      ],
+      "year_ago": 257.68,
+      "lat": 47.949818854,
+      "lng": 5.759766305,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Val-de-Meuse",
+      "libelle": "Grès Du Rhétien Sous Couverture À Val-De-Meuse",
+      "masse_eau": "Domaine du Lias et du Keuper du plateau lorrain versant Meus",
+      "profondeur": 63.5,
+      "dept": "52",
+      "code_bss": "03732X0002/F1",
+      "current": 354.718,
+      "history": [
+        354.71,
+        354.696,
+        354.73,
+        354.719,
+        354.763,
+        354.75,
+        354.757,
+        354.722,
+        354.74,
+        354.725,
+        354.753,
+        354.725,
+        354.735,
+        354.718
+      ],
+      "year_ago": 355.21,
+      "lat": 48.006281953,
+      "lng": 5.500350919,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Frécourt",
+      "libelle": "Grès Du Rhétien Sous Couverture À Frecourt",
+      "masse_eau": "Domaine du Lias et du Keuper du plateau lorrain versant Meus",
+      "profondeur": 145.0,
+      "dept": "52",
+      "code_bss": "03735X0063/F1",
+      "current": 405.552,
+      "history": [
+        405.411,
+        405.36,
+        405.36,
+        405.314,
+        405.341,
+        405.355,
+        405.379,
+        405.375,
+        405.419,
+        405.478,
+        405.546,
+        405.544,
+        405.563,
+        405.552
+      ],
+      "year_ago": 408.95,
+      "lat": 47.951520236,
+      "lng": 5.457362142,
       "color": "#ef4444"
     },
     {
@@ -49092,12 +49121,8 @@
       "profondeur": 7.5,
       "dept": "52",
       "code_bss": "03375X0013/P1",
-      "current": 380.626,
+      "current": 380.62,
       "history": [
-        380.488,
-        380.486,
-        380.484,
-        380.484,
         380.484,
         380.485,
         380.488,
@@ -49107,7 +49132,11 @@
         380.787,
         380.71,
         380.646,
-        380.626
+        380.626,
+        380.64,
+        380.651,
+        380.636,
+        380.62
       ],
       "year_ago": 380.88,
       "lat": 48.095078223,
@@ -49115,32 +49144,32 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Vaux-sur-Blaise",
-      "libelle": "Calcaires Du Portlandien À Vaux-Sur-Blaise",
-      "masse_eau": "Calcaires tithoniens karstiques entre Seine et Ornain",
-      "profondeur": 7.8,
+      "nom": "Varennes-sur-Amance",
+      "libelle": "Grès Du Rhétien À Terre-Natale",
+      "masse_eau": "Calcaires du Muschelkak supérieur et grès rhétiens dans BV S",
+      "profondeur": 9.0,
       "dept": "52",
-      "code_bss": "02648X0020/S1",
-      "current": 173.346,
+      "code_bss": "03737X0013/P1",
+      "current": 359.927,
       "history": [
-        172.945,
-        172.943,
-        172.94,
-        172.935,
-        172.933,
-        172.949,
-        173.006,
-        173.11,
-        173.175,
-        173.186,
-        173.208,
-        173.243,
-        173.282,
-        173.346
+        359.919,
+        359.918,
+        359.923,
+        359.925,
+        359.94,
+        359.93,
+        359.927,
+        359.927,
+        359.93,
+        359.938,
+        359.937,
+        359.929,
+        359.93,
+        359.927
       ],
-      "year_ago": 173.83,
-      "lat": 48.471183,
-      "lng": 4.97314,
+      "year_ago": 360.48,
+      "lat": 47.898555817,
+      "lng": 5.621467107,
       "color": "#ef4444"
     },
     {
@@ -49150,11 +49179,8 @@
       "profondeur": 135.0,
       "dept": "52",
       "code_bss": "03361X0047/F2",
-      "current": 338.172,
+      "current": 337.009,
       "history": [
-        335.064,
-        335.063,
-        335.063,
         335.066,
         335.063,
         335.064,
@@ -49165,12 +49191,44 @@
         338.444,
         338.113,
         337.616,
-        338.172
+        338.172,
+        337.792,
+        337.427,
+        337.009
       ],
-      "year_ago": 336.44,
+      "year_ago": 335.77,
       "lat": 48.167421,
       "lng": 5.04999,
       "color": "#3b82f6"
+    },
+    {
+      "nom": "Vaux-sur-Blaise",
+      "libelle": "Calcaires Du Portlandien À Vaux-Sur-Blaise",
+      "masse_eau": "Calcaires tithoniens karstiques entre Seine et Ornain",
+      "profondeur": 7.8,
+      "dept": "52",
+      "code_bss": "02648X0020/S1",
+      "current": 173.352,
+      "history": [
+        172.935,
+        172.933,
+        172.949,
+        173.006,
+        173.11,
+        173.175,
+        173.186,
+        173.208,
+        173.243,
+        173.282,
+        173.346,
+        173.353,
+        173.356,
+        173.352
+      ],
+      "year_ago": 173.8,
+      "lat": 48.471183,
+      "lng": 4.97314,
+      "color": "#ef4444"
     },
     {
       "nom": "Hallignicourt",
@@ -49179,12 +49237,8 @@
       "profondeur": 2.3,
       "dept": "52",
       "code_bss": "02267X0030/S1",
-      "current": 133.029,
+      "current": 133.028,
       "history": [
-        133.029,
-        133.029,
-        133.028,
-        133.029,
         133.029,
         133.029,
         133.029,
@@ -49194,40 +49248,15 @@
         133.029,
         133.029,
         133.028,
-        133.029
+        133.029,
+        133.028,
+        133.028,
+        133.029,
+        133.028
       ],
-      "year_ago": 134.44,
+      "year_ago": 134.43,
       "lat": 48.654429327,
       "lng": 4.876212285,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Varennes-sur-Amance",
-      "libelle": "Grès Du Rhétien À Terre-Natale",
-      "masse_eau": "Calcaires du Muschelkak supérieur et grès rhétiens dans BV S",
-      "profondeur": 9.0,
-      "dept": "52",
-      "code_bss": "03737X0013/P1",
-      "current": 359.938,
-      "history": [
-        359.916,
-        359.914,
-        359.915,
-        359.916,
-        359.919,
-        359.918,
-        359.923,
-        359.925,
-        359.94,
-        359.93,
-        359.927,
-        359.927,
-        359.93,
-        359.938
-      ],
-      "year_ago": 360.46,
-      "lat": 47.898555817,
-      "lng": 5.621467107,
       "color": "#ef4444"
     },
     {
@@ -49237,12 +49266,8 @@
       "profondeur": 37.0,
       "dept": "52",
       "code_bss": "03713X0037/PZ3",
-      "current": 227.754,
+      "current": 227.837,
       "history": [
-        227.553,
-        227.549,
-        227.529,
-        227.523,
         227.505,
         227.494,
         227.476,
@@ -49252,9 +49277,13 @@
         227.601,
         227.649,
         227.714,
-        227.754
+        227.754,
+        227.781,
+        227.802,
+        227.83,
+        227.837
       ],
-      "year_ago": 231.13,
+      "year_ago": 230.71,
       "lat": 48.024163,
       "lng": 4.930145,
       "color": "#ef4444"
@@ -49266,12 +49295,8 @@
       "profondeur": 31.95,
       "dept": "52",
       "code_bss": "03717X0020/PZ",
-      "current": 255.32,
+      "current": 255.29,
       "history": [
-        254.83,
-        254.83,
-        254.82,
-        254.82,
         254.81,
         254.8,
         254.8,
@@ -49281,9 +49306,13 @@
         255.12,
         255.22,
         255.28,
-        255.32
+        255.32,
+        255.33,
+        255.32,
+        255.31,
+        255.29
       ],
-      "year_ago": 255.88,
+      "year_ago": 255.78,
       "lat": 47.928591,
       "lng": 4.884046,
       "color": "#ef4444"
@@ -49295,11 +49324,8 @@
       "profondeur": 306.2,
       "dept": "52",
       "code_bss": "03378X1003/F",
-      "current": 273.794,
+      "current": 273.73,
       "history": [
-        273.631,
-        273.644,
-        273.641,
         273.672,
         273.681,
         273.733,
@@ -49310,40 +49336,14 @@
         273.748,
         273.761,
         273.766,
-        273.794
+        273.794,
+        273.751,
+        273.754,
+        273.73
       ],
-      "year_ago": 273.95,
+      "year_ago": 274.0,
       "lat": 48.079165896,
       "lng": 5.668278179,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Frécourt",
-      "libelle": "Grès Du Rhétien Sous Couverture À Frecourt",
-      "masse_eau": "Domaine du Lias et du Keuper du plateau lorrain versant Meus",
-      "profondeur": 145.0,
-      "dept": "52",
-      "code_bss": "03735X0063/F1",
-      "current": 405.546,
-      "history": [
-        405.418,
-        405.437,
-        405.407,
-        405.411,
-        405.36,
-        405.36,
-        405.314,
-        405.341,
-        405.355,
-        405.379,
-        405.375,
-        405.419,
-        405.478,
-        405.546
-      ],
-      "year_ago": 408.93,
-      "lat": 47.951520236,
-      "lng": 5.457362142,
       "color": "#ef4444"
     }
   ],
@@ -49351,10 +49351,10 @@
     {
       "zone": "Ageville",
       "dept": "52",
-      "date": "2026-12-14",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
+      "date": "2026-12-15",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -49363,9 +49363,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -49387,7 +49387,43 @@
     {
       "zone": "Aigremont",
       "dept": "52",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Aillianville",
+      "dept": "52",
+      "date": "2026-12-15",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
@@ -49421,48 +49457,12 @@
       }
     },
     {
-      "zone": "Aillianville",
-      "dept": "52",
-      "date": "2026-12-14",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
       "zone": "Aingoulaincourt",
       "dept": "52",
-      "date": "2026-12-14",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-15",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -49471,9 +49471,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -49495,10 +49495,10 @@
     {
       "zone": "Aizanville",
       "dept": "52",
-      "date": "2026-12-14",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
+      "date": "2026-12-15",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
       "source": "Atmo Grand Est",
       "polluants": {
         "NO₂": {
@@ -49507,9 +49507,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
