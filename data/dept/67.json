@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "16/12/2026 à 05:38",
+  "updated": "16/12/2026 à 20:45",
   "score_eau": 98,
   "nb_communes": 514,
   "potable": [
@@ -31880,35 +31880,6 @@
   ],
   "nappes": [
     {
-      "nom": "Gresswiller",
-      "libelle": "Champ De Fractures De Saverne À Gresswiller (Pz1)",
-      "masse_eau": "Champ de fractures alsacien de Saverne",
-      "profondeur": 152.0,
-      "dept": "67",
-      "code_bss": "02713X0105/PZ1",
-      "current": 197.508,
-      "history": [
-        197.499,
-        197.6,
-        197.568,
-        197.616,
-        197.526,
-        197.58,
-        197.475,
-        197.507,
-        197.487,
-        197.456,
-        197.453,
-        197.53,
-        197.468,
-        197.508
-      ],
-      "year_ago": 198.16,
-      "lat": 48.520713416,
-      "lng": 7.415360799,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Haegen",
       "libelle": "Grès Vosgien À Haegen",
       "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
@@ -31936,49 +31907,42 @@
       "lat": 48.714388864,
       "lng": 7.311970754,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Gresswiller",
+      "libelle": "Champ De Fractures De Saverne À Gresswiller (Pz1)",
+      "masse_eau": "Champ de fractures alsacien de Saverne",
+      "profondeur": 152.0,
+      "dept": "67",
+      "code_bss": "02713X0105/PZ1",
+      "current": 197.508,
+      "history": [
+        197.499,
+        197.6,
+        197.568,
+        197.616,
+        197.526,
+        197.58,
+        197.475,
+        197.507,
+        197.487,
+        197.456,
+        197.453,
+        197.53,
+        197.468,
+        197.508
+      ],
+      "year_ago": 198.16,
+      "lat": 48.520713416,
+      "lng": 7.415360799,
+      "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Achenheim",
+      "zone": "Niedersteinbach",
       "dept": "67",
-      "date": "2026-12-16",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Adamswiller",
-      "dept": "67",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -32012,9 +31976,9 @@
       }
     },
     {
-      "zone": "Albé",
+      "zone": "Nordheim",
       "dept": "67",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -32048,9 +32012,9 @@
       }
     },
     {
-      "zone": "Sommerau",
+      "zone": "Nordhouse",
       "dept": "67",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -32072,9 +32036,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -32084,9 +32048,9 @@
       }
     },
     {
-      "zone": "Alteckendorf",
+      "zone": "Nothalten",
       "dept": "67",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -32098,9 +32062,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -32108,9 +32072,45 @@
           "color": "#10b981"
         },
         "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Obenheim",
+      "dept": "67",
+      "date": "2026-12-17",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,

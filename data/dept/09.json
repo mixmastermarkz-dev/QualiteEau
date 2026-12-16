@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "16/12/2026 à 05:38",
+  "updated": "16/12/2026 à 20:45",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -39078,22 +39078,22 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0010/HY",
-      "current": 496.04,
+      "current": 496.05,
       "history": [
-        496.01,
-        496.01,
-        496.02,
-        496.02,
-        496.03,
-        496.03,
-        496.03,
-        496.03,
         496.03,
         496.04,
         496.04,
         496.04,
         496.04,
-        496.04
+        496.04,
+        496.04,
+        496.04,
+        496.05,
+        496.05,
+        496.05,
+        496.05,
+        496.05,
+        496.05
       ],
       "year_ago": 496.07,
       "lat": 42.955443654,
@@ -39107,22 +39107,22 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0011/HY",
-      "current": 440.47,
+      "current": 440.539,
       "history": [
-        440.372,
-        440.381,
-        440.388,
-        440.396,
-        440.404,
-        440.41,
-        440.417,
-        440.423,
         440.43,
         440.437,
         440.445,
         440.454,
         440.461,
-        440.47
+        440.47,
+        440.48,
+        440.487,
+        440.495,
+        440.506,
+        440.516,
+        440.525,
+        440.531,
+        440.539
       ],
       "year_ago": 440.61,
       "lat": 42.990315316,
@@ -39132,13 +39132,49 @@
   ],
   "air": [
     {
-      "zone": "TSINGONI",
+      "zone": "Saint-Martin",
       "dept": "09",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
-      "source": "Hawa Mayotte",
+      "source": "Gwad'Air",
+      "polluants": {
+        "NO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        },
+        "O₃": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        },
+        "PM10": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        },
+        "PM2.5": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vieux-Habitants",
+      "dept": "09",
+      "date": "2026-12-18",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Gwad'Air",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39168,13 +39204,13 @@
       }
     },
     {
-      "zone": "SADA",
+      "zone": "Vieux-Fort",
       "dept": "09",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
-      "source": "Hawa Mayotte",
+      "source": "Gwad'Air",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39204,13 +39240,13 @@
       }
     },
     {
-      "zone": "PAMANDZI",
+      "zone": "Trois-Rivières",
       "dept": "09",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
-      "source": "Hawa Mayotte",
+      "source": "Gwad'Air",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39240,49 +39276,13 @@
       }
     },
     {
-      "zone": "OUANGANI",
+      "zone": "Terre-de-Haut",
       "dept": "09",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
-      "source": "Hawa Mayotte",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "M TSANGAMOUJI",
-      "dept": "09",
-      "date": "2026-12-17",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Hawa Mayotte",
+      "source": "Gwad'Air",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -39316,10 +39316,10 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-12-16",
-      "indice_global": 2,
-      "label_global": "Faible",
-      "color_global": "#a3e635",
+      "date": "2026-12-17",
+      "indice_global": 1,
+      "label_global": "Très faible",
+      "color_global": "#10b981",
       "taxa": {
         "Graminées": {
           "indice": 0,
@@ -39332,9 +39332,9 @@
           "color": "#94a3b8"
         },
         "Cyprès": {
-          "indice": 2,
-          "label": "Faible",
-          "color": "#a3e635"
+          "indice": 1,
+          "label": "Très faible",
+          "color": "#10b981"
         },
         "Platane": {
           "indice": 0,
@@ -39342,19 +39342,19 @@
           "color": "#94a3b8"
         },
         "Ambroisie": {
-          "indice": 1,
-          "label": "Très faible",
-          "color": "#10b981"
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
         },
         "Frêne": {
-          "indice": 2,
-          "label": "Faible",
-          "color": "#a3e635"
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
         },
         "Chêne": {
-          "indice": 1,
-          "label": "Très faible",
-          "color": "#10b981"
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
         },
         "Urticacées": {
           "indice": 0,
