@@ -3,7 +3,7 @@
   "nom": "Puy-de-Dôme",
   "slug": "puy-de-dome",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "16/12/2026 à 20:45",
+  "updated": "17/12/2026 à 17:15",
   "score_eau": 96,
   "nb_communes": 472,
   "potable": [
@@ -61412,135 +61412,67 @@
       "score": 56,
       "score_color": "#f59e0b",
       "score_label": "Moyenne"
-    },
-    {
-      "nom": "Ruisseau de Malpeire à Saint-Germain-près-Herment",
-      "dept": "63",
-      "lat": 45.689412053,
-      "lon": 2.533787396,
-      "nom_cours_eau": "RUISSEAU DE MALPEIRE À SAINT-GERMAIN-PRÈS-HERMENT",
-      "parametres": {
-        "Phosphore": {
-          "valeur": 0.01,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "pH": {
-          "valeur": 7.4,
-          "unite": "pH",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "Ammonium": {
-          "valeur": 3.0,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "Temp. eau": {
-          "valeur": 3.6,
-          "unite": "°C",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "O2 saturation": {
-          "valeur": 99.1,
-          "unite": "%",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "Nitrates": {
-          "valeur": 4.4,
-          "unite": "mg/L",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "Conductivité": {
-          "valeur": 12.4,
-          "unite": "µS/cm",
-          "color": "#10b981",
-          "date": "2024-12-16",
-          "realtime": false
-        },
-        "MES": {
-          "valeur": 57.7,
-          "unite": "mg/L",
-          "color": "#ef4444",
-          "date": "2024-12-16",
-          "realtime": false
-        }
-      },
-      "historique": {
-        "Phosphore": [
-          {
-            "date": "2024-12-16",
-            "valeur": 0.01,
-            "color": "#10b981"
-          }
-        ],
-        "pH": [
-          {
-            "date": "2024-12-16",
-            "valeur": 7.4,
-            "color": "#10b981"
-          }
-        ],
-        "Ammonium": [
-          {
-            "date": "2024-12-16",
-            "valeur": 3.0,
-            "color": "#ef4444"
-          }
-        ],
-        "Temp. eau": [
-          {
-            "date": "2024-12-16",
-            "valeur": 3.6,
-            "color": "#10b981"
-          }
-        ],
-        "O2 saturation": [
-          {
-            "date": "2024-12-16",
-            "valeur": 99.1,
-            "color": "#10b981"
-          }
-        ],
-        "Nitrates": [
-          {
-            "date": "2024-12-16",
-            "valeur": 4.4,
-            "color": "#10b981"
-          }
-        ],
-        "Conductivité": [
-          {
-            "date": "2024-12-16",
-            "valeur": 12.4,
-            "color": "#10b981"
-          }
-        ],
-        "MES": [
-          {
-            "date": "2024-12-16",
-            "valeur": 57.7,
-            "color": "#ef4444"
-          }
-        ]
-      },
-      "score": 75,
-      "score_color": "#f59e0b",
-      "score_label": "Moyenne"
     }
   ],
   "nappes": [
+    {
+      "nom": "Saint-Ours",
+      "libelle": "Puits C1 Du Puy De Côme (Saint-Ours - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 108.0,
+      "dept": "63",
+      "code_bss": "06935X0057/C1",
+      "current": 797.957,
+      "history": [
+        797.964,
+        797.963,
+        797.962,
+        797.961,
+        797.96,
+        797.959,
+        797.957,
+        797.957,
+        797.957,
+        797.956,
+        797.956,
+        797.956,
+        797.957,
+        797.957
+      ],
+      "year_ago": 797.96,
+      "lat": 45.805293428,
+      "lng": 2.91632552,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Ceyssat",
+      "libelle": "Puits F1 (Ceyssat - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 80.9,
+      "dept": "63",
+      "code_bss": "06935X0014/F1",
+      "current": 789.599,
+      "history": [
+        789.723,
+        789.175,
+        789.705,
+        789.16,
+        789.691,
+        789.15,
+        789.68,
+        789.14,
+        789.671,
+        789.132,
+        789.663,
+        789.128,
+        789.658,
+        789.599
+      ],
+      "year_ago": 790.18,
+      "lat": 45.778549,
+      "lng": 2.907787,
+      "color": "#ef4444"
+    },
     {
       "nom": "Charbonnières-les-Varennes",
       "libelle": "Puits P11 Du Bassin De Volvic (Charbonnières-Les-Varennes - 63)",
@@ -61548,10 +61480,8 @@
       "profondeur": 73.0,
       "dept": "63",
       "code_bss": "06932X0179/P11",
-      "current": 762.091,
+      "current": 762.054,
       "history": [
-        762.086,
-        762.076,
         762.05,
         762.077,
         762.112,
@@ -61563,12 +61493,43 @@
         762.134,
         762.12,
         762.107,
-        762.091
+        762.091,
+        762.066,
+        762.054
       ],
       "year_ago": 763.24,
       "lat": 45.893965322,
       "lng": 2.973529954,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Charbonnières-les-Varennes",
+      "libelle": "Puits P1 Du Bassin De Volvic (Charbonnières-Les-Varennes - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 56.2,
+      "dept": "63",
+      "code_bss": "06932X0170/P1",
+      "current": 766.464,
+      "history": [
+        766.489,
+        766.488,
+        766.485,
+        766.482,
+        766.482,
+        766.48,
+        766.476,
+        766.474,
+        766.472,
+        766.47,
+        766.468,
+        766.466,
+        766.466,
+        766.464
+      ],
+      "year_ago": 766.4,
+      "lat": 45.898835601,
+      "lng": 2.971434597,
+      "color": "#3b82f6"
     },
     {
       "nom": "Charbonnières-les-Varennes",
@@ -61594,96 +61555,9 @@
         762.406,
         762.404
       ],
-      "year_ago": 763.51,
+      "year_ago": 763.49,
       "lat": 45.892458,
       "lng": 2.972177,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Charbonnières-les-Varennes",
-      "libelle": "Puits P1 Du Bassin De Volvic (Charbonnières-Les-Varennes - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 56.2,
-      "dept": "63",
-      "code_bss": "06932X0170/P1",
-      "current": 766.466,
-      "history": [
-        766.492,
-        766.491,
-        766.489,
-        766.488,
-        766.485,
-        766.482,
-        766.482,
-        766.48,
-        766.476,
-        766.474,
-        766.472,
-        766.47,
-        766.468,
-        766.466
-      ],
-      "year_ago": 766.4,
-      "lat": 45.898835601,
-      "lng": 2.971434597,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Saint-Ours",
-      "libelle": "Puits C1 Du Puy De Côme (Saint-Ours - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 108.0,
-      "dept": "63",
-      "code_bss": "06935X0057/C1",
-      "current": 797.956,
-      "history": [
-        797.963,
-        797.964,
-        797.964,
-        797.963,
-        797.962,
-        797.961,
-        797.96,
-        797.959,
-        797.957,
-        797.957,
-        797.957,
-        797.956,
-        797.956,
-        797.956
-      ],
-      "year_ago": 797.96,
-      "lat": 45.805293428,
-      "lng": 2.91632552,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Ceyssat",
-      "libelle": "Puits F1 (Ceyssat - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 80.9,
-      "dept": "63",
-      "code_bss": "06935X0014/F1",
-      "current": 789.128,
-      "history": [
-        789.759,
-        789.203,
-        789.723,
-        789.175,
-        789.705,
-        789.16,
-        789.691,
-        789.15,
-        789.68,
-        789.14,
-        789.671,
-        789.132,
-        789.663,
-        789.128
-      ],
-      "year_ago": 790.17,
-      "lat": 45.778549,
-      "lng": 2.907787,
       "color": "#ef4444"
     },
     {
@@ -61693,10 +61567,8 @@
       "profondeur": 12.25,
       "dept": "63",
       "code_bss": "07174X0179/P2",
-      "current": 322.472,
+      "current": 322.468,
       "history": [
-        322.487,
-        322.468,
         322.465,
         322.446,
         322.466,
@@ -61708,11 +61580,42 @@
         322.491,
         322.468,
         322.477,
-        322.472
+        322.472,
+        322.471,
+        322.468
       ],
-      "year_ago": 322.63,
+      "year_ago": 322.83,
       "lat": 45.709425659,
       "lng": 3.215050135,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Charbonnières-les-Varennes",
+      "libelle": "Puits P14 Du Bassin De Volvic (Charbonnières-Les-Varennes - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 42.0,
+      "dept": "63",
+      "code_bss": "06931X0054/P14",
+      "current": 788.87,
+      "history": [
+        788.86,
+        788.87,
+        788.89,
+        788.9,
+        788.9,
+        788.9,
+        788.9,
+        788.9,
+        788.9,
+        788.89,
+        788.89,
+        788.88,
+        788.88,
+        788.87
+      ],
+      "year_ago": 789.88,
+      "lat": 45.888184,
+      "lng": 2.957929,
       "color": "#ef4444"
     },
     {
@@ -61722,10 +61625,8 @@
       "profondeur": 5.8,
       "dept": "63",
       "code_bss": "07421X0080/P1",
-      "current": 377.465,
+      "current": 377.413,
       "history": [
-        377.47,
-        377.468,
         377.468,
         377.451,
         377.439,
@@ -61737,9 +61638,11 @@
         377.47,
         377.468,
         377.465,
-        377.465
+        377.465,
+        377.432,
+        377.413
       ],
-      "year_ago": 377.61,
+      "year_ago": 377.67,
       "lat": 45.492043585,
       "lng": 3.272231341,
       "color": "#ef4444"
@@ -61768,38 +61671,9 @@
         758.69,
         758.69
       ],
-      "year_ago": 759.76,
+      "year_ago": 759.75,
       "lat": 45.887543901,
       "lng": 2.979420767,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Charbonnières-les-Varennes",
-      "libelle": "Puits P14 Du Bassin De Volvic (Charbonnières-Les-Varennes - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 42.0,
-      "dept": "63",
-      "code_bss": "06931X0054/P14",
-      "current": 788.88,
-      "history": [
-        788.86,
-        788.86,
-        788.86,
-        788.87,
-        788.89,
-        788.9,
-        788.9,
-        788.9,
-        788.9,
-        788.9,
-        788.9,
-        788.89,
-        788.89,
-        788.88
-      ],
-      "year_ago": 789.88,
-      "lat": 45.888184,
-      "lng": 2.957929,
       "color": "#ef4444"
     },
     {
@@ -61809,10 +61683,8 @@
       "profondeur": 9.54,
       "dept": "63",
       "code_bss": "06941X0248/P40-07",
-      "current": 289.884,
+      "current": 289.877,
       "history": [
-        289.925,
-        289.918,
         289.912,
         289.904,
         289.897,
@@ -61824,41 +61696,14 @@
         289.892,
         289.89,
         289.888,
-        289.884
+        289.884,
+        289.882,
+        289.877
       ],
-      "year_ago": 290.09,
+      "year_ago": 290.12,
       "lat": 45.875227188,
       "lng": 3.319617023,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Ours",
-      "libelle": "Puits N27 Du Col De La Nugère (Saint-Ours - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 140.0,
-      "dept": "63",
-      "code_bss": "06931X0052/N27",
-      "current": 783.027,
-      "history": [
-        783.038,
-        783.02,
-        783.059,
-        783.044,
-        783.073,
-        783.035,
-        783.06,
-        783.028,
-        783.057,
-        783.024,
-        783.041,
-        783.015,
-        783.037,
-        783.027
-      ],
-      "year_ago": 783.02,
-      "lat": 45.861102724,
-      "lng": 2.961598345,
-      "color": "#3b82f6"
     },
     {
       "nom": "Joze",
@@ -61871,8 +61716,6 @@
       "history": [
         290.146,
         290.146,
-        290.146,
-        290.146,
         290.145,
         290.143,
         290.142,
@@ -61880,6 +61723,8 @@
         290.14,
         290.138,
         290.135,
+        290.133,
+        290.133,
         290.133,
         290.133,
         290.133
@@ -61890,16 +61735,43 @@
       "color": "#ef4444"
     },
     {
+      "nom": "Saint-Ours",
+      "libelle": "Puits N27 Du Col De La Nugère (Saint-Ours - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 140.0,
+      "dept": "63",
+      "code_bss": "06931X0052/N27",
+      "current": 783.055,
+      "history": [
+        783.059,
+        783.044,
+        783.073,
+        783.035,
+        783.06,
+        783.028,
+        783.057,
+        783.024,
+        783.041,
+        783.015,
+        783.037,
+        783.027,
+        783.049,
+        783.055
+      ],
+      "year_ago": 783.0,
+      "lat": 45.861102724,
+      "lng": 2.961598345,
+      "color": "#3b82f6"
+    },
+    {
       "nom": "Culhat",
       "libelle": "Puits Des Chalards (Culhat - 63)",
       "masse_eau": "Alluvions de l'Allier amont",
       "profondeur": 9.98,
       "dept": "63",
       "code_bss": "06942X0163/P40-09",
-      "current": 290.475,
+      "current": 290.477,
       "history": [
-        290.466,
-        290.467,
         290.468,
         290.469,
         290.47,
@@ -61911,40 +61783,13 @@
         290.474,
         290.474,
         290.475,
-        290.475
+        290.475,
+        290.476,
+        290.477
       ],
       "year_ago": 290.86,
       "lat": 45.869301969,
       "lng": 3.327354844,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Volvic",
-      "libelle": "Puits Du Bois Lathia (Volvic - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 82.0,
-      "dept": "63",
-      "code_bss": "06932X0180/LATIA",
-      "current": 731.355,
-      "history": [
-        731.367,
-        731.367,
-        731.372,
-        731.382,
-        731.38,
-        731.373,
-        731.371,
-        731.364,
-        731.362,
-        731.362,
-        731.36,
-        731.358,
-        731.355,
-        731.355
-      ],
-      "year_ago": 731.42,
-      "lat": 45.874578598,
-      "lng": 2.981072378,
       "color": "#ef4444"
     },
     {
@@ -61954,10 +61799,8 @@
       "profondeur": 13.6,
       "dept": "63",
       "code_bss": "07415X0025/ESPINC",
-      "current": 1124.358,
+      "current": 1124.394,
       "history": [
-        1124.253,
-        1124.246,
         1124.244,
         1124.289,
         1124.306,
@@ -61969,12 +61812,101 @@
         1124.31,
         1124.329,
         1124.345,
-        1124.358
+        1124.358,
+        1124.379,
+        1124.394
       ],
-      "year_ago": 1124.67,
+      "year_ago": 1124.55,
       "lat": 45.396628,
       "lng": 2.87931,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Volvic",
+      "libelle": "Puits Du Bois Lathia (Volvic - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 82.0,
+      "dept": "63",
+      "code_bss": "06932X0180/LATIA",
+      "current": 731.36,
+      "history": [
+        731.372,
+        731.382,
+        731.38,
+        731.373,
+        731.371,
+        731.364,
+        731.362,
+        731.362,
+        731.36,
+        731.358,
+        731.355,
+        731.355,
+        731.356,
+        731.36
+      ],
+      "year_ago": 731.42,
+      "lat": 45.874578598,
+      "lng": 2.981072378,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Domaize",
+      "libelle": "Puits De La Fraisse (Domaize - 63)",
+      "masse_eau": "Bassin versant de l'Allier - Madeleine",
+      "profondeur": 6.32,
+      "dept": "63",
+      "code_bss": "07184X0001/P",
+      "current": 589.919,
+      "history": [
+        589.67,
+        589.704,
+        589.788,
+        589.887,
+        589.945,
+        589.965,
+        589.971,
+        589.989,
+        589.993,
+        589.983,
+        589.969,
+        589.953,
+        589.935,
+        589.919
+      ],
+      "year_ago": 589.83,
+      "lat": 45.677270897,
+      "lng": 3.530537818,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Charbonnières-les-Varennes",
+      "libelle": "Puit Du Maar De Beaunit (Charbonnières-Les-Varennes - 63)",
+      "masse_eau": "Edifice volcanique de la chaîne des Puys",
+      "profondeur": 70.0,
+      "dept": "63",
+      "code_bss": "06696X0024/FORAGE",
+      "current": 766.81,
+      "history": [
+        766.84,
+        766.84,
+        766.84,
+        766.83,
+        766.83,
+        766.83,
+        766.82,
+        766.82,
+        766.82,
+        766.82,
+        766.81,
+        766.81,
+        766.81,
+        766.81
+      ],
+      "year_ago": 766.67,
+      "lat": 45.903983907,
+      "lng": 2.967885626,
+      "color": "#3b82f6"
     },
     {
       "nom": "Orcival",
@@ -62000,68 +61932,10 @@
         1017.774,
         1017.775
       ],
-      "year_ago": 1018.15,
+      "year_ago": 1018.07,
       "lat": 45.669182074,
       "lng": 2.837207817,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Domaize",
-      "libelle": "Puits De La Fraisse (Domaize - 63)",
-      "masse_eau": "Bassin versant de l'Allier - Madeleine",
-      "profondeur": 6.32,
-      "dept": "63",
-      "code_bss": "07184X0001/P",
-      "current": 589.953,
-      "history": [
-        589.661,
-        589.66,
-        589.67,
-        589.704,
-        589.788,
-        589.887,
-        589.945,
-        589.965,
-        589.971,
-        589.989,
-        589.993,
-        589.983,
-        589.969,
-        589.953
-      ],
-      "year_ago": 589.85,
-      "lat": 45.677270897,
-      "lng": 3.530537818,
-      "color": "#3b82f6"
-    },
-    {
-      "nom": "Charbonnières-les-Varennes",
-      "libelle": "Puit Du Maar De Beaunit (Charbonnières-Les-Varennes - 63)",
-      "masse_eau": "Edifice volcanique de la chaîne des Puys",
-      "profondeur": 70.0,
-      "dept": "63",
-      "code_bss": "06696X0024/FORAGE",
-      "current": 766.81,
-      "history": [
-        766.84,
-        766.84,
-        766.84,
-        766.84,
-        766.84,
-        766.83,
-        766.83,
-        766.83,
-        766.82,
-        766.82,
-        766.82,
-        766.82,
-        766.81,
-        766.81
-      ],
-      "year_ago": 766.67,
-      "lat": 45.903983907,
-      "lng": 2.967885626,
-      "color": "#3b82f6"
     },
     {
       "nom": "Servant",
@@ -62070,10 +61944,8 @@
       "profondeur": 5.98,
       "dept": "63",
       "code_bss": "06455X0041/PUITS",
-      "current": 588.768,
+      "current": 588.779,
       "history": [
-        588.736,
-        588.737,
         588.739,
         588.741,
         588.742,
@@ -62085,7 +61957,9 @@
         588.757,
         588.76,
         588.764,
-        588.768
+        588.768,
+        588.774,
+        588.779
       ],
       "year_ago": 590.31,
       "lat": 46.146220139,
@@ -62099,10 +61973,8 @@
       "profondeur": 52.0,
       "dept": "63",
       "code_bss": "07167X0089/ESP",
-      "current": 1232.788,
+      "current": 1232.883,
       "history": [
-        1232.605,
-        1232.637,
         1232.684,
         1232.729,
         1232.727,
@@ -62114,40 +61986,13 @@
         1232.736,
         1232.749,
         1232.764,
-        1232.788
+        1232.788,
+        1232.84,
+        1232.883
       ],
-      "year_ago": 1234.45,
+      "year_ago": 1234.39,
       "lat": 45.554743668,
       "lng": 2.74418821,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Pontgibaud",
-      "libelle": "Pz Cheire De Pontgibaud (Pontgibaud - 63)",
-      "masse_eau": "",
-      "profondeur": null,
-      "dept": "63",
-      "code_bss": "BSS004QRQV/X",
-      "current": 706.848,
-      "history": [
-        706.825,
-        706.826,
-        706.83,
-        706.847,
-        706.848,
-        706.843,
-        706.838,
-        706.846,
-        706.85,
-        706.847,
-        706.846,
-        706.844,
-        706.846,
-        706.848
-      ],
-      "year_ago": 708.97,
-      "lat": 45.832436966,
-      "lng": 2.86409642,
       "color": "#ef4444"
     },
     {
@@ -62157,10 +62002,8 @@
       "profondeur": 5.3,
       "dept": "63",
       "code_bss": "06923X0004/CALV",
-      "current": 765.067,
+      "current": 765.06,
       "history": [
-        764.728,
-        764.733,
         764.746,
         764.784,
         764.845,
@@ -62172,9 +62015,11 @@
         765.043,
         765.057,
         765.064,
-        765.067
+        765.067,
+        765.067,
+        765.06
       ],
-      "year_ago": 765.29,
+      "year_ago": 765.23,
       "lat": 45.842691205,
       "lng": 2.75931018,
       "color": "#ef4444"
@@ -62186,10 +62031,8 @@
       "profondeur": 51.0,
       "dept": "63",
       "code_bss": "BSS004QRFN/X",
-      "current": 817.413,
+      "current": 817.41,
       "history": [
-        817.436,
-        817.436,
         817.433,
         817.432,
         817.429,
@@ -62201,11 +62044,42 @@
         817.418,
         817.415,
         817.413,
-        817.413
+        817.413,
+        817.411,
+        817.41
       ],
-      "year_ago": 817.74,
+      "year_ago": 817.75,
       "lat": 45.769322255,
       "lng": 2.996255663,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Pontgibaud",
+      "libelle": "Pz Cheire De Pontgibaud (Pontgibaud - 63)",
+      "masse_eau": "",
+      "profondeur": null,
+      "dept": "63",
+      "code_bss": "BSS004QRQV/X",
+      "current": 706.848,
+      "history": [
+        706.83,
+        706.847,
+        706.848,
+        706.843,
+        706.838,
+        706.846,
+        706.85,
+        706.847,
+        706.846,
+        706.844,
+        706.846,
+        706.848,
+        706.85,
+        706.848
+      ],
+      "year_ago": 708.96,
+      "lat": 45.832436966,
+      "lng": 2.86409642,
       "color": "#ef4444"
     },
     {
@@ -62215,10 +62089,8 @@
       "profondeur": 70.2,
       "dept": "63",
       "code_bss": "07172X0116/PZ",
-      "current": 825.712,
+      "current": 825.708,
       "history": [
-        825.741,
-        825.742,
         825.738,
         825.738,
         825.734,
@@ -62230,195 +62102,16 @@
         825.719,
         825.716,
         825.714,
-        825.712
+        825.712,
+        825.709,
+        825.708
       ],
-      "year_ago": 826.88,
+      "year_ago": 826.9,
       "lat": 45.673889,
       "lng": 2.994195,
       "color": "#ef4444"
     }
   ],
-  "air": [
-    {
-      "zone": "Saint-Nectaire",
-      "dept": "63",
-      "date": "2026-12-18",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Myon",
-      "dept": "63",
-      "date": "2026-12-18",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Maurice",
-      "dept": "63",
-      "date": "2026-12-18",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Maurice-près-Pionsat",
-      "dept": "63",
-      "date": "2026-12-18",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Martin-d'Ollières",
-      "dept": "63",
-      "date": "2026-12-18",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    }
-  ],
+  "air": [],
   "pollen": []
 }

@@ -3,8 +3,8 @@
   "nom": "Paris",
   "slug": "paris",
   "region": "Île-de-France",
-  "updated": "16/12/2026 à 20:45",
-  "score_eau": 85,
+  "updated": "17/12/2026 à 17:15",
+  "score_eau": 91,
   "nb_communes": 3,
   "potable": [
     {
@@ -19,6 +19,24 @@
           "valeur": 26.7,
           "unite": "mg/L",
           "color": "#f59e0b",
+          "date": "2026-06-17"
+        },
+        "pH": {
+          "valeur": 7.85,
+          "unite": "unité pH",
+          "color": "#10b981",
+          "date": "2026-06-17"
+        },
+        "Chlore": {
+          "valeur": 0.28,
+          "unite": "mg(Cl2)/L",
+          "color": "#10b981",
+          "date": "2026-06-17"
+        },
+        "Bactériologie": {
+          "valeur": "<1",
+          "unite": "n/(100mL)",
+          "color": "#10b981",
           "date": "2026-06-17"
         },
         "Calcaire (TH)": {
@@ -40,7 +58,7 @@
           "date": "2026-06-17"
         }
       },
-      "score": 88,
+      "score": 93,
       "score_color": "#10b981",
       "score_label": "Bonne"
     },
@@ -55,6 +73,24 @@
         "Nitrates": {
           "valeur": 22.8,
           "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-06-30"
+        },
+        "pH": {
+          "valeur": 7.6,
+          "unite": "unité pH",
+          "color": "#10b981",
+          "date": "2026-06-30"
+        },
+        "Chlore": {
+          "valeur": 0.14,
+          "unite": "mg(Cl2)/L",
+          "color": "#10b981",
+          "date": "2026-06-30"
+        },
+        "Bactériologie": {
+          "valeur": "<1",
+          "unite": "n/(100mL)",
           "color": "#10b981",
           "date": "2026-06-30"
         },
@@ -83,7 +119,7 @@
           "date": "2026-06-30"
         }
       },
-      "score": 80,
+      "score": 88,
       "score_color": "#10b981",
       "score_label": "Bonne"
     },
@@ -99,6 +135,24 @@
           "valeur": 39.6,
           "unite": "mg/L",
           "color": "#f59e0b",
+          "date": "2026-06-02"
+        },
+        "pH": {
+          "valeur": 7.6,
+          "unite": "unité pH",
+          "color": "#10b981",
+          "date": "2026-06-02"
+        },
+        "Chlore": {
+          "valeur": 0.14,
+          "unite": "mg(Cl2)/L",
+          "color": "#10b981",
+          "date": "2026-06-02"
+        },
+        "Bactériologie": {
+          "valeur": "<1",
+          "unite": "n/(100mL)",
+          "color": "#10b981",
           "date": "2026-06-02"
         },
         "Calcaire (TH)": {
@@ -120,7 +174,7 @@
           "date": "2026-06-02"
         }
       },
-      "score": 88,
+      "score": 93,
       "score_color": "#10b981",
       "score_label": "Bonne"
     }
@@ -414,187 +468,6 @@
     }
   ],
   "nappes": [],
-  "air": [
-    {
-      "zone": "Paris 3e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-17",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 12e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-17",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 7e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-17",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 18e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-17",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Paris 20e Arrondissement",
-      "dept": "75",
-      "date": "2026-12-17",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    }
-  ],
+  "air": [],
   "pollen": []
 }
