@@ -3,7 +3,7 @@
   "nom": "Dordogne",
   "slug": "dordogne",
   "region": "Nouvelle-Aquitaine",
-  "updated": "17/12/2026 à 17:15",
+  "updated": "18/12/2026 à 17:02",
   "score_eau": 99,
   "nb_communes": 503,
   "potable": [
@@ -45649,11 +45649,6 @@
             "date": "2025-02-18",
             "valeur": 20.0,
             "color": "#f59e0b"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 21.0,
-            "color": "#f59e0b"
           }
         ],
         "Ammonium": [
@@ -45666,11 +45661,6 @@
             "date": "2025-02-18",
             "valeur": 2.0,
             "color": "#f59e0b"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 1.5,
-            "color": "#f59e0b"
           }
         ],
         "Phosphore": [
@@ -45681,11 +45671,6 @@
           },
           {
             "date": "2025-02-18",
-            "valeur": 0.01,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-17",
             "valeur": 0.01,
             "color": "#10b981"
           }
@@ -45700,11 +45685,6 @@
             "date": "2025-02-18",
             "valeur": 7.8,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 7.6,
-            "color": "#10b981"
           }
         ],
         "O2 saturation": [
@@ -45716,11 +45696,6 @@
           {
             "date": "2025-02-18",
             "valeur": 102.0,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 73.0,
             "color": "#10b981"
           }
         ],
@@ -45734,11 +45709,6 @@
             "date": "2025-02-18",
             "valeur": 9.1,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 9.5,
-            "color": "#10b981"
           }
         ],
         "Conductivité": [
@@ -45751,11 +45721,6 @@
             "date": "2025-02-18",
             "valeur": 11.7,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 8.2,
-            "color": "#10b981"
           }
         ],
         "MES": [
@@ -45767,11 +45732,6 @@
           {
             "date": "2025-02-18",
             "valeur": 640.0,
-            "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-17",
-            "valeur": 680.0,
             "color": "#ef4444"
           }
         ]
@@ -70102,16 +70062,72 @@
   ],
   "nappes": [
     {
+      "nom": "Marquay",
+      "libelle": "Combe Boyer (Marquay - 24)",
+      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
+      "profondeur": 87.0,
+      "dept": "24",
+      "code_bss": "08081X0026/SE.20",
+      "current": 152.05,
+      "history": [
+        152.07,
+        152.06,
+        152.06,
+        152.05,
+        152.05,
+        152.05,
+        152.05,
+        152.04,
+        152.05,
+        152.04,
+        152.04,
+        152.04,
+        152.04,
+        152.05
+      ],
+      "year_ago": 152.52,
+      "lat": 44.923232442,
+      "lng": 1.148944586,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Mareuil en Périgord",
+      "libelle": "Les Ages (Monsec - 24)",
+      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
+      "profondeur": 100.0,
+      "dept": "24",
+      "code_bss": "07346X0083/F1",
+      "current": 168.665,
+      "history": [
+        168.627,
+        168.579,
+        168.546,
+        168.523,
+        168.508,
+        168.48,
+        168.469,
+        168.472,
+        168.511,
+        168.551,
+        168.597,
+        168.608,
+        168.636,
+        168.665
+      ],
+      "year_ago": 173.22,
+      "lat": 45.410346085,
+      "lng": 0.515892227,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Tourtoirac",
       "libelle": "Rougerie A81 (Tourtoirac-24)",
       "masse_eau": "Calcaires du Jurassique moyen des bassins versants de l'Isle",
       "profondeur": 66.0,
       "dept": "24",
       "code_bss": "07598X0005/A81",
-      "current": 154.21,
+      "current": 154.22,
       "history": [
-        154.4,
-        154.38,
         154.37,
         154.35,
         154.32,
@@ -70123,9 +70139,11 @@
         154.23,
         154.22,
         154.22,
-        154.21
+        154.21,
+        154.21,
+        154.22
       ],
-      "year_ago": 160.2,
+      "year_ago": 160.16,
       "lat": 45.24972,
       "lng": 1.07042,
       "color": "#ef4444"
@@ -70160,93 +70178,6 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Mareuil en Périgord",
-      "libelle": "Les Ages (Monsec - 24)",
-      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
-      "profondeur": 100.0,
-      "dept": "24",
-      "code_bss": "07346X0083/F1",
-      "current": 168.551,
-      "history": [
-        168.644,
-        168.638,
-        168.651,
-        168.64,
-        168.627,
-        168.579,
-        168.546,
-        168.523,
-        168.508,
-        168.48,
-        168.469,
-        168.472,
-        168.511,
-        168.551
-      ],
-      "year_ago": 173.25,
-      "lat": 45.410346085,
-      "lng": 0.515892227,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Marquay",
-      "libelle": "Combe Boyer (Marquay - 24)",
-      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
-      "profondeur": 87.0,
-      "dept": "24",
-      "code_bss": "08081X0026/SE.20",
-      "current": 152.04,
-      "history": [
-        152.07,
-        152.08,
-        152.07,
-        152.06,
-        152.06,
-        152.05,
-        152.05,
-        152.05,
-        152.05,
-        152.04,
-        152.05,
-        152.04,
-        152.04,
-        152.04
-      ],
-      "year_ago": 152.52,
-      "lat": 44.923232442,
-      "lng": 1.148944586,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Bergerac",
-      "libelle": "Eurenco (Bergerac-24)",
-      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
-      "profondeur": 111.0,
-      "dept": "24",
-      "code_bss": "08066X0046/F2",
-      "current": 13.23,
-      "history": [
-        20.87,
-        21.21,
-        19.49,
-        21.16,
-        13.08,
-        21.21,
-        21.37,
-        21.37,
-        13.15,
-        21.34,
-        21.24,
-        21.33,
-        13.08,
-        13.23
-      ],
-      "year_ago": 21.74,
-      "lat": 44.847039026,
-      "lng": 0.520687578,
-      "color": "#ef4444"
-    },
-    {
       "nom": "La Force",
       "libelle": "Justices (La Force-24)",
       "masse_eau": "Alluvions de la Dordogne aval",
@@ -70270,9 +70201,38 @@
         22.17,
         22.17
       ],
-      "year_ago": 22.46,
+      "year_ago": 22.47,
       "lat": 44.868529357,
       "lng": 0.375373667,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Bergerac",
+      "libelle": "Eurenco (Bergerac-24)",
+      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
+      "profondeur": 111.0,
+      "dept": "24",
+      "code_bss": "08066X0046/F2",
+      "current": 20.81,
+      "history": [
+        19.49,
+        21.16,
+        13.08,
+        21.21,
+        21.37,
+        21.37,
+        13.15,
+        21.34,
+        21.24,
+        21.33,
+        13.08,
+        13.23,
+        21.01,
+        20.81
+      ],
+      "year_ago": 21.79,
+      "lat": 44.847039026,
+      "lng": 0.520687578,
       "color": "#ef4444"
     },
     {
@@ -70282,10 +70242,8 @@
       "profondeur": 70.0,
       "dept": "24",
       "code_bss": "07818X0038/F2",
-      "current": 46.086,
+      "current": 46.11,
       "history": [
-        46.102,
-        46.097,
         46.084,
         46.078,
         46.072,
@@ -70297,9 +70255,11 @@
         46.056,
         46.062,
         46.075,
-        46.086
+        46.086,
+        46.097,
+        46.11
       ],
-      "year_ago": 46.81,
+      "year_ago": 46.84,
       "lat": 45.023383674,
       "lng": 0.332330307,
       "color": "#ef4444"
@@ -70311,10 +70271,8 @@
       "profondeur": 120.0,
       "dept": "24",
       "code_bss": "07598X0009/F2",
-      "current": 130.82,
+      "current": 130.88,
       "history": [
-        130.5,
-        130.06,
         130.39,
         130.36,
         131.04,
@@ -70326,9 +70284,11 @@
         131.27,
         130.74,
         131.45,
-        130.82
+        130.82,
+        131.13,
+        130.88
       ],
-      "year_ago": 131.96,
+      "year_ago": 132.03,
       "lat": 45.270396535,
       "lng": 1.057963825,
       "color": "#ef4444"
@@ -70340,10 +70300,8 @@
       "profondeur": 12.0,
       "dept": "24",
       "code_bss": "08056X0026/P2",
-      "current": 13.379,
+      "current": 13.384,
       "history": [
-        13.381,
-        13.383,
         13.382,
         13.379,
         13.378,
@@ -70355,40 +70313,13 @@
         13.374,
         13.375,
         13.378,
-        13.379
+        13.379,
+        13.382,
+        13.384
       ],
-      "year_ago": 13.69,
+      "year_ago": 13.7,
       "lat": 44.858822955,
       "lng": 0.1084814,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Capdrot",
-      "libelle": "Pecestier (Capdrot - 24)",
-      "masse_eau": "Calcaires, calcaires crayo-marneux, grès et marnes du Crétac",
-      "profondeur": 10.0,
-      "dept": "24",
-      "code_bss": "08317X0024/PUITS2",
-      "current": 228.374,
-      "history": [
-        228.828,
-        228.775,
-        228.768,
-        228.703,
-        228.618,
-        228.554,
-        228.483,
-        228.438,
-        228.398,
-        228.384,
-        228.343,
-        228.358,
-        228.335,
-        228.374
-      ],
-      "year_ago": 230.87,
-      "lat": 44.681441294,
-      "lng": 0.922699679,
       "color": "#ef4444"
     },
     {
@@ -70398,10 +70329,8 @@
       "profondeur": 505.0,
       "dept": "24",
       "code_bss": "08304X0023/SE3",
-      "current": 40.029,
+      "current": 40.047,
       "history": [
-        44.616,
-        39.77,
         43.617,
         34.768,
         34.768,
@@ -70413,11 +70342,42 @@
         46.596,
         34.77,
         46.916,
-        40.029
+        40.029,
+        47.357,
+        40.047
       ],
-      "year_ago": 48.72,
+      "year_ago": 48.63,
       "lat": 44.74828472,
       "lng": 0.626726225,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Capdrot",
+      "libelle": "Pecestier (Capdrot - 24)",
+      "masse_eau": "Calcaires, calcaires crayo-marneux, grès et marnes du Crétac",
+      "profondeur": 10.0,
+      "dept": "24",
+      "code_bss": "08317X0024/PUITS2",
+      "current": 228.489,
+      "history": [
+        228.768,
+        228.703,
+        228.618,
+        228.554,
+        228.483,
+        228.438,
+        228.398,
+        228.384,
+        228.343,
+        228.358,
+        228.335,
+        228.374,
+        228.403,
+        228.489
+      ],
+      "year_ago": 230.65,
+      "lat": 44.681441294,
+      "lng": 0.922699679,
       "color": "#ef4444"
     },
     {
@@ -70427,10 +70387,8 @@
       "profondeur": 235.0,
       "dept": "24",
       "code_bss": "07816X0032/F3",
-      "current": -8.77,
+      "current": -6.936,
       "history": [
-        -6.092,
-        -7.171,
         -5.956,
         -7.285,
         -6.378,
@@ -70442,11 +70400,42 @@
         -6.503,
         -7.82,
         -6.823,
-        -8.77
+        -8.77,
+        -6.375,
+        -6.936
       ],
-      "year_ago": -4.46,
+      "year_ago": -4.92,
       "lat": 45.009077435,
       "lng": 0.159101117,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Trélissac",
+      "libelle": "Laborie Des Mounards (Trelissac-24)",
+      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
+      "profondeur": 35.0,
+      "dept": "24",
+      "code_bss": "07595X0006/F3",
+      "current": 85.806,
+      "history": [
+        85.838,
+        85.827,
+        85.824,
+        85.816,
+        85.819,
+        85.811,
+        85.814,
+        85.806,
+        85.806,
+        85.8,
+        85.805,
+        85.8,
+        85.806,
+        85.806
+      ],
+      "year_ago": 86.3,
+      "lat": 45.195889094,
+      "lng": 0.782530045,
       "color": "#ef4444"
     },
     {
@@ -70473,67 +70462,9 @@
         120.595,
         120.498
       ],
-      "year_ago": 133.39,
+      "year_ago": 132.56,
       "lat": 45.024423977,
       "lng": 0.752205841,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Trélissac",
-      "libelle": "Laborie Des Mounards (Trelissac-24)",
-      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
-      "profondeur": 35.0,
-      "dept": "24",
-      "code_bss": "07595X0006/F3",
-      "current": 85.8,
-      "history": [
-        85.835,
-        85.836,
-        85.838,
-        85.827,
-        85.824,
-        85.816,
-        85.819,
-        85.811,
-        85.814,
-        85.806,
-        85.806,
-        85.8,
-        85.805,
-        85.8
-      ],
-      "year_ago": 86.31,
-      "lat": 45.195889094,
-      "lng": 0.782530045,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Varaignes",
-      "libelle": "Bellevue (Varaignes - 24)",
-      "masse_eau": "Calcaires du Jurassique moyen et supérieur du karst de la Ro",
-      "profondeur": 151.5,
-      "dept": "24",
-      "code_bss": "07107X0039/S3",
-      "current": 126.572,
-      "history": [
-        126.902,
-        126.881,
-        126.833,
-        126.798,
-        126.761,
-        126.733,
-        126.692,
-        126.656,
-        126.615,
-        126.593,
-        126.571,
-        126.561,
-        126.567,
-        126.572
-      ],
-      "year_ago": 132.66,
-      "lat": 45.587834939,
-      "lng": 0.547515244,
       "color": "#ef4444"
     },
     {
@@ -70543,7 +70474,7 @@
       "profondeur": 609.0,
       "dept": "24",
       "code_bss": "07825X0043/S4",
-      "current": 46.65,
+      "current": 46.66,
       "history": [
         46.65,
         46.65,
@@ -70557,8 +70488,8 @@
         46.65,
         46.65,
         46.65,
-        46.65,
-        46.65
+        46.66,
+        46.66
       ],
       "year_ago": 46.76,
       "lat": 45.029134962,
@@ -70572,10 +70503,8 @@
       "profondeur": 800.0,
       "dept": "24",
       "code_bss": "08316X0017/Z9",
-      "current": 74.21,
+      "current": 74.51,
       "history": [
-        67.52,
-        74.43,
         74.45,
         74.33,
         74.32,
@@ -70587,40 +70516,42 @@
         74.36,
         74.24,
         74.3,
-        74.21
+        74.21,
+        67.63,
+        74.51
       ],
-      "year_ago": 72.39,
+      "year_ago": 73.06,
       "lat": 44.659540817,
       "lng": 0.880124295,
       "color": "#3b82f6"
     },
     {
-      "nom": "Minzac",
-      "libelle": "Mareille (Minzac - 24)",
-      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
-      "profondeur": 180.0,
+      "nom": "Varaignes",
+      "libelle": "Bellevue (Varaignes - 24)",
+      "masse_eau": "Calcaires du Jurassique moyen et supérieur du karst de la Ro",
+      "profondeur": 151.5,
       "dept": "24",
-      "code_bss": "08051X0001/F",
-      "current": 5.22,
+      "code_bss": "07107X0039/S3",
+      "current": 126.604,
       "history": [
-        5.2,
-        5.2,
-        5.21,
-        5.19,
-        5.19,
-        5.19,
-        5.2,
-        5.19,
-        5.19,
-        5.18,
-        5.19,
-        5.19,
-        5.21,
-        5.22
+        126.833,
+        126.798,
+        126.761,
+        126.733,
+        126.692,
+        126.656,
+        126.615,
+        126.593,
+        126.571,
+        126.561,
+        126.567,
+        126.572,
+        126.583,
+        126.604
       ],
-      "year_ago": 5.35,
-      "lat": 44.959897102,
-      "lng": 0.024638631,
+      "year_ago": 132.46,
+      "lat": 45.587834939,
+      "lng": 0.547515244,
       "color": "#ef4444"
     },
     {
@@ -70630,10 +70561,8 @@
       "profondeur": 30.0,
       "dept": "24",
       "code_bss": "08318X0010/F",
-      "current": 173.7,
+      "current": 173.67,
       "history": [
-        173.98,
-        173.94,
         173.91,
         173.9,
         173.88,
@@ -70645,11 +70574,42 @@
         173.75,
         173.74,
         173.73,
-        173.7
+        173.7,
+        173.69,
+        173.67
       ],
-      "year_ago": 177.21,
+      "year_ago": 177.18,
       "lat": 44.685356235,
       "lng": 1.019366779,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Minzac",
+      "libelle": "Mareille (Minzac - 24)",
+      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
+      "profondeur": 180.0,
+      "dept": "24",
+      "code_bss": "08051X0001/F",
+      "current": 5.26,
+      "history": [
+        5.21,
+        5.19,
+        5.19,
+        5.19,
+        5.2,
+        5.19,
+        5.19,
+        5.18,
+        5.19,
+        5.19,
+        5.21,
+        5.22,
+        5.24,
+        5.26
+      ],
+      "year_ago": 5.36,
+      "lat": 44.959897102,
+      "lng": 0.024638631,
       "color": "#ef4444"
     },
     {
@@ -70659,10 +70619,8 @@
       "profondeur": 85.0,
       "dept": "24",
       "code_bss": "07117X0011/F",
-      "current": 399.945,
+      "current": 399.951,
       "history": [
-        399.956,
-        399.977,
         399.967,
         399.966,
         399.957,
@@ -70674,9 +70632,11 @@
         399.941,
         399.943,
         399.942,
-        399.945
+        399.945,
+        399.943,
+        399.951
       ],
-      "year_ago": 400.46,
+      "year_ago": 400.45,
       "lat": 45.599530024,
       "lng": 0.974848847,
       "color": "#ef4444"
@@ -70688,10 +70648,8 @@
       "profondeur": 35.0,
       "dept": "24",
       "code_bss": "07584X0002/F",
-      "current": 149.73,
+      "current": 149.81,
       "history": [
-        149.62,
-        149.63,
         149.62,
         149.61,
         149.62,
@@ -70703,9 +70661,11 @@
         149.64,
         149.66,
         149.7,
-        149.73
+        149.73,
+        149.77,
+        149.81
       ],
-      "year_ago": 154.6,
+      "year_ago": 154.77,
       "lat": 45.312392508,
       "lng": 0.67613031,
       "color": "#ef4444"
@@ -70717,10 +70677,8 @@
       "profondeur": 297.0,
       "dept": "24",
       "code_bss": "08305X0002/F",
-      "current": -17.429,
+      "current": -17.43,
       "history": [
-        -17.429,
-        -17.43,
         -4.344,
         -17.432,
         -3.585,
@@ -70732,9 +70690,11 @@
         -3.747,
         -17.43,
         -3.786,
-        -17.429
+        -17.429,
+        -4.257,
+        -17.43
       ],
-      "year_ago": -1.4,
+      "year_ago": -1.46,
       "lat": 44.667599681,
       "lng": 0.398197503,
       "color": "#ef4444"
@@ -70746,10 +70706,8 @@
       "profondeur": 35.0,
       "dept": "24",
       "code_bss": "07104X0502/F",
-      "current": 213.342,
+      "current": 213.354,
       "history": [
-        213.362,
-        213.403,
         213.413,
         213.417,
         213.377,
@@ -70761,9 +70719,11 @@
         213.374,
         213.369,
         213.348,
-        213.342
+        213.342,
+        213.348,
+        213.354
       ],
-      "year_ago": 213.49,
+      "year_ago": 213.48,
       "lat": 45.672370817,
       "lng": 0.731129468,
       "color": "#ef4444"
@@ -70780,19 +70740,19 @@
         107.11,
         107.11,
         107.11,
+        107.1,
+        107.1,
+        107.1,
+        107.1,
+        107.1,
+        107.1,
+        107.1,
         107.11,
         107.11,
-        107.1,
-        107.1,
-        107.1,
-        107.1,
-        107.1,
-        107.1,
-        107.1,
         107.11,
         107.11
       ],
-      "year_ago": 107.28,
+      "year_ago": 107.29,
       "lat": 44.993675199,
       "lng": 0.505561381,
       "color": "#ef4444"
@@ -70804,10 +70764,8 @@
       "profondeur": 172.0,
       "dept": "24",
       "code_bss": "08561X0203/F",
-      "current": 186.55,
+      "current": 186.54,
       "history": [
-        186.74,
-        186.73,
         186.72,
         186.69,
         186.68,
@@ -70819,9 +70777,11 @@
         186.58,
         186.57,
         186.56,
-        186.55
+        186.55,
+        186.55,
+        186.54
       ],
-      "year_ago": 189.88,
+      "year_ago": 189.9,
       "lat": 44.588493499,
       "lng": 1.081191978,
       "color": "#ef4444"
@@ -70833,10 +70793,8 @@
       "profondeur": 30.0,
       "dept": "24",
       "code_bss": "07365X0203/F",
-      "current": 320.904,
+      "current": 320.957,
       "history": [
-        320.831,
-        320.872,
         320.866,
         320.857,
         320.849,
@@ -70848,11 +70806,42 @@
         320.905,
         320.912,
         320.868,
-        320.904
+        320.904,
+        320.932,
+        320.957
       ],
-      "year_ago": 321.83,
+      "year_ago": 321.76,
       "lat": 45.398305872,
       "lng": 1.135636505,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Cherval",
+      "libelle": "La Blanchie (Cherval-24)",
+      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
+      "profondeur": 73.0,
+      "dept": "24",
+      "code_bss": "07345X0023/F",
+      "current": 120.093,
+      "history": [
+        120.212,
+        120.195,
+        120.182,
+        120.168,
+        120.152,
+        120.139,
+        120.124,
+        120.107,
+        120.099,
+        120.09,
+        120.092,
+        120.087,
+        120.09,
+        120.093
+      ],
+      "year_ago": 121.6,
+      "lat": 45.391514737,
+      "lng": 0.414925587,
       "color": "#ef4444"
     },
     {
@@ -70879,38 +70868,9 @@
         91.573,
         91.577
       ],
-      "year_ago": 93.2,
+      "year_ago": 93.19,
       "lat": 44.855916297,
       "lng": 0.743847846,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Cherval",
-      "libelle": "La Blanchie (Cherval-24)",
-      "masse_eau": "Calcaires, calcaires crayeux, grès, sables et marnes du Céno",
-      "profondeur": 73.0,
-      "dept": "24",
-      "code_bss": "07345X0023/F",
-      "current": 120.087,
-      "history": [
-        120.237,
-        120.231,
-        120.212,
-        120.195,
-        120.182,
-        120.168,
-        120.152,
-        120.139,
-        120.124,
-        120.107,
-        120.099,
-        120.09,
-        120.092,
-        120.087
-      ],
-      "year_ago": 121.66,
-      "lat": 45.391514737,
-      "lng": 0.414925587,
       "color": "#ef4444"
     },
     {
@@ -70920,10 +70880,8 @@
       "profondeur": 291.0,
       "dept": "24",
       "code_bss": "08063X0014/F",
-      "current": 45.702,
+      "current": 48.427,
       "history": [
-        46.522,
-        45.158,
         46.672,
         47.36,
         46.032,
@@ -70935,9 +70893,11 @@
         48.274,
         46.253,
         45.018,
-        45.702
+        45.702,
+        44.33,
+        48.427
       ],
-      "year_ago": 55.63,
+      "year_ago": 56.15,
       "lat": 44.932195901,
       "lng": 0.62114211,
       "color": "#ef4444"
@@ -70949,10 +70909,8 @@
       "profondeur": 350.0,
       "dept": "24",
       "code_bss": "07574X0014/F",
-      "current": 75.36,
+      "current": 75.503,
       "history": [
-        75.38,
-        75.406,
         75.366,
         75.35,
         75.351,
@@ -70964,9 +70922,11 @@
         75.364,
         75.369,
         75.406,
-        75.36
+        75.36,
+        75.441,
+        75.503
       ],
-      "year_ago": 77.07,
+      "year_ago": 77.13,
       "lat": 45.309030552,
       "lng": 0.313915806,
       "color": "#ef4444"
@@ -70978,10 +70938,8 @@
       "profondeur": 184.0,
       "dept": "24",
       "code_bss": "08071X0024/F",
-      "current": 98.17,
+      "current": 98.269,
       "history": [
-        98.138,
-        98.142,
         98.155,
         98.11,
         98.122,
@@ -70993,11 +70951,42 @@
         98.101,
         98.099,
         98.15,
-        98.17
+        98.17,
+        98.219,
+        98.269
       ],
       "year_ago": 100.22,
       "lat": 44.912918126,
       "lng": 0.746639671,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Aubin-de-Nabirat",
+      "libelle": "Repaire (Saint Aubin De Nabirat-24)",
+      "masse_eau": "Calcaires et marnes du Jurassique supérieur du bassin versan",
+      "profondeur": 79.0,
+      "dept": "24",
+      "code_bss": "08327X0205/F",
+      "current": 124.45,
+      "history": [
+        124.45,
+        124.44,
+        124.44,
+        124.44,
+        124.43,
+        124.43,
+        124.43,
+        124.43,
+        124.43,
+        124.43,
+        124.44,
+        124.43,
+        124.43,
+        124.45
+      ],
+      "year_ago": 124.55,
+      "lat": 44.722916749,
+      "lng": 1.273900542,
       "color": "#ef4444"
     },
     {
@@ -71007,10 +70996,8 @@
       "profondeur": 138.0,
       "dept": "24",
       "code_bss": "08314X0015/F",
-      "current": 113.018,
+      "current": 113.115,
       "history": [
-        112.998,
-        113.008,
         113.005,
         112.96,
         112.97,
@@ -71022,40 +71009,13 @@
         112.951,
         112.941,
         112.998,
-        113.018
+        113.018,
+        113.07,
+        113.115
       ],
-      "year_ago": 113.95,
+      "year_ago": 114.01,
       "lat": 44.776337688,
       "lng": 0.980060767,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Aubin-de-Nabirat",
-      "libelle": "Repaire (Saint Aubin De Nabirat-24)",
-      "masse_eau": "Calcaires et marnes du Jurassique supérieur du bassin versan",
-      "profondeur": 79.0,
-      "dept": "24",
-      "code_bss": "08327X0205/F",
-      "current": 124.43,
-      "history": [
-        124.45,
-        124.46,
-        124.45,
-        124.44,
-        124.44,
-        124.44,
-        124.43,
-        124.43,
-        124.43,
-        124.43,
-        124.43,
-        124.43,
-        124.44,
-        124.43
-      ],
-      "year_ago": 124.56,
-      "lat": 44.722916749,
-      "lng": 1.273900542,
       "color": "#ef4444"
     },
     {
@@ -71065,10 +71025,8 @@
       "profondeur": 7.7,
       "dept": "24",
       "code_bss": "07825X0015/F",
-      "current": 43.738,
+      "current": 43.742,
       "history": [
-        43.777,
-        43.777,
         43.771,
         43.763,
         43.761,
@@ -71080,9 +71038,11 @@
         43.743,
         43.741,
         43.742,
-        43.738
+        43.738,
+        43.738,
+        43.742
       ],
-      "year_ago": 44.3,
+      "year_ago": 44.28,
       "lat": 45.055118489,
       "lng": 0.364459491,
       "color": "#ef4444"
@@ -71096,8 +71056,6 @@
       "code_bss": "07348X0015/F",
       "current": 99.45,
       "history": [
-        117.3,
-        99.45,
         117.03,
         99.45,
         117.21,
@@ -71109,9 +71067,11 @@
         99.45,
         99.45,
         116.57,
+        99.45,
+        116.63,
         99.45
       ],
-      "year_ago": 121.86,
+      "year_ago": 122.03,
       "lat": 45.429289395,
       "lng": 0.705699923,
       "color": "#ef4444"
@@ -71123,10 +71083,8 @@
       "profondeur": 105.5,
       "dept": "24",
       "code_bss": "07813X0006/F",
-      "current": 29.64,
+      "current": 29.69,
       "history": [
-        29.62,
-        29.62,
         29.63,
         29.61,
         29.62,
@@ -71138,40 +71096,13 @@
         29.6,
         29.61,
         29.63,
-        29.64
+        29.64,
+        29.66,
+        29.69
       ],
-      "year_ago": 29.75,
+      "year_ago": 29.76,
       "lat": 45.125533859,
       "lng": 0.23014906,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Bourrou",
-      "libelle": "Foyer (Bourrou-24)",
-      "masse_eau": "Calcaires, calcaires crayeux, calcaires marneux, grès, sable",
-      "profondeur": 122.0,
-      "dept": "24",
-      "code_bss": "07827X0006/F",
-      "current": 175.937,
-      "history": [
-        175.914,
-        175.925,
-        175.926,
-        175.918,
-        175.913,
-        175.903,
-        175.9,
-        175.893,
-        175.89,
-        175.883,
-        175.885,
-        175.896,
-        175.915,
-        175.937
-      ],
-      "year_ago": 176.56,
-      "lat": 45.045186726,
-      "lng": 0.597253716,
       "color": "#ef4444"
     },
     {
@@ -71181,10 +71112,8 @@
       "profondeur": 160.0,
       "dept": "24",
       "code_bss": "07355X0006/F",
-      "current": 120.355,
+      "current": 120.367,
       "history": [
-        120.398,
-        120.393,
         120.363,
         120.363,
         120.355,
@@ -71196,11 +71125,42 @@
         120.334,
         120.338,
         120.343,
-        120.355
+        120.355,
+        120.352,
+        120.367
       ],
-      "year_ago": 121.56,
+      "year_ago": 121.55,
       "lat": 45.374758469,
       "lng": 0.753666768,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Bourrou",
+      "libelle": "Foyer (Bourrou-24)",
+      "masse_eau": "Calcaires, calcaires crayeux, calcaires marneux, grès, sable",
+      "profondeur": 122.0,
+      "dept": "24",
+      "code_bss": "07827X0006/F",
+      "current": 176.001,
+      "history": [
+        175.926,
+        175.918,
+        175.913,
+        175.903,
+        175.9,
+        175.893,
+        175.89,
+        175.883,
+        175.885,
+        175.896,
+        175.915,
+        175.937,
+        175.968,
+        176.001
+      ],
+      "year_ago": 176.51,
+      "lat": 45.045186726,
+      "lng": 0.597253716,
       "color": "#ef4444"
     },
     {
@@ -71210,10 +71170,8 @@
       "profondeur": 148.0,
       "dept": "24",
       "code_bss": "07597X0006/F",
-      "current": 109.865,
+      "current": 109.896,
       "history": [
-        110.056,
-        110.032,
         110.016,
         109.988,
         109.97,
@@ -71225,9 +71183,11 @@
         109.866,
         109.853,
         109.87,
-        109.865
+        109.865,
+        109.879,
+        109.896
       ],
-      "year_ago": 112.71,
+      "year_ago": 112.53,
       "lat": 45.264726912,
       "lng": 0.960009208,
       "color": "#ef4444"
@@ -71239,10 +71199,8 @@
       "profondeur": null,
       "dept": "24",
       "code_bss": "08071X0026/F",
-      "current": 158.449,
+      "current": 158.502,
       "history": [
-        158.602,
-        158.591,
         158.585,
         158.542,
         158.533,
@@ -71254,40 +71212,13 @@
         158.436,
         158.431,
         158.452,
-        158.449
+        158.449,
+        158.479,
+        158.502
       ],
-      "year_ago": 161.32,
+      "year_ago": 161.27,
       "lat": 44.940360175,
       "lng": 0.738163101,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Vincent-de-Cosse",
-      "libelle": "Port D'Envaux (Saint-Vincent-De-Cosse - 24)",
-      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
-      "profondeur": 312.0,
-      "dept": "24",
-      "code_bss": "08085X0046/F",
-      "current": 66.5,
-      "history": [
-        66.64,
-        66.66,
-        66.67,
-        66.66,
-        66.67,
-        66.67,
-        66.68,
-        66.67,
-        66.1,
-        66.34,
-        66.4,
-        66.44,
-        66.48,
-        66.5
-      ],
-      "year_ago": 67.32,
-      "lat": 44.842227508,
-      "lng": 1.118739224,
       "color": "#ef4444"
     },
     {
@@ -71297,10 +71228,8 @@
       "profondeur": 131.0,
       "dept": "24",
       "code_bss": "07815X0056/F",
-      "current": 6.651,
+      "current": 6.686,
       "history": [
-        6.593,
-        6.607,
         6.617,
         6.607,
         6.616,
@@ -71312,40 +71241,13 @@
         6.626,
         6.625,
         6.643,
-        6.651
+        6.651,
+        6.671,
+        6.686
       ],
-      "year_ago": 7.32,
+      "year_ago": 7.29,
       "lat": 45.036620321,
       "lng": 0.076316363,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Grignols",
-      "libelle": "Domaine Des Chaumes (Grignols - 24)",
-      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
-      "profondeur": 357.0,
-      "dept": "24",
-      "code_bss": "07823X0007/F",
-      "current": 75.05,
-      "history": [
-        75.047,
-        75.059,
-        75.077,
-        75.102,
-        75.141,
-        75.146,
-        75.138,
-        75.112,
-        75.113,
-        75.096,
-        75.096,
-        75.072,
-        75.065,
-        75.05
-      ],
-      "year_ago": 77.31,
-      "lat": 45.116275138,
-      "lng": 0.557599033,
       "color": "#ef4444"
     },
     {
@@ -71355,10 +71257,8 @@
       "profondeur": 176.0,
       "dept": "24",
       "code_bss": "07343X0007/F",
-      "current": 109.166,
+      "current": 109.249,
       "history": [
-        109.576,
-        109.324,
         109.45,
         109.266,
         109.456,
@@ -71370,9 +71270,11 @@
         108.984,
         109.136,
         108.914,
-        109.166
+        109.166,
+        109.487,
+        109.249
       ],
-      "year_ago": 113.99,
+      "year_ago": 114.02,
       "lat": 45.450664355,
       "lng": 0.452290509,
       "color": "#ef4444"
@@ -71384,10 +71286,8 @@
       "profondeur": 85.0,
       "dept": "24",
       "code_bss": "08067X0017/F",
-      "current": 92.028,
+      "current": 92.046,
       "history": [
-        92.094,
-        92.082,
         92.064,
         92.047,
         92.048,
@@ -71399,9 +71299,11 @@
         92.028,
         92.016,
         92.041,
-        92.028
+        92.028,
+        92.042,
+        92.046
       ],
-      "year_ago": 93.35,
+      "year_ago": 93.4,
       "lat": 44.895482142,
       "lng": 0.593688459,
       "color": "#ef4444"
@@ -71416,8 +71318,6 @@
       "current": 96.75,
       "history": [
         96.79,
-        96.79,
-        96.79,
         96.78,
         96.78,
         96.77,
@@ -71428,9 +71328,11 @@
         96.76,
         96.76,
         96.76,
+        96.75,
+        96.75,
         96.75
       ],
-      "year_ago": 97.03,
+      "year_ago": 97.02,
       "lat": 45.286398522,
       "lng": 0.577579511,
       "color": "#ef4444"
@@ -71442,9 +71344,8 @@
       "profondeur": 81.4,
       "dept": "24",
       "code_bss": "08304X0018/F",
-      "current": 74.36,
+      "current": 74.35,
       "history": [
-        74.38,
         74.38,
         74.4,
         74.41,
@@ -71457,98 +71358,12 @@
         74.39,
         74.37,
         74.36,
-        74.36
+        74.36,
+        74.35
       ],
-      "year_ago": 74.74,
+      "year_ago": 74.73,
       "lat": 44.781354533,
       "lng": 0.67792033,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Château-l'Évêque",
-      "libelle": "La Rebiere Des Armagnacs (Chateau-L'Eveque - 24)",
-      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
-      "profondeur": 548.0,
-      "dept": "24",
-      "code_bss": "07588X0048/F",
-      "current": 101.688,
-      "history": [
-        95.871,
-        102.065,
-        95.608,
-        101.918,
-        101.865,
-        101.907,
-        101.672,
-        101.892,
-        95.706,
-        101.898,
-        95.132,
-        101.786,
-        95.196,
-        101.688
-      ],
-      "year_ago": 105.97,
-      "lat": 45.245407327,
-      "lng": 0.685540326,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Verteillac",
-      "libelle": "Bertaille (Vertaillac-24)",
-      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
-      "profondeur": 192.0,
-      "dept": "24",
-      "code_bss": "07581X0009/F",
-      "current": 97.967,
-      "history": [
-        98.007,
-        98.003,
-        97.992,
-        97.989,
-        97.982,
-        97.978,
-        97.971,
-        97.969,
-        97.964,
-        97.963,
-        97.961,
-        97.962,
-        97.965,
-        97.967
-      ],
-      "year_ago": 98.72,
-      "lat": 45.354799685,
-      "lng": 0.381588303,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Boulazac Isle Manoire",
-      "libelle": "Zone Industrielle P.T.T. (Boulazac - 24)",
-      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
-      "profondeur": 80.0,
-      "dept": "24",
-      "code_bss": "07595X0009/F",
-      "current": 87.794,
-      "history": [
-        87.951,
-        87.987,
-        87.886,
-        87.939,
-        87.96,
-        87.979,
-        87.989,
-        88.004,
-        87.812,
-        87.874,
-        87.667,
-        87.785,
-        87.729,
-        87.794
-      ],
-      "year_ago": 88.65,
-      "lat": 45.181223247,
-      "lng": 0.77157932,
       "color": "#ef4444"
     },
     {
@@ -71558,10 +71373,8 @@
       "profondeur": 439.0,
       "dept": "24",
       "code_bss": "07345X0018/F",
-      "current": 88.818,
+      "current": 88.924,
       "history": [
-        88.844,
-        88.834,
         88.849,
         88.785,
         88.806,
@@ -71573,40 +71386,13 @@
         88.752,
         88.747,
         72.224,
-        88.818
+        88.818,
+        72.591,
+        88.924
       ],
-      "year_ago": 91.23,
+      "year_ago": 91.26,
       "lat": 45.394606832,
       "lng": 0.374321379,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Val de Louyre et Caudeau",
-      "libelle": "Vignes (Val De Louyre Et Caudeau-24)",
-      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
-      "profondeur": 374.0,
-      "dept": "24",
-      "code_bss": "07836X0009/F",
-      "current": 122.64,
-      "history": [
-        126.14,
-        126.16,
-        126.18,
-        123.71,
-        122.36,
-        121.57,
-        120.97,
-        111.05,
-        118.06,
-        118.97,
-        111.04,
-        120.17,
-        121.8,
-        122.64
-      ],
-      "year_ago": 131.23,
-      "lat": 45.021782083,
-      "lng": 0.810929411,
       "color": "#ef4444"
     },
     {
@@ -71616,10 +71402,8 @@
       "profondeur": 130.0,
       "dept": "24",
       "code_bss": "07345X0048/F",
-      "current": 137.485,
+      "current": 137.588,
       "history": [
-        137.664,
-        137.667,
         137.634,
         137.601,
         137.568,
@@ -71631,11 +71415,158 @@
         137.413,
         137.423,
         137.455,
-        137.485
+        137.485,
+        137.529,
+        137.588
       ],
-      "year_ago": 147.12,
+      "year_ago": 147.1,
       "lat": 45.42392951,
       "lng": 0.4181214,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Château-l'Évêque",
+      "libelle": "La Rebiere Des Armagnacs (Chateau-L'Eveque - 24)",
+      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
+      "profondeur": 548.0,
+      "dept": "24",
+      "code_bss": "07588X0048/F",
+      "current": 101.947,
+      "history": [
+        95.608,
+        101.918,
+        101.865,
+        101.907,
+        101.672,
+        101.892,
+        95.706,
+        101.898,
+        95.132,
+        101.786,
+        95.196,
+        101.688,
+        101.723,
+        101.947
+      ],
+      "year_ago": 105.79,
+      "lat": 45.245407327,
+      "lng": 0.685540326,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Verteillac",
+      "libelle": "Bertaille (Vertaillac-24)",
+      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
+      "profondeur": 192.0,
+      "dept": "24",
+      "code_bss": "07581X0009/F",
+      "current": 97.974,
+      "history": [
+        97.992,
+        97.989,
+        97.982,
+        97.978,
+        97.971,
+        97.969,
+        97.964,
+        97.963,
+        97.961,
+        97.962,
+        97.965,
+        97.967,
+        97.969,
+        97.974
+      ],
+      "year_ago": 98.67,
+      "lat": 45.354799685,
+      "lng": 0.381588303,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Boulazac Isle Manoire",
+      "libelle": "Zone Industrielle P.T.T. (Boulazac - 24)",
+      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
+      "profondeur": 80.0,
+      "dept": "24",
+      "code_bss": "07595X0009/F",
+      "current": 87.756,
+      "history": [
+        87.886,
+        87.939,
+        87.96,
+        87.979,
+        87.989,
+        88.004,
+        87.812,
+        87.874,
+        87.667,
+        87.785,
+        87.729,
+        87.794,
+        87.72,
+        87.756
+      ],
+      "year_ago": 88.63,
+      "lat": 45.181223247,
+      "lng": 0.77157932,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Val de Louyre et Caudeau",
+      "libelle": "Vignes (Val De Louyre Et Caudeau-24)",
+      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
+      "profondeur": 374.0,
+      "dept": "24",
+      "code_bss": "07836X0009/F",
+      "current": 123.69,
+      "history": [
+        126.18,
+        123.71,
+        122.36,
+        121.57,
+        120.97,
+        111.05,
+        118.06,
+        118.97,
+        111.04,
+        120.17,
+        121.8,
+        122.64,
+        123.24,
+        123.69
+      ],
+      "year_ago": 133.15,
+      "lat": 45.021782083,
+      "lng": 0.810929411,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Paussac-et-Saint-Vivien",
+      "libelle": "Les Guichards (Paussac-Et-Saint-Vivien-24)",
+      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
+      "profondeur": 72.0,
+      "dept": "24",
+      "code_bss": "07583X0019/F",
+      "current": 101.032,
+      "history": [
+        101.013,
+        101.005,
+        100.998,
+        100.989,
+        100.982,
+        100.978,
+        100.978,
+        100.98,
+        100.986,
+        100.99,
+        100.998,
+        101.008,
+        101.021,
+        101.032
+      ],
+      "year_ago": 101.94,
+      "lat": 45.351231845,
+      "lng": 0.549123209,
       "color": "#ef4444"
     },
     {
@@ -71652,8 +71583,8 @@
         48.88,
         48.88,
         48.88,
-        48.88,
-        48.88,
+        48.87,
+        48.87,
         48.87,
         48.87,
         48.87,
@@ -71668,45 +71599,14 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Groléjac",
-      "libelle": "La Borgne (Grolejac - 24)",
-      "masse_eau": "Alluvions de la Dordogne moyenne jusqu’à la confluence de la",
-      "profondeur": 6.8,
-      "dept": "24",
-      "code_bss": "08087X0014/ERH",
-      "current": 73.25,
-      "history": [
-        73.57,
-        73.54,
-        73.3,
-        73.24,
-        73.22,
-        73.15,
-        73.11,
-        72.99,
-        72.97,
-        73,
-        73.1,
-        73.17,
-        73.3,
-        73.25
-      ],
-      "year_ago": 73.61,
-      "lat": 44.817239463,
-      "lng": 1.295610634,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Saint-Germain-et-Mons",
       "libelle": "Le Terme Bas (Saint-Germain-Et-Mons - 24)",
       "masse_eau": "Alluvions de la Dordogne aval",
       "profondeur": 7.0,
       "dept": "24",
       "code_bss": "08067X0022/P",
-      "current": 39.467,
+      "current": 39.466,
       "history": [
-        39.481,
-        39.481,
         39.476,
         39.475,
         39.474,
@@ -71718,11 +71618,42 @@
         39.472,
         39.469,
         39.469,
-        39.467
+        39.467,
+        39.467,
+        39.466
       ],
-      "year_ago": 39.85,
+      "year_ago": 39.83,
       "lat": 44.844351313,
       "lng": 0.594094093,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Groléjac",
+      "libelle": "La Borgne (Grolejac - 24)",
+      "masse_eau": "Alluvions de la Dordogne moyenne jusqu’à la confluence de la",
+      "profondeur": 6.8,
+      "dept": "24",
+      "code_bss": "08087X0014/ERH",
+      "current": 73.25,
+      "history": [
+        73.3,
+        73.24,
+        73.22,
+        73.15,
+        73.11,
+        72.99,
+        72.97,
+        73,
+        73.1,
+        73.17,
+        73.3,
+        73.25,
+        73.27,
+        73.25
+      ],
+      "year_ago": 73.68,
+      "lat": 44.817239463,
+      "lng": 1.295610634,
       "color": "#ef4444"
     },
     {
@@ -71732,10 +71663,8 @@
       "profondeur": 5.0,
       "dept": "24",
       "code_bss": "07844X0003/P",
-      "current": 90.719,
+      "current": 89.994,
       "history": [
-        90.48,
-        90.358,
         89.922,
         90.515,
         90.44,
@@ -71747,9 +71676,11 @@
         90.553,
         90.401,
         90.219,
-        90.719
+        90.719,
+        90.647,
+        89.994
       ],
-      "year_ago": 91.36,
+      "year_ago": 91.4,
       "lat": 45.121008415,
       "lng": 1.379670845,
       "color": "#ef4444"
@@ -71761,10 +71692,8 @@
       "profondeur": 11.5,
       "dept": "24",
       "code_bss": "08057X0014/P",
-      "current": 14.644,
+      "current": 14.821,
       "history": [
-        14.636,
-        14.674,
         14.631,
         14.679,
         14.658,
@@ -71776,40 +71705,13 @@
         14.753,
         14.666,
         14.75,
-        14.644
+        14.644,
+        14.748,
+        14.821
       ],
       "year_ago": 15.23,
       "lat": 44.843609053,
       "lng": 0.210319391,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Lamonzie-Saint-Martin",
-      "libelle": "La Sionie (Lamonzie-Saint-Martin-24)",
-      "masse_eau": "Alluvions de la Dordogne aval",
-      "profondeur": 9.9,
-      "dept": "24",
-      "code_bss": "08065X0024/P",
-      "current": 25.428,
-      "history": [
-        25.437,
-        25.433,
-        25.43,
-        25.426,
-        25.425,
-        25.425,
-        25.423,
-        25.426,
-        25.424,
-        25.422,
-        25.424,
-        25.424,
-        25.427,
-        25.428
-      ],
-      "year_ago": 25.77,
-      "lat": 44.842380575,
-      "lng": 0.383828209,
       "color": "#ef4444"
     },
     {
@@ -71819,10 +71721,8 @@
       "profondeur": 3.0,
       "dept": "24",
       "code_bss": "07578X0007/P",
-      "current": 58.58,
+      "current": 58.578,
       "history": [
-        58.588,
-        58.6,
         58.59,
         58.582,
         58.575,
@@ -71834,11 +71734,42 @@
         58.594,
         58.587,
         58.584,
-        58.58
+        58.58,
+        58.578,
+        58.578
       ],
-      "year_ago": 58.79,
+      "year_ago": 58.78,
       "lat": 45.263186202,
       "lng": 0.362442046,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lamonzie-Saint-Martin",
+      "libelle": "La Sionie (Lamonzie-Saint-Martin-24)",
+      "masse_eau": "Alluvions de la Dordogne aval",
+      "profondeur": 9.9,
+      "dept": "24",
+      "code_bss": "08065X0024/P",
+      "current": 25.435,
+      "history": [
+        25.43,
+        25.426,
+        25.425,
+        25.425,
+        25.423,
+        25.426,
+        25.424,
+        25.422,
+        25.424,
+        25.424,
+        25.427,
+        25.428,
+        25.43,
+        25.435
+      ],
+      "year_ago": 25.79,
+      "lat": 44.842380575,
+      "lng": 0.383828209,
       "color": "#ef4444"
     },
     {
@@ -71848,12 +71779,8 @@
       "profondeur": 2.0,
       "dept": "24",
       "code_bss": "08078X0027/P",
-      "current": 58.785,
+      "current": 58.839,
       "history": [
-        58.706,
-        58.702,
-        58.718,
-        58.727,
         58.727,
         58.726,
         58.723,
@@ -71863,9 +71790,13 @@
         58.765,
         58.776,
         58.786,
-        58.785
+        58.785,
+        58.795,
+        58.788,
+        58.795,
+        58.839
       ],
-      "year_ago": 59.05,
+      "year_ago": 59.04,
       "lat": 44.869682101,
       "lng": 1.043605079,
       "color": "#ef4444"
@@ -71879,8 +71810,6 @@
       "code_bss": "07345X0017/S",
       "current": 108.66,
       "history": [
-        108.74,
-        108.74,
         108.73,
         108.72,
         108.71,
@@ -71892,6 +71821,8 @@
         108.67,
         108.67,
         108.67,
+        108.66,
+        108.66,
         108.66
       ],
       "year_ago": 109.51,
@@ -71906,10 +71837,8 @@
       "profondeur": 13.25,
       "dept": "24",
       "code_bss": "08302X0028/PUITS",
-      "current": 124.49,
+      "current": 124.48,
       "history": [
-        124.39,
-        124.42,
         124.47,
         124.47,
         124.47,
@@ -71921,9 +71850,11 @@
         124.54,
         124.52,
         124.51,
-        124.49
+        124.49,
+        124.48,
+        124.48
       ],
-      "year_ago": 124.61,
+      "year_ago": 124.59,
       "lat": 44.780310517,
       "lng": 0.554505593,
       "color": "#ef4444"
@@ -71935,10 +71866,8 @@
       "profondeur": 146.0,
       "dept": "24",
       "code_bss": "08305X0050/PZ",
-      "current": 35.4,
+      "current": 35.43,
       "history": [
-        35.39,
-        35.39,
         35.39,
         35.38,
         35.39,
@@ -71950,9 +71879,11 @@
         35.38,
         35.38,
         35.4,
-        35.4
+        35.4,
+        35.42,
+        35.43
       ],
-      "year_ago": 35.76,
+      "year_ago": 35.77,
       "lat": 44.663531111,
       "lng": 0.422115245,
       "color": "#ef4444"
@@ -71981,7 +71912,7 @@
         140.21,
         140.196
       ],
-      "year_ago": 147.55,
+      "year_ago": 147.54,
       "lat": 45.361538139,
       "lng": 0.817278523,
       "color": "#ef4444"
@@ -71993,10 +71924,8 @@
       "profondeur": 94.0,
       "dept": "24",
       "code_bss": "08087X0022/PZ",
-      "current": 83.87,
+      "current": 83.93,
       "history": [
-        83.91,
-        83.92,
         83.89,
         83.84,
         83.83,
@@ -72008,11 +71937,71 @@
         83.79,
         83.79,
         83.86,
-        83.87
+        83.87,
+        83.91,
+        83.93
       ],
-      "year_ago": 84.76,
+      "year_ago": 84.81,
       "lat": 44.885743509,
       "lng": 1.283132996,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Ginestet",
+      "libelle": "Le Bourg (Ginestet-24)",
+      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
+      "profondeur": 62.8,
+      "dept": "24",
+      "code_bss": "08061X0036/PZ",
+      "current": 62.18,
+      "history": [
+        62.15,
+        62.15,
+        62.16,
+        62.16,
+        62.17,
+        62.17,
+        62.17,
+        62.17,
+        62.17,
+        62.17,
+        62.17,
+        62.17,
+        62.18,
+        62.18
+      ],
+      "year_ago": 62.32,
+      "lat": 44.913562054,
+      "lng": 0.427721368,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Vincent-de-Cosse",
+      "libelle": "Port D'Envaux (Saint-Vincent-De-Cosse - 24)",
+      "masse_eau": "Calcaires du Jurassique moyen et supérieur majoritairement c",
+      "profondeur": 312.0,
+      "dept": "24",
+      "code_bss": "08085X0046/F",
+      "current": 66.58,
+      "history": [
+        66.67,
+        66.66,
+        66.67,
+        66.67,
+        66.68,
+        66.67,
+        66.1,
+        66.34,
+        66.4,
+        66.44,
+        66.48,
+        66.5,
+        66.54,
+        66.58
+      ],
+      "year_ago": 67.34,
+      "lat": 44.842227508,
+      "lng": 1.118739224,
       "color": "#ef4444"
     },
     {
@@ -72022,10 +72011,8 @@
       "profondeur": 4.5,
       "dept": "24",
       "code_bss": "07588X0075/PZ",
-      "current": 77.044,
+      "current": 77.047,
       "history": [
-        77.048,
-        77.058,
         77.05,
         77.044,
         77.039,
@@ -72037,72 +72024,226 @@
         77.05,
         77.047,
         77.047,
-        77.044
+        77.044,
+        77.045,
+        77.047
       ],
-      "year_ago": 77.22,
+      "year_ago": 77.21,
       "lat": 45.186741196,
       "lng": 0.654098104,
       "color": "#ef4444"
     },
     {
-      "nom": "Ginestet",
-      "libelle": "Le Bourg (Ginestet-24)",
-      "masse_eau": "Sables, graviers, grès et calcaires de l'Eocène inférieur et",
-      "profondeur": 62.8,
+      "nom": "Grignols",
+      "libelle": "Domaine Des Chaumes (Grignols - 24)",
+      "masse_eau": "Multicouches calcaire majoritairement captif du Turonien-Con",
+      "profondeur": 357.0,
       "dept": "24",
-      "code_bss": "08061X0036/PZ",
-      "current": 62.17,
+      "code_bss": "07823X0007/F",
+      "current": 75.05,
       "history": [
-        62.14,
-        62.14,
-        62.15,
-        62.15,
-        62.16,
-        62.16,
-        62.17,
-        62.17,
-        62.17,
-        62.17,
-        62.17,
-        62.17,
-        62.17,
-        62.17
+        75.047,
+        75.059,
+        75.077,
+        75.102,
+        75.141,
+        75.146,
+        75.138,
+        75.112,
+        75.113,
+        75.096,
+        75.096,
+        75.072,
+        75.065,
+        75.05
       ],
-      "year_ago": 62.31,
-      "lat": 44.913562054,
-      "lng": 0.427721368,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Paussac-et-Saint-Vivien",
-      "libelle": "Les Guichards (Paussac-Et-Saint-Vivien-24)",
-      "masse_eau": "Calcaires du Cénomanien majoritairement captif du Nord du Ba",
-      "profondeur": 72.0,
-      "dept": "24",
-      "code_bss": "07583X0019/F",
-      "current": 101.008,
-      "history": [
-        101.028,
-        101.022,
-        101.013,
-        101.005,
-        100.998,
-        100.989,
-        100.982,
-        100.978,
-        100.978,
-        100.98,
-        100.986,
-        100.99,
-        100.998,
-        101.008
-      ],
-      "year_ago": 101.91,
-      "lat": 45.351231845,
-      "lng": 0.549123209,
+      "year_ago": 77.35,
+      "lat": 45.116275138,
+      "lng": 0.557599033,
       "color": "#ef4444"
     }
   ],
-  "air": [],
+  "air": [
+    {
+      "zone": "CA Redon Agglomération",
+      "dept": "24",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Nantes Métropole",
+      "dept": "24",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "CC de Grand Lieu",
+      "dept": "24",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "CC de la Région de Blain",
+      "dept": "24",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "CC d'Erdre et Gesvres",
+      "dept": "24",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "moyen",
+      "color": "#50ccaa",
+      "source": "Air Pays de la Loire",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    }
+  ],
   "pollen": []
 }

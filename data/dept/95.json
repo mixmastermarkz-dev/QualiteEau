@@ -3,7 +3,7 @@
   "nom": "Val-d'Oise",
   "slug": "val-d-oise",
   "region": "Île-de-France",
-  "updated": "17/12/2026 à 17:15",
+  "updated": "18/12/2026 à 17:02",
   "score_eau": 93,
   "nb_communes": 191,
   "potable": [
@@ -16034,10 +16034,8 @@
       "profondeur": 85.25,
       "dept": "95",
       "code_bss": "01541X0038/F1",
-      "current": 82.835,
+      "current": 82.88,
       "history": [
-        82.889,
-        82.832,
         82.775,
         82.747,
         82.77,
@@ -16049,9 +16047,11 @@
         82.749,
         82.769,
         82.815,
-        82.835
+        82.835,
+        82.838,
+        82.88
       ],
-      "year_ago": 83.88,
+      "year_ago": 83.94,
       "lat": 49.063723078,
       "lng": 2.52480359,
       "color": "#ef4444"
@@ -16063,10 +16063,8 @@
       "profondeur": 24.0,
       "dept": "95",
       "code_bss": "01258X0020/S1",
-      "current": 47.025,
+      "current": 47.019,
       "history": [
-        47.151,
-        47.132,
         47.12,
         47.116,
         47.119,
@@ -16078,9 +16076,11 @@
         47.052,
         47.041,
         47.035,
-        47.025
+        47.025,
+        47.019,
+        47.019
       ],
-      "year_ago": 47.54,
+      "year_ago": 47.46,
       "lat": 49.197517023,
       "lng": 1.711584185,
       "color": "#ef4444"
@@ -16092,10 +16092,8 @@
       "profondeur": 25.5,
       "dept": "95",
       "code_bss": "01266X1013/S1",
-      "current": 85.735,
+      "current": 85.745,
       "history": [
-        85.726,
-        85.732,
         85.732,
         85.73,
         85.733,
@@ -16107,7 +16105,9 @@
         85.729,
         85.729,
         85.731,
-        85.735
+        85.735,
+        85.739,
+        85.745
       ],
       "year_ago": 85.78,
       "lat": 49.145694966,
@@ -16121,10 +16121,8 @@
       "profondeur": 30.0,
       "dept": "95",
       "code_bss": "01522X0069/PZ2008",
-      "current": 64.905,
+      "current": 64.881,
       "history": [
-        65.007,
-        65.012,
         65.012,
         65.015,
         65.013,
@@ -16136,9 +16134,11 @@
         64.955,
         64.936,
         64.923,
-        64.905
+        64.905,
+        64.891,
+        64.881
       ],
-      "year_ago": 67.74,
+      "year_ago": 67.75,
       "lat": 49.083846437,
       "lng": 1.897575713,
       "color": "#ef4444"
@@ -16150,10 +16150,8 @@
       "profondeur": 630.0,
       "dept": "95",
       "code_bss": "01531X0047/F",
-      "current": 45.393,
+      "current": 45.47,
       "history": [
-        45.37,
-        45.35,
         45.332,
         45.318,
         45.334,
@@ -16165,9 +16163,11 @@
         45.32,
         45.33,
         45.372,
-        45.393
+        45.393,
+        45.421,
+        45.47
       ],
-      "year_ago": 46.21,
+      "year_ago": 46.25,
       "lat": 49.105984547,
       "lng": 2.209806341,
       "color": "#ef4444"
@@ -16179,10 +16179,8 @@
       "profondeur": 104.0,
       "dept": "95",
       "code_bss": "01534X0049/F",
-      "current": 81.931,
+      "current": 82.022,
       "history": [
-        81.963,
-        81.948,
         81.903,
         81.86,
         81.87,
@@ -16194,14 +16192,197 @@
         81.816,
         81.832,
         81.886,
-        81.931
+        81.931,
+        81.957,
+        82.022
       ],
-      "year_ago": 82.68,
+      "year_ago": 82.71,
       "lat": 49.06908557,
       "lng": 2.488423943,
       "color": "#ef4444"
     }
   ],
-  "air": [],
+  "air": [
+    {
+      "zone": "Labbeville",
+      "dept": "95",
+      "date": "2026-12-19",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Hodent",
+      "dept": "95",
+      "date": "2026-12-19",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Domont",
+      "dept": "95",
+      "date": "2026-12-19",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Presles",
+      "dept": "95",
+      "date": "2026-12-19",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Frépillon",
+      "dept": "95",
+      "date": "2026-12-19",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    }
+  ],
   "pollen": []
 }

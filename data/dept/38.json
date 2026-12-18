@@ -3,7 +3,7 @@
   "nom": "Isère",
   "slug": "isere",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "17/12/2026 à 17:15",
+  "updated": "18/12/2026 à 17:02",
   "score_eau": 97,
   "nb_communes": 514,
   "potable": [
@@ -57376,6 +57376,35 @@
   ],
   "nappes": [
     {
+      "nom": "Vif",
+      "libelle": "Piezometre - Reymure (Vif - Brgm 38) - Bsh",
+      "masse_eau": "Alluvions de la rive gauche du Drac et secteur Rochefort",
+      "profondeur": 26.88,
+      "dept": "38",
+      "code_bss": "07968X0186/RE11",
+      "current": 262.55,
+      "history": [
+        262.59,
+        262.59,
+        262.58,
+        262.58,
+        262.58,
+        262.57,
+        262.56,
+        262.56,
+        262.56,
+        262.56,
+        262.55,
+        262.55,
+        262.55,
+        262.55
+      ],
+      "year_ago": 262.77,
+      "lat": 45.072061448,
+      "lng": 5.700698352,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Tencin",
       "libelle": "Piezometre - Noyers (Tencin - Brgm 38)",
       "masse_eau": "Alluvions de l'Isère Combe de Savoie et Grésivaudan",
@@ -57399,7 +57428,7 @@
         232.248,
         232.248
       ],
-      "year_ago": 232.56,
+      "year_ago": 232.55,
       "lat": 45.318871204,
       "lng": 5.964116027,
       "color": "#ef4444"
@@ -57411,10 +57440,8 @@
       "profondeur": 37.0,
       "dept": "38",
       "code_bss": "07477X0048/F1",
-      "current": 420.204,
+      "current": 420.192,
       "history": [
-        420.278,
-        420.269,
         420.263,
         420.258,
         420.251,
@@ -57426,40 +57453,42 @@
         420.217,
         420.212,
         420.208,
-        420.204
+        420.204,
+        420.198,
+        420.192
       ],
-      "year_ago": 421.69,
+      "year_ago": 421.68,
       "lat": 45.425263485,
       "lng": 5.278050329,
       "color": "#ef4444"
     },
     {
-      "nom": "Vif",
-      "libelle": "Piezometre - Reymure (Vif - Brgm 38) - Bsh",
-      "masse_eau": "Alluvions de la rive gauche du Drac et secteur Rochefort",
-      "profondeur": 26.88,
+      "nom": "Vatilieu",
+      "libelle": "Forage - Croix Du Platre (Vatilieu - Brgm 38)",
+      "masse_eau": "Formations variées de l'Avant-Pays savoyard dans BV du Rhône",
+      "profondeur": 185.0,
       "dept": "38",
-      "code_bss": "07968X0186/RE11",
-      "current": 262.55,
+      "code_bss": "07725X0071/F3",
+      "current": 568.587,
       "history": [
-        262.6,
-        262.6,
-        262.59,
-        262.59,
-        262.58,
-        262.58,
-        262.58,
-        262.57,
-        262.56,
-        262.56,
-        262.56,
-        262.56,
-        262.55,
-        262.55
+        568.528,
+        568.508,
+        568.474,
+        568.492,
+        568.485,
+        568.472,
+        568.452,
+        568.449,
+        568.455,
+        568.458,
+        568.492,
+        568.515,
+        568.555,
+        568.587
       ],
-      "year_ago": 262.77,
-      "lat": 45.072061448,
-      "lng": 5.700698352,
+      "year_ago": 568.79,
+      "lat": 45.269570438,
+      "lng": 5.425138445,
       "color": "#ef4444"
     },
     {
@@ -57486,38 +57515,9 @@
         287.43,
         287.43
       ],
-      "year_ago": 288.37,
+      "year_ago": 288.35,
       "lat": 45.36714914,
       "lng": 5.112251636,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Vatilieu",
-      "libelle": "Forage - Croix Du Platre (Vatilieu - Brgm 38)",
-      "masse_eau": "Formations variées de l'Avant-Pays savoyard dans BV du Rhône",
-      "profondeur": 185.0,
-      "dept": "38",
-      "code_bss": "07725X0071/F3",
-      "current": 568.515,
-      "history": [
-        568.528,
-        568.551,
-        568.528,
-        568.508,
-        568.474,
-        568.492,
-        568.485,
-        568.472,
-        568.452,
-        568.449,
-        568.455,
-        568.458,
-        568.492,
-        568.515
-      ],
-      "year_ago": 568.82,
-      "lat": 45.269570438,
-      "lng": 5.425138445,
       "color": "#ef4444"
     },
     {
@@ -57529,8 +57529,6 @@
       "code_bss": "07464X0005/SM3",
       "current": 255.732,
       "history": [
-        255.766,
-        255.758,
         255.758,
         255.756,
         255.756,
@@ -57542,40 +57540,13 @@
         255.739,
         255.741,
         255.739,
+        255.732,
+        255.733,
         255.732
       ],
       "year_ago": 256.24,
       "lat": 45.495028774,
       "lng": 5.025241372,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Vizille",
-      "libelle": "Piezometre - Champ Captant (Vizille - Brgm 38)",
-      "masse_eau": "Alluvions de la Romanche vallée d'Oisans, Eau d'Olle et Roma",
-      "profondeur": 22.0,
-      "dept": "38",
-      "code_bss": "07975X0081/PGB",
-      "current": 282.456,
-      "history": [
-        282.376,
-        282.427,
-        282.434,
-        282.404,
-        282.415,
-        282.422,
-        282.453,
-        282.408,
-        282.498,
-        282.517,
-        282.439,
-        282.388,
-        282.414,
-        282.456
-      ],
-      "year_ago": 282.6,
-      "lat": 45.069459697,
-      "lng": 5.764523963,
       "color": "#ef4444"
     },
     {
@@ -57585,10 +57556,8 @@
       "profondeur": 28.0,
       "dept": "38",
       "code_bss": "07703X0043/SDC",
-      "current": 209.573,
+      "current": 209.586,
       "history": [
-        209.541,
-        209.548,
         209.548,
         209.546,
         209.547,
@@ -57600,7 +57569,9 @@
         209.556,
         209.559,
         209.567,
-        209.573
+        209.573,
+        209.581,
+        209.586
       ],
       "year_ago": 210.25,
       "lat": 45.338843911,
@@ -57608,91 +57579,33 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Nivolas-Vermelle",
-      "libelle": "Forage - Za Du Vernay (Nivolas-Vermelle - Brgm 38) - Bsh",
-      "masse_eau": "Alluvions de la Bourbre - Cattelan",
-      "profondeur": 15.0,
+      "nom": "Vizille",
+      "libelle": "Piezometre - Champ Captant (Vizille - Brgm 38)",
+      "masse_eau": "Alluvions de la Romanche vallée d'Oisans, Eau d'Olle et Roma",
+      "profondeur": 22.0,
       "dept": "38",
-      "code_bss": "07238X0110/F",
-      "current": 262.685,
+      "code_bss": "07975X0081/PGB",
+      "current": 282.463,
       "history": [
-        262.694,
-        262.717,
-        262.719,
-        262.713,
-        262.708,
-        262.705,
-        262.702,
-        262.697,
-        262.698,
-        262.693,
-        262.694,
-        262.687,
-        262.69,
-        262.685
+        282.434,
+        282.404,
+        282.415,
+        282.422,
+        282.453,
+        282.408,
+        282.498,
+        282.517,
+        282.439,
+        282.388,
+        282.414,
+        282.456,
+        282.504,
+        282.463
       ],
-      "year_ago": 262.8,
-      "lat": 45.570777064,
-      "lng": 5.31310972,
+      "year_ago": 282.59,
+      "lat": 45.069459697,
+      "lng": 5.764523963,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Joseph-de-Rivière",
-      "libelle": "Piezometre - Champ Captant (St-Joseph-De-Riviere - Brgm 38) - Bsh",
-      "masse_eau": "Alluvions du Guiers - Herretang",
-      "profondeur": 50.0,
-      "dept": "38",
-      "code_bss": "07488X0011/F",
-      "current": 405.169,
-      "history": [
-        405.469,
-        405.561,
-        405.557,
-        405.652,
-        405.746,
-        405.818,
-        405.717,
-        405.655,
-        405.544,
-        405.623,
-        405.288,
-        405.395,
-        405.53,
-        405.169
-      ],
-      "year_ago": 406.31,
-      "lat": 45.375782904,
-      "lng": 5.696861749,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Savin",
-      "libelle": "Forage - Les Tuches (Saint-Savin - Brgm 38) - Bsh",
-      "masse_eau": "Alluvions de la Bourbre - Cattelan",
-      "profondeur": 33.0,
-      "dept": "38",
-      "code_bss": "07237X0113/F",
-      "current": 214.47,
-      "history": [
-        214.397,
-        214.525,
-        214.607,
-        214.609,
-        214.589,
-        214.567,
-        214.578,
-        214.563,
-        214.545,
-        214.527,
-        214.512,
-        214.497,
-        214.486,
-        214.47
-      ],
-      "year_ago": 214.38,
-      "lat": 45.629236883,
-      "lng": 5.275400666,
-      "color": "#3b82f6"
     },
     {
       "nom": "Saint-Jean-de-Bournay",
@@ -57701,10 +57614,8 @@
       "profondeur": 120.0,
       "dept": "38",
       "code_bss": "07472X0024/F",
-      "current": 387.958,
+      "current": 388.049,
       "history": [
-        388.084,
-        388.114,
         388.05,
         388.035,
         388.111,
@@ -57716,7 +57627,9 @@
         388.015,
         388.046,
         388.014,
-        387.958
+        387.958,
+        388.054,
+        388.049
       ],
       "year_ago": null,
       "lat": 45.502347129,
@@ -57730,10 +57643,8 @@
       "profondeur": 55.0,
       "dept": "38",
       "code_bss": "07714X0054/F",
-      "current": 361.223,
+      "current": 361.212,
       "history": [
-        361.292,
-        361.287,
         361.282,
         361.276,
         361.271,
@@ -57745,40 +57656,71 @@
         361.238,
         361.232,
         361.229,
-        361.223
+        361.223,
+        361.218,
+        361.212
       ],
-      "year_ago": 361.81,
+      "year_ago": 361.8,
       "lat": 45.357156674,
       "lng": 5.357321209,
       "color": "#ef4444"
     },
     {
-      "nom": "Clonas-sur-Varèze",
-      "libelle": "Piezometre - Les Bourassones (Clonas-Sur-Vareze - Brgm 38)",
-      "masse_eau": "Alluvions du Rhône depuis l'amont de la confluence du Gier j",
-      "profondeur": 20.0,
+      "nom": "Saint-Joseph-de-Rivière",
+      "libelle": "Piezometre - Champ Captant (St-Joseph-De-Riviere - Brgm 38) - Bsh",
+      "masse_eau": "Alluvions du Guiers - Herretang",
+      "profondeur": 50.0,
       "dept": "38",
-      "code_bss": "07466X0054/F",
-      "current": 144.159,
+      "code_bss": "07488X0011/F",
+      "current": 405.399,
       "history": [
-        144.162,
-        144.161,
-        144.161,
-        144.162,
-        144.161,
-        144.162,
-        144.161,
-        144.164,
-        144.162,
-        144.162,
-        144.16,
-        144.16,
-        144.159,
-        144.159
+        405.557,
+        405.652,
+        405.746,
+        405.818,
+        405.717,
+        405.655,
+        405.544,
+        405.623,
+        405.288,
+        405.395,
+        405.53,
+        405.169,
+        405.36,
+        405.399
       ],
-      "year_ago": 144.14,
-      "lat": 45.414289197,
-      "lng": 4.79087634,
+      "year_ago": 406.28,
+      "lat": 45.375782904,
+      "lng": 5.696861749,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Savin",
+      "libelle": "Forage - Les Tuches (Saint-Savin - Brgm 38) - Bsh",
+      "masse_eau": "Alluvions de la Bourbre - Cattelan",
+      "profondeur": 33.0,
+      "dept": "38",
+      "code_bss": "07237X0113/F",
+      "current": 214.444,
+      "history": [
+        214.607,
+        214.609,
+        214.589,
+        214.567,
+        214.578,
+        214.563,
+        214.545,
+        214.527,
+        214.512,
+        214.497,
+        214.486,
+        214.47,
+        214.456,
+        214.444
+      ],
+      "year_ago": 214.36,
+      "lat": 45.629236883,
+      "lng": 5.275400666,
       "color": "#3b82f6"
     },
     {
@@ -57788,10 +57730,8 @@
       "profondeur": 100.0,
       "dept": "38",
       "code_bss": "07482X0049/F",
-      "current": 328.197,
+      "current": 328.31,
       "history": [
-        328.18,
-        328.223,
         328.22,
         328.202,
         328.173,
@@ -57803,12 +57743,43 @@
         328.129,
         328.129,
         328.161,
-        328.197
+        328.197,
+        328.248,
+        328.31
       ],
       "year_ago": null,
       "lat": 45.52676013,
       "lng": 5.541604659,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Clonas-sur-Varèze",
+      "libelle": "Piezometre - Les Bourassones (Clonas-Sur-Vareze - Brgm 38)",
+      "masse_eau": "Alluvions du Rhône depuis l'amont de la confluence du Gier j",
+      "profondeur": 20.0,
+      "dept": "38",
+      "code_bss": "07466X0054/F",
+      "current": 144.159,
+      "history": [
+        144.161,
+        144.162,
+        144.161,
+        144.162,
+        144.161,
+        144.164,
+        144.162,
+        144.162,
+        144.16,
+        144.16,
+        144.159,
+        144.159,
+        144.159,
+        144.159
+      ],
+      "year_ago": 144.14,
+      "lat": 45.414289197,
+      "lng": 4.79087634,
+      "color": "#3b82f6"
     },
     {
       "nom": "Septème",
@@ -57875,10 +57846,8 @@
       "profondeur": 30.0,
       "dept": "38",
       "code_bss": "07463X0084/P",
-      "current": 351.31,
+      "current": 351.336,
       "history": [
-        351.322,
-        351.329,
         351.314,
         351.3,
         351.291,
@@ -57890,9 +57859,11 @@
         351.291,
         351.295,
         351.303,
-        351.31
+        351.31,
+        351.326,
+        351.336
       ],
-      "year_ago": 351.35,
+      "year_ago": 351.36,
       "lat": 45.465954722,
       "lng": 4.8632885,
       "color": "#ef4444"
@@ -57904,10 +57875,8 @@
       "profondeur": 69.0,
       "dept": "38",
       "code_bss": "07476X0029/S",
-      "current": 297.161,
+      "current": 297.157,
       "history": [
-        297.193,
-        297.189,
         297.184,
         297.183,
         297.18,
@@ -57919,7 +57888,9 @@
         297.166,
         297.164,
         297.163,
-        297.161
+        297.161,
+        297.16,
+        297.157
       ],
       "year_ago": 297.91,
       "lat": 45.365054956,
@@ -57933,10 +57904,8 @@
       "profondeur": 10.0,
       "dept": "38",
       "code_bss": "07973X0011/RS15S",
-      "current": 708.417,
+      "current": 708.415,
       "history": [
-        708.456,
-        708.454,
         708.451,
         708.448,
         708.445,
@@ -57948,7 +57917,9 @@
         708.425,
         708.423,
         708.42,
-        708.417
+        708.417,
+        708.416,
+        708.415
       ],
       "year_ago": 708.46,
       "lat": 45.1161802,
@@ -57962,12 +57933,8 @@
       "profondeur": 6.0,
       "dept": "38",
       "code_bss": "BSS003ZFSK/X",
-      "current": 132.544,
+      "current": 132.515,
       "history": [
-        132.624,
-        132.607,
-        132.592,
-        132.58,
         132.568,
         132.559,
         132.551,
@@ -57977,9 +57944,13 @@
         132.534,
         132.544,
         132.535,
-        132.544
+        132.544,
+        132.546,
+        132.535,
+        132.523,
+        132.515
       ],
-      "year_ago": 133.27,
+      "year_ago": 133.09,
       "lat": 45.364615,
       "lng": 4.764418,
       "color": "#ef4444"
@@ -57991,10 +57962,8 @@
       "profondeur": 48.87,
       "dept": "38",
       "code_bss": "07231C0252/BUCLAY",
-      "current": 227.636,
+      "current": 227.637,
       "history": [
-        227.649,
-        227.648,
         227.647,
         227.645,
         227.644,
@@ -58006,14 +57975,226 @@
         227.637,
         227.637,
         227.637,
-        227.636
+        227.636,
+        227.635,
+        227.637
       ],
       "year_ago": 227.78,
       "lat": 45.640019367,
       "lng": 5.041296142,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Nivolas-Vermelle",
+      "libelle": "Forage - Za Du Vernay (Nivolas-Vermelle - Brgm 38) - Bsh",
+      "masse_eau": "Alluvions de la Bourbre - Cattelan",
+      "profondeur": 15.0,
+      "dept": "38",
+      "code_bss": "07238X0110/F",
+      "current": 262.684,
+      "history": [
+        262.719,
+        262.713,
+        262.708,
+        262.705,
+        262.702,
+        262.697,
+        262.698,
+        262.693,
+        262.694,
+        262.687,
+        262.69,
+        262.685,
+        262.687,
+        262.684
+      ],
+      "year_ago": 262.78,
+      "lat": 45.570777064,
+      "lng": 5.31310972,
+      "color": "#ef4444"
     }
   ],
-  "air": [],
+  "air": [
+    {
+      "zone": "Diémoz",
+      "dept": "38",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Dizimieu",
+      "dept": "38",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Doissin",
+      "dept": "38",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Dolomieu",
+      "dept": "38",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Domarin",
+      "dept": "38",
+      "date": "2026-12-20",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    }
+  ],
   "pollen": []
 }
