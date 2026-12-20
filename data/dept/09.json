@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "19/12/2026 à 16:20",
+  "updated": "20/12/2026 à 16:31",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -38945,45 +38945,14 @@
   ],
   "nappes": [
     {
-      "nom": "Montaut",
-      "libelle": "Montaut",
-      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
-      "profondeur": 8.5,
-      "dept": "09",
-      "code_bss": "10357X0021/F",
-      "current": 240.505,
-      "history": [
-        240.509,
-        240.51,
-        240.509,
-        240.509,
-        240.509,
-        240.509,
-        240.508,
-        240.508,
-        240.506,
-        240.506,
-        240.506,
-        240.507,
-        240.506,
-        240.505
-      ],
-      "year_ago": 240.58,
-      "lat": 43.225456979,
-      "lng": 1.62794485,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Mazères",
       "libelle": "Solferino",
       "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
       "profondeur": 5.72,
       "dept": "09",
       "code_bss": "10357X0213/F",
-      "current": 253.907,
+      "current": 253.911,
       "history": [
-        253.914,
-        253.913,
         253.912,
         253.91,
         253.91,
@@ -38995,11 +38964,42 @@
         253.908,
         253.909,
         253.908,
-        253.907
+        253.907,
+        253.909,
+        253.911
       ],
-      "year_ago": 254.25,
+      "year_ago": 254.24,
       "lat": 43.209411174,
       "lng": 1.692949596,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Montaut",
+      "libelle": "Montaut",
+      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
+      "profondeur": 8.5,
+      "dept": "09",
+      "code_bss": "10357X0021/F",
+      "current": 240.509,
+      "history": [
+        240.509,
+        240.509,
+        240.509,
+        240.509,
+        240.508,
+        240.508,
+        240.506,
+        240.506,
+        240.506,
+        240.507,
+        240.506,
+        240.505,
+        240.506,
+        240.509
+      ],
+      "year_ago": 240.58,
+      "lat": 43.225456979,
+      "lng": 1.62794485,
       "color": "#ef4444"
     },
     {
@@ -39009,10 +39009,8 @@
       "profondeur": 11.0,
       "dept": "09",
       "code_bss": "10577X0159/F",
-      "current": 314.743,
+      "current": 314.746,
       "history": [
-        314.767,
-        314.765,
         314.764,
         314.762,
         314.76,
@@ -39024,9 +39022,11 @@
         314.749,
         314.748,
         314.745,
-        314.743
+        314.743,
+        314.741,
+        314.746
       ],
-      "year_ago": 315.2,
+      "year_ago": 315.21,
       "lat": 43.081693662,
       "lng": 1.648900398,
       "color": "#ef4444"
@@ -39038,22 +39038,22 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0010/HY",
-      "current": 496.07,
+      "current": 496.05,
       "history": [
         496.06,
         496.06,
         496.06,
-        496.06,
-        496.06,
-        496.06,
-        496.06,
-        496.06,
-        496.06,
-        496.06,
-        496.06,
         496.07,
         496.07,
-        496.07
+        496.07,
+        496.07,
+        496.07,
+        496.07,
+        496.07,
+        496.07,
+        496.06,
+        496.06,
+        496.05
       ],
       "year_ago": 496.08,
       "lat": 42.955443654,
@@ -39067,22 +39067,22 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0011/HY",
-      "current": 440.597,
+      "current": 440.619,
       "history": [
-        440.553,
-        440.559,
-        440.565,
-        440.568,
-        440.57,
-        440.573,
-        440.576,
-        440.579,
         440.581,
         440.586,
         440.589,
         440.592,
         440.594,
-        440.597
+        440.597,
+        440.6,
+        440.603,
+        440.605,
+        440.608,
+        440.611,
+        440.614,
+        440.616,
+        440.619
       ],
       "year_ago": 440.63,
       "lat": 42.990315316,
@@ -39094,7 +39094,7 @@
     {
       "zone": "Villars-le-Sec",
       "dept": "09",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -39119,6 +39119,78 @@
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vézelois",
+      "dept": "09",
+      "date": "2026-12-22",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "ATMO Bourgogne-Franche-Comté",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vétrigne",
+      "dept": "09",
+      "date": "2026-12-22",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "ATMO Bourgogne-Franche-Comté",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -39130,7 +39202,7 @@
     {
       "zone": "Vescemont",
       "dept": "09",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -39164,9 +39236,9 @@
       }
     },
     {
-      "zone": "Saint-Germain-le-Châtelet",
+      "zone": "Vellescot",
       "dept": "09",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -39188,81 +39260,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Saint-Dizier-l'Évêque",
-      "dept": "09",
-      "date": "2026-12-21",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "ATMO Bourgogne-Franche-Comté",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Rougemont-le-Château",
-      "dept": "09",
-      "date": "2026-12-21",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "ATMO Bourgogne-Franche-Comté",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,
@@ -39276,7 +39276,7 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice_global": 1,
       "label_global": "Très faible",
       "color_global": "#10b981",

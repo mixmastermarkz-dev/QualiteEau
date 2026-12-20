@@ -3,7 +3,7 @@
   "nom": "Deux-Sèvres",
   "slug": "deux-sevres",
   "region": "Nouvelle-Aquitaine",
-  "updated": "19/12/2026 à 16:20",
+  "updated": "20/12/2026 à 16:31",
   "score_eau": 95,
   "nb_communes": 256,
   "potable": [
@@ -30165,11 +30165,6 @@
             "date": "2025-02-20",
             "valeur": 10.7,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 9.63,
-            "color": "#10b981"
           }
         ],
         "Temp. eau": [
@@ -30191,11 +30186,6 @@
           {
             "date": "2025-02-20",
             "valeur": 11.5,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 12.0,
             "color": "#10b981"
           }
         ],
@@ -30219,11 +30209,6 @@
             "date": "2025-02-20",
             "valeur": 97.1,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 89.9,
-            "color": "#10b981"
           }
         ],
         "MES": [
@@ -30245,11 +30230,6 @@
           {
             "date": "2025-02-20",
             "valeur": 635.0,
-            "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 640.0,
             "color": "#ef4444"
           }
         ],
@@ -30273,11 +30253,6 @@
             "date": "2025-02-20",
             "valeur": 1.5,
             "color": "#f59e0b"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 2.5,
-            "color": "#ef4444"
           }
         ],
         "Phosphore": [
@@ -30299,11 +30274,6 @@
           {
             "date": "2025-02-20",
             "valeur": 0.017,
-            "color": "#10b981"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 0.023,
             "color": "#10b981"
           }
         ],
@@ -30327,11 +30297,6 @@
             "date": "2025-02-20",
             "valeur": 8.1,
             "color": "#10b981"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 8.0,
-            "color": "#10b981"
           }
         ],
         "Nitrates": [
@@ -30353,11 +30318,6 @@
           {
             "date": "2025-02-20",
             "valeur": 45.7,
-            "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-19",
-            "valeur": 42.3,
             "color": "#ef4444"
           }
         ]
@@ -39485,45 +39445,14 @@
   ],
   "nappes": [
     {
-      "nom": "Prahecq",
-      "libelle": "Prahecq3",
-      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
-      "profondeur": 90.0,
-      "dept": "79",
-      "code_bss": "06115X0025/F4",
-      "current": 24.555,
-      "history": [
-        25.176,
-        25.106,
-        25.042,
-        24.972,
-        24.912,
-        24.852,
-        24.797,
-        24.719,
-        24.669,
-        24.588,
-        24.517,
-        24.474,
-        24.433,
-        24.555
-      ],
-      "year_ago": 33.25,
-      "lat": 46.269703941,
-      "lng": -0.356239434,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Saint-Gelais",
       "libelle": "Stgelais",
       "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
       "profondeur": 50.0,
       "dept": "79",
       "code_bss": "06104X0014/C32",
-      "current": 32.218,
+      "current": 32.538,
       "history": [
-        32.156,
-        32.167,
         32.173,
         32.16,
         32.148,
@@ -39535,41 +39464,72 @@
         32.124,
         32.138,
         32.142,
-        32.218
+        32.218,
+        32.348,
+        32.538
       ],
-      "year_ago": 32.43,
+      "year_ago": 32.41,
       "lat": 46.38259581,
       "lng": -0.389863401,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Prahecq",
+      "libelle": "Prahecq3",
+      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
+      "profondeur": 90.0,
+      "dept": "79",
+      "code_bss": "06115X0025/F4",
+      "current": 25.779,
+      "history": [
+        25.042,
+        24.972,
+        24.912,
+        24.852,
+        24.797,
+        24.719,
+        24.669,
+        24.588,
+        24.517,
+        24.474,
+        24.433,
+        24.555,
+        25.079,
+        25.779
+      ],
+      "year_ago": 33.26,
+      "lat": 46.269703941,
+      "lng": -0.356239434,
       "color": "#ef4444"
     },
     {
-      "nom": "Aiffres",
-      "libelle": "Aiffres2",
+      "nom": "François",
+      "libelle": "Breuil",
       "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
-      "profondeur": 20.0,
+      "profondeur": 44.0,
       "dept": "79",
-      "code_bss": "06108X0010/F",
-      "current": 17.829,
+      "code_bss": "06111X0046/C43",
+      "current": 38.59,
       "history": [
-        17.91,
-        17.819,
-        17.894,
-        17.784,
-        17.654,
-        17.523,
-        17.422,
-        17.334,
-        17.253,
-        17.183,
-        17.187,
-        17.392,
-        17.457,
-        17.829
+        37.86,
+        37.85,
+        37.83,
+        37.81,
+        37.8,
+        37.78,
+        37.77,
+        37.75,
+        37.76,
+        37.77,
+        37.78,
+        37.83,
+        38.15,
+        38.59
       ],
-      "year_ago": 22.36,
-      "lat": 46.286277214,
-      "lng": -0.417116042,
-      "color": "#ef4444"
+      "year_ago": 38.29,
+      "lat": 46.383996606,
+      "lng": -0.3310716,
+      "color": "#3b82f6"
     },
     {
       "nom": "Aiffres",
@@ -39578,10 +39538,8 @@
       "profondeur": 100.0,
       "dept": "79",
       "code_bss": "06108X0011/F",
-      "current": 16.877,
+      "current": 17.396,
       "history": [
-        17.215,
-        17.144,
         17.123,
         17.082,
         17.037,
@@ -39593,40 +39551,42 @@
         16.732,
         16.759,
         16.766,
-        16.877
+        16.877,
+        17.091,
+        17.396
       ],
-      "year_ago": 20.41,
+      "year_ago": 20.42,
       "lat": 46.286277214,
       "lng": -0.417116042,
       "color": "#ef4444"
     },
     {
-      "nom": "Saint-Hilaire-la-Palud",
-      "libelle": "Hilaire",
-      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
-      "profondeur": 11.0,
+      "nom": "Aiffres",
+      "libelle": "Aiffres2",
+      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
+      "profondeur": 20.0,
       "dept": "79",
-      "code_bss": "06351X0002/F",
-      "current": 3.96,
+      "code_bss": "06108X0010/F",
+      "current": 19.124,
       "history": [
-        3.992,
-        3.989,
-        3.992,
-        3.992,
-        3.981,
-        3.976,
-        3.966,
-        3.958,
-        3.947,
-        3.936,
-        3.935,
-        3.937,
-        3.95,
-        3.96
+        17.894,
+        17.784,
+        17.654,
+        17.523,
+        17.422,
+        17.334,
+        17.253,
+        17.183,
+        17.187,
+        17.392,
+        17.457,
+        17.829,
+        18.477,
+        19.124
       ],
-      "year_ago": 5.13,
-      "lat": 46.245005539,
-      "lng": -0.692399938,
+      "year_ago": 22.36,
+      "lat": 46.286277214,
+      "lng": -0.417116042,
       "color": "#ef4444"
     },
     {
@@ -39636,10 +39596,8 @@
       "profondeur": 20.35,
       "dept": "79",
       "code_bss": "06357X0012/F",
-      "current": 35.166,
+      "current": 35.356,
       "history": [
-        35.275,
-        35.268,
         35.259,
         35.247,
         35.231,
@@ -39651,11 +39609,42 @@
         35.165,
         35.156,
         35.151,
-        35.166
+        35.166,
+        35.221,
+        35.356
       ],
-      "year_ago": 39.16,
+      "year_ago": 39.15,
       "lat": 46.15171691,
       "lng": -0.480471416,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Hilaire-la-Palud",
+      "libelle": "Hilaire",
+      "masse_eau": "Calcaires et marnes du Jurassique supérieur de l'Aunis libre",
+      "profondeur": 11.0,
+      "dept": "79",
+      "code_bss": "06351X0002/F",
+      "current": 4.384,
+      "history": [
+        3.992,
+        3.992,
+        3.981,
+        3.976,
+        3.966,
+        3.958,
+        3.947,
+        3.936,
+        3.935,
+        3.937,
+        3.95,
+        3.96,
+        4.161,
+        4.384
+      ],
+      "year_ago": 5.08,
+      "lat": 46.245005539,
+      "lng": -0.692399938,
       "color": "#ef4444"
     },
     {
@@ -39665,10 +39654,8 @@
       "profondeur": 18.5,
       "dept": "79",
       "code_bss": "06367X0172/F",
-      "current": 71.214,
+      "current": 71.824,
       "history": [
-        72.542,
-        71.077,
         72.575,
         71.114,
         72.584,
@@ -39680,9 +39667,11 @@
         72.632,
         71.178,
         72.663,
-        71.214
+        71.214,
+        73.006,
+        71.824
       ],
-      "year_ago": 73.02,
+      "year_ago": 73.0,
       "lat": 46.109610118,
       "lng": -0.069559864,
       "color": "#ef4444"
@@ -39694,10 +39683,8 @@
       "profondeur": 265.0,
       "dept": "79",
       "code_bss": "06371X0047/F",
-      "current": 112.145,
+      "current": 112.17,
       "history": [
-        111.935,
-        111.91,
         111.924,
         111.887,
         111.887,
@@ -39709,40 +39696,13 @@
         112.019,
         112.075,
         112.073,
-        112.145
+        112.145,
+        112.15,
+        112.17
       ],
-      "year_ago": 113.19,
+      "year_ago": 113.27,
       "lat": 46.238520588,
       "lng": 0.040446212,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Lorigné",
-      "libelle": "Lorigne2",
-      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
-      "profondeur": 99.0,
-      "dept": "79",
-      "code_bss": "06375X0024/PIEZO",
-      "current": 122.607,
-      "history": [
-        122.48,
-        122.464,
-        122.482,
-        122.45,
-        122.456,
-        122.438,
-        122.458,
-        122.463,
-        122.507,
-        122.513,
-        122.55,
-        122.582,
-        122.584,
-        122.607
-      ],
-      "year_ago": 126.65,
-      "lat": 46.103342088,
-      "lng": 0.061136269,
       "color": "#ef4444"
     },
     {
@@ -39769,38 +39729,9 @@
         110.917,
         110.988
       ],
-      "year_ago": 113.8,
+      "year_ago": 113.93,
       "lat": 46.124321897,
       "lng": 0.204588373,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Lezay",
-      "libelle": "Lezay",
-      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
-      "profondeur": 285.0,
-      "dept": "79",
-      "code_bss": "06364X0034/PIEZO",
-      "current": 110.784,
-      "history": [
-        110.199,
-        110.232,
-        110.289,
-        110.338,
-        110.395,
-        110.459,
-        110.511,
-        110.527,
-        110.585,
-        110.606,
-        110.658,
-        110.715,
-        110.71,
-        110.784
-      ],
-      "year_ago": 115.1,
-      "lat": 46.258394122,
-      "lng": -0.006587336,
       "color": "#ef4444"
     },
     {
@@ -39810,10 +39741,8 @@
       "profondeur": 23.2,
       "dept": "79",
       "code_bss": "06376X0020/P",
-      "current": 117.329,
+      "current": 118.649,
       "history": [
-        117.356,
-        117.344,
         117.324,
         117.283,
         117.266,
@@ -39825,40 +39754,71 @@
         117.242,
         117.232,
         117.231,
-        117.329
+        117.329,
+        117.467,
+        118.649
       ],
-      "year_ago": 122.0,
+      "year_ago": 121.95,
       "lat": 46.135031673,
       "lng": 0.138790956,
       "color": "#ef4444"
     },
     {
-      "nom": "Limalonges",
-      "libelle": "Limalong",
-      "masse_eau": "Calcaires du Jurassique moyen en rive droite de la Charente ",
-      "profondeur": 36.1,
+      "nom": "Lezay",
+      "libelle": "Lezay",
+      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
+      "profondeur": 285.0,
       "dept": "79",
-      "code_bss": "06377X0030/P",
-      "current": 109.518,
+      "code_bss": "06364X0034/PIEZO",
+      "current": 110.813,
       "history": [
-        109.405,
-        109.414,
-        109.425,
-        109.434,
-        109.442,
-        109.451,
-        109.462,
-        109.469,
-        109.477,
-        109.485,
-        109.493,
-        109.501,
-        109.509,
-        109.518
+        110.289,
+        110.338,
+        110.395,
+        110.459,
+        110.511,
+        110.527,
+        110.585,
+        110.606,
+        110.658,
+        110.715,
+        110.71,
+        110.784,
+        110.784,
+        110.813
       ],
-      "year_ago": 112.48,
-      "lat": 46.131282597,
-      "lng": 0.19667888,
+      "year_ago": 115.22,
+      "lat": 46.258394122,
+      "lng": -0.006587336,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lorigné",
+      "libelle": "Lorigne2",
+      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
+      "profondeur": 99.0,
+      "dept": "79",
+      "code_bss": "06375X0024/PIEZO",
+      "current": 122.635,
+      "history": [
+        122.482,
+        122.45,
+        122.456,
+        122.438,
+        122.458,
+        122.463,
+        122.507,
+        122.513,
+        122.55,
+        122.582,
+        122.584,
+        122.607,
+        122.623,
+        122.635
+      ],
+      "year_ago": 126.78,
+      "lat": 46.103342088,
+      "lng": 0.061136269,
       "color": "#ef4444"
     },
     {
@@ -39891,32 +39851,32 @@
       "color": "#ef4444"
     },
     {
-      "nom": "Lorigné",
-      "libelle": "Lorigne1",
+      "nom": "Limalonges",
+      "libelle": "Limalong",
       "masse_eau": "Calcaires du Jurassique moyen en rive droite de la Charente ",
-      "profondeur": 11.52,
+      "profondeur": 36.1,
       "dept": "79",
-      "code_bss": "06375X0003/P",
-      "current": 128.647,
+      "code_bss": "06377X0030/P",
+      "current": 109.586,
       "history": [
-        128.681,
-        128.572,
-        128.688,
-        128.612,
-        128.684,
-        128.656,
-        128.686,
-        128.362,
-        128.67,
-        128.371,
-        128.668,
-        128.354,
-        128.675,
-        128.647
+        109.425,
+        109.434,
+        109.442,
+        109.451,
+        109.462,
+        109.469,
+        109.477,
+        109.485,
+        109.493,
+        109.501,
+        109.509,
+        109.518,
+        109.531,
+        109.586
       ],
-      "year_ago": 131.16,
-      "lat": 46.109884759,
-      "lng": 0.060928451,
+      "year_ago": 112.52,
+      "lat": 46.131282597,
+      "lng": 0.19667888,
       "color": "#ef4444"
     },
     {
@@ -39926,10 +39886,8 @@
       "profondeur": 2.5,
       "dept": "79",
       "code_bss": "06603X0093/P",
-      "current": 87.042,
+      "current": 87.299,
       "history": [
-        87.115,
-        87.06,
         87.058,
         87.051,
         87.076,
@@ -39941,12 +39899,14 @@
         87.065,
         87.049,
         87.033,
-        87.042
+        87.042,
+        87.177,
+        87.299
       ],
-      "year_ago": 87.16,
+      "year_ago": 87.14,
       "lat": 46.07929584,
       "lng": -0.177147488,
-      "color": "#ef4444"
+      "color": "#3b82f6"
     },
     {
       "nom": "Coulon",
@@ -39955,10 +39915,8 @@
       "profondeur": 20.8,
       "dept": "79",
       "code_bss": "06106X0015/P",
-      "current": 8.764,
+      "current": 8.742,
       "history": [
-        9.125,
-        9.097,
         9.068,
         9.037,
         9.008,
@@ -39970,11 +39928,42 @@
         8.84,
         8.813,
         8.787,
-        8.764
+        8.764,
+        8.747,
+        8.742
       ],
-      "year_ago": 9.82,
+      "year_ago": 9.77,
       "lat": 46.341960555,
       "lng": -0.547909885,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lorigné",
+      "libelle": "Lorigne1",
+      "masse_eau": "Calcaires du Jurassique moyen en rive droite de la Charente ",
+      "profondeur": 11.52,
+      "dept": "79",
+      "code_bss": "06375X0003/P",
+      "current": 128.43,
+      "history": [
+        128.688,
+        128.612,
+        128.684,
+        128.656,
+        128.686,
+        128.362,
+        128.67,
+        128.371,
+        128.668,
+        128.354,
+        128.675,
+        128.647,
+        128.685,
+        128.43
+      ],
+      "year_ago": 131.12,
+      "lat": 46.109884759,
+      "lng": 0.060928451,
       "color": "#ef4444"
     },
     {
@@ -39984,10 +39973,8 @@
       "profondeur": 13.9,
       "dept": "79",
       "code_bss": "06366X0006/P",
-      "current": 75.102,
+      "current": 75.95,
       "history": [
-        75.539,
-        75.517,
         75.5,
         75.472,
         75.447,
@@ -39999,9 +39986,11 @@
         75.175,
         75.143,
         75.109,
-        75.102
+        75.102,
+        75.42,
+        75.95
       ],
-      "year_ago": 76.52,
+      "year_ago": 76.44,
       "lat": 46.088860527,
       "lng": -0.236064146,
       "color": "#ef4444"
@@ -40013,10 +40002,8 @@
       "profondeur": 5.54,
       "dept": "79",
       "code_bss": "06356X0007/P",
-      "current": 23.917,
+      "current": 24.152,
       "history": [
-        23.874,
-        23.874,
         23.875,
         23.872,
         23.87,
@@ -40028,40 +40015,13 @@
         23.881,
         23.884,
         23.887,
-        23.917
+        23.917,
+        24.076,
+        24.152
       ],
-      "year_ago": 24.24,
+      "year_ago": 24.25,
       "lat": 46.168620439,
       "lng": -0.573734887,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Assais-les-Jumeaux",
-      "libelle": "Assais",
-      "masse_eau": "Calcaires et marnes du Dogger du bassin versant du Thouet li",
-      "profondeur": 29.5,
-      "dept": "79",
-      "code_bss": "05654X0017/P",
-      "current": 113.76,
-      "history": [
-        113.773,
-        113.765,
-        113.758,
-        113.746,
-        113.735,
-        113.725,
-        113.715,
-        113.706,
-        113.702,
-        113.705,
-        113.712,
-        113.725,
-        113.743,
-        113.76
-      ],
-      "year_ago": 116.0,
-      "lat": 46.777400112,
-      "lng": -0.083492839,
       "color": "#ef4444"
     },
     {
@@ -40071,10 +40031,8 @@
       "profondeur": 27.1,
       "dept": "79",
       "code_bss": "05654X0018/P",
-      "current": 109.434,
+      "current": 109.467,
       "history": [
-        109.513,
-        109.504,
         109.498,
         109.49,
         109.481,
@@ -40086,11 +40044,42 @@
         109.433,
         109.431,
         109.434,
-        109.434
+        109.434,
+        109.446,
+        109.467
       ],
-      "year_ago": 111.02,
+      "year_ago": 111.0,
       "lat": 46.729266054,
       "lng": -0.026620717,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Assais-les-Jumeaux",
+      "libelle": "Assais",
+      "masse_eau": "Calcaires et marnes du Dogger du bassin versant du Thouet li",
+      "profondeur": 29.5,
+      "dept": "79",
+      "code_bss": "05654X0017/P",
+      "current": 113.809,
+      "history": [
+        113.758,
+        113.746,
+        113.735,
+        113.725,
+        113.715,
+        113.706,
+        113.702,
+        113.705,
+        113.712,
+        113.725,
+        113.743,
+        113.76,
+        113.784,
+        113.809
+      ],
+      "year_ago": 115.99,
+      "lat": 46.777400112,
+      "lng": -0.083492839,
       "color": "#ef4444"
     },
     {
@@ -40100,10 +40089,8 @@
       "profondeur": 8.85,
       "dept": "79",
       "code_bss": "06114X0004/R",
-      "current": 87.175,
+      "current": 88.104,
       "history": [
-        87.125,
-        87.125,
         87.123,
         87.118,
         87.114,
@@ -40115,40 +40102,13 @@
         87.116,
         87.114,
         87.114,
-        87.175
+        87.175,
+        87.472,
+        88.104
       ],
       "year_ago": 88.53,
       "lat": 46.395887598,
       "lng": -0.055431525,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Niort",
-      "libelle": "Niort",
-      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
-      "profondeur": 19.45,
-      "dept": "79",
-      "code_bss": "06108X0022/S",
-      "current": 21.134,
-      "history": [
-        21.403,
-        21.382,
-        21.365,
-        21.34,
-        21.315,
-        21.287,
-        21.263,
-        21.231,
-        21.207,
-        21.168,
-        21.15,
-        21.145,
-        21.106,
-        21.134
-      ],
-      "year_ago": 27.28,
-      "lat": 46.325375099,
-      "lng": -0.410972369,
       "color": "#ef4444"
     },
     {
@@ -40158,10 +40118,8 @@
       "profondeur": 15.0,
       "dept": "79",
       "code_bss": "06352X0032/S",
-      "current": 12.511,
+      "current": 12.965,
       "history": [
-        12.483,
-        12.483,
         12.479,
         12.475,
         12.471,
@@ -40173,69 +40131,42 @@
         12.471,
         12.474,
         12.473,
-        12.511
+        12.511,
+        12.799,
+        12.965
       ],
-      "year_ago": 13.09,
+      "year_ago": 13.08,
       "lat": 46.242060647,
       "lng": -0.62333209,
       "color": "#ef4444"
     },
     {
-      "nom": "Salles",
-      "libelle": "Fontgriv",
-      "masse_eau": "Calcaires et marnes de l'Infra-Toarcien au nord du seuil du ",
-      "profondeur": 74.0,
+      "nom": "Niort",
+      "libelle": "Niort",
+      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
+      "profondeur": 19.45,
       "dept": "79",
-      "code_bss": "06114X0037/S",
-      "current": 95.404,
+      "code_bss": "06108X0022/S",
+      "current": 21.392,
       "history": [
-        95.081,
-        95.07,
-        95.087,
-        95.073,
-        95.085,
-        95.083,
-        95.113,
-        95.141,
-        95.188,
-        95.213,
-        95.27,
-        95.317,
-        95.324,
-        95.404
+        21.365,
+        21.34,
+        21.315,
+        21.287,
+        21.263,
+        21.231,
+        21.207,
+        21.168,
+        21.15,
+        21.145,
+        21.106,
+        21.134,
+        21.244,
+        21.392
       ],
-      "year_ago": 96.49,
-      "lat": 46.385209516,
-      "lng": -0.088404757,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Chef-Boutonne",
-      "libelle": "Outres2",
-      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
-      "profondeur": 159.0,
-      "dept": "79",
-      "code_bss": "06367X0138/S",
-      "current": 72.387,
-      "history": [
-        72.169,
-        72.158,
-        72.164,
-        72.138,
-        72.134,
-        72.12,
-        72.144,
-        72.156,
-        72.211,
-        72.224,
-        72.274,
-        72.327,
-        72.323,
-        72.387
-      ],
-      "year_ago": 74.15,
-      "lat": 46.105638649,
-      "lng": -0.114172833,
+      "year_ago": 27.34,
+      "lat": 46.325375099,
+      "lng": -0.410972369,
       "color": "#ef4444"
     },
     {
@@ -40245,10 +40176,8 @@
       "profondeur": 5.7,
       "dept": "79",
       "code_bss": "06371X0004/PUITS",
-      "current": 128.666,
+      "current": 129.375,
       "history": [
-        128.672,
-        128.668,
         128.667,
         128.663,
         128.66,
@@ -40260,48 +40189,79 @@
         128.646,
         128.648,
         128.648,
-        128.666
+        128.666,
+        128.81,
+        129.375
       ],
-      "year_ago": 130.38,
+      "year_ago": 130.4,
       "lat": 46.225686502,
       "lng": 0.005712099,
       "color": "#ef4444"
     },
     {
-      "nom": "François",
-      "libelle": "Breuil",
-      "masse_eau": "Calcaires du Dogger du bassin versant amont de la Sèvre-Nior",
-      "profondeur": 44.0,
+      "nom": "Salles",
+      "libelle": "Fontgriv",
+      "masse_eau": "Calcaires et marnes de l'Infra-Toarcien au nord du seuil du ",
+      "profondeur": 74.0,
       "dept": "79",
-      "code_bss": "06111X0046/C43",
-      "current": 37.83,
+      "code_bss": "06114X0037/S",
+      "current": 95.442,
       "history": [
-        37.88,
-        37.87,
-        37.86,
-        37.85,
-        37.83,
-        37.81,
-        37.8,
-        37.78,
-        37.77,
-        37.75,
-        37.76,
-        37.77,
-        37.78,
-        37.83
+        95.087,
+        95.073,
+        95.085,
+        95.083,
+        95.113,
+        95.141,
+        95.188,
+        95.213,
+        95.27,
+        95.317,
+        95.324,
+        95.404,
+        95.412,
+        95.442
       ],
-      "year_ago": 38.3,
-      "lat": 46.383996606,
-      "lng": -0.3310716,
+      "year_ago": 96.61,
+      "lat": 46.385209516,
+      "lng": -0.088404757,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Chef-Boutonne",
+      "libelle": "Outres2",
+      "masse_eau": "Sables, grès, calcaires et dolomies de l'infra-Toarcien libr",
+      "profondeur": 159.0,
+      "dept": "79",
+      "code_bss": "06367X0138/S",
+      "current": 72.408,
+      "history": [
+        72.164,
+        72.138,
+        72.134,
+        72.12,
+        72.144,
+        72.156,
+        72.211,
+        72.224,
+        72.274,
+        72.327,
+        72.323,
+        72.387,
+        72.393,
+        72.408
+      ],
+      "year_ago": 74.22,
+      "lat": 46.105638649,
+      "lng": -0.114172833,
       "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Bessines",
+      "zone": "Échiré",
       "dept": "79",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -40335,9 +40295,9 @@
       }
     },
     {
-      "zone": "Saint-Maxire",
+      "zone": "Sciecq",
       "dept": "79",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -40371,9 +40331,9 @@
       }
     },
     {
-      "zone": "Saint-Georges-de-Rex",
+      "zone": "Le Vanneau-Irleau",
       "dept": "79",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -40407,9 +40367,9 @@
       }
     },
     {
-      "zone": "Les Fosses",
+      "zone": "La Rochénard",
       "dept": "79",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -40443,9 +40403,9 @@
       }
     },
     {
-      "zone": "Le Vert",
+      "zone": "Épannes",
       "dept": "79",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
