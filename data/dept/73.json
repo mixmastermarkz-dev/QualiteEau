@@ -3,7 +3,7 @@
   "nom": "Savoie",
   "slug": "savoie",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "21/12/2026 à 20:39",
+  "updated": "22/12/2026 à 18:22",
   "score_eau": 99,
   "nb_communes": 274,
   "potable": [
@@ -27980,10 +27980,8 @@
       "profondeur": 8.37,
       "dept": "73",
       "code_bss": "07266X0052/PS4",
-      "current": 293.645,
+      "current": 293.671,
       "history": [
-        293.704,
-        293.695,
         293.686,
         293.677,
         293.669,
@@ -27995,9 +27993,11 @@
         293.634,
         293.636,
         293.641,
-        293.645
+        293.645,
+        293.656,
+        293.671
       ],
-      "year_ago": 293.73,
+      "year_ago": 293.71,
       "lat": 45.566444711,
       "lng": 6.245431548,
       "color": "#ef4444"
@@ -28009,10 +28009,8 @@
       "profondeur": 16.0,
       "dept": "73",
       "code_bss": "07256X0095/CHAMBE",
-      "current": 265.322,
+      "current": 265.36,
       "history": [
-        265.202,
-        265.192,
         265.201,
         265.178,
         265.182,
@@ -28024,7 +28022,9 @@
         265.15,
         265.256,
         265.283,
-        265.322
+        265.322,
+        265.362,
+        265.36
       ],
       "year_ago": 265.11,
       "lat": 45.56905872,
@@ -28038,10 +28038,8 @@
       "profondeur": 28.0,
       "dept": "73",
       "code_bss": "07494X0026/CRUET",
-      "current": 269.522,
+      "current": 269.599,
       "history": [
-        269.541,
-        269.496,
         269.462,
         269.475,
         269.458,
@@ -28053,19 +28051,57 @@
         269.457,
         269.485,
         269.491,
-        269.522
+        269.522,
+        269.594,
+        269.599
       ],
-      "year_ago": 269.55,
+      "year_ago": 269.51,
       "lat": 45.522193195,
       "lng": 6.104556772,
-      "color": "#ef4444"
+      "color": "#3b82f6"
     }
   ],
   "air": [
     {
+      "zone": "Césarches",
+      "dept": "73",
+      "date": "2026-12-24",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50f0e6",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
       "zone": "Brison-Saint-Innocent",
       "dept": "73",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -28075,78 +28111,6 @@
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Brides-les-Bains",
-      "dept": "73",
-      "date": "2026-12-23",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Coise",
-      "dept": "73",
-      "date": "2026-12-23",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
         },
         "O₃": {
           "indice": 1,
@@ -28173,7 +28137,7 @@
     {
       "zone": "La Bridoire",
       "dept": "73",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -28207,18 +28171,18 @@
       }
     },
     {
-      "zone": "Bourg-Saint-Maurice",
+      "zone": "La Compôte",
       "dept": "73",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "O₃": {
           "indice": 2,
@@ -28231,9 +28195,45 @@
           "color": "#10b981"
         },
         "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Bozel",
+      "dept": "73",
+      "date": "2026-12-24",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,

@@ -3,7 +3,7 @@
   "nom": "Val-d'Oise",
   "slug": "val-d-oise",
   "region": "Île-de-France",
-  "updated": "21/12/2026 à 20:39",
+  "updated": "22/12/2026 à 18:22",
   "score_eau": 93,
   "nb_communes": 191,
   "potable": [
@@ -15908,10 +15908,8 @@
       "profondeur": 85.25,
       "dept": "95",
       "code_bss": "01541X0038/F1",
-      "current": 82.69,
+      "current": 82.803,
       "history": [
-        82.743,
-        82.731,
         82.749,
         82.769,
         82.815,
@@ -15923,7 +15921,9 @@
         82.892,
         82.878,
         82.792,
-        82.69
+        82.69,
+        82.733,
+        82.803
       ],
       "year_ago": 83.95,
       "lat": 49.063723078,
@@ -15937,10 +15937,8 @@
       "profondeur": 25.5,
       "dept": "95",
       "code_bss": "01266X1013/S1",
-      "current": 85.763,
+      "current": 85.756,
       "history": [
-        85.735,
-        85.735,
         85.729,
         85.729,
         85.731,
@@ -15952,7 +15950,9 @@
         85.763,
         85.769,
         85.765,
-        85.763
+        85.763,
+        85.758,
+        85.756
       ],
       "year_ago": 85.79,
       "lat": 49.145694966,
@@ -15966,10 +15966,8 @@
       "profondeur": 24.0,
       "dept": "95",
       "code_bss": "01258X0020/S1",
-      "current": 47.043,
+      "current": 47.16,
       "history": [
-        47.08,
-        47.063,
         47.052,
         47.041,
         47.035,
@@ -15981,40 +15979,13 @@
         47.017,
         47.03,
         47.027,
-        47.043
+        47.043,
+        47.097,
+        47.16
       ],
-      "year_ago": 47.29,
+      "year_ago": 47.26,
       "lat": 49.197517023,
       "lng": 1.711584185,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Théméricourt",
-      "libelle": "Piézomètre De La Place Roland Vasseur (Théméricourt - 95)",
-      "masse_eau": "Éocène et Craie du Vexin français",
-      "profondeur": 30.0,
-      "dept": "95",
-      "code_bss": "01522X0069/PZ2008",
-      "current": 64.796,
-      "history": [
-        64.992,
-        64.977,
-        64.955,
-        64.936,
-        64.923,
-        64.905,
-        64.891,
-        64.881,
-        64.862,
-        64.858,
-        64.843,
-        64.83,
-        64.812,
-        64.796
-      ],
-      "year_ago": 67.79,
-      "lat": 49.083846437,
-      "lng": 1.897575713,
       "color": "#ef4444"
     },
     {
@@ -16024,10 +15995,8 @@
       "profondeur": 630.0,
       "dept": "95",
       "code_bss": "01531X0047/F",
-      "current": 45.472,
+      "current": 45.519,
       "history": [
-        45.318,
-        45.303,
         45.32,
         45.33,
         45.372,
@@ -16039,11 +16008,42 @@
         45.557,
         45.579,
         45.523,
-        45.472
+        45.472,
+        45.49,
+        45.519
       ],
       "year_ago": 46.29,
       "lat": 49.105984547,
       "lng": 2.209806341,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Théméricourt",
+      "libelle": "Piézomètre De La Place Roland Vasseur (Théméricourt - 95)",
+      "masse_eau": "Éocène et Craie du Vexin français",
+      "profondeur": 30.0,
+      "dept": "95",
+      "code_bss": "01522X0069/PZ2008",
+      "current": 64.804,
+      "history": [
+        64.955,
+        64.936,
+        64.923,
+        64.905,
+        64.891,
+        64.881,
+        64.862,
+        64.858,
+        64.843,
+        64.83,
+        64.812,
+        64.796,
+        64.795,
+        64.804
+      ],
+      "year_ago": 67.8,
+      "lat": 49.083846437,
+      "lng": 1.897575713,
       "color": "#ef4444"
     },
     {
@@ -16053,10 +16053,8 @@
       "profondeur": 104.0,
       "dept": "95",
       "code_bss": "01534X0049/F",
-      "current": 81.966,
+      "current": 82.025,
       "history": [
-        81.834,
-        81.812,
         81.816,
         81.832,
         81.886,
@@ -16068,7 +16066,9 @@
         82.144,
         82.155,
         82.089,
-        81.966
+        81.966,
+        81.96,
+        82.025
       ],
       "year_ago": 82.76,
       "lat": 49.06908557,
@@ -16078,81 +16078,9 @@
   ],
   "air": [
     {
-      "zone": "Magny-En-Vexin",
-      "dept": "95",
-      "date": "2026-12-22",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Hodent",
-      "dept": "95",
-      "date": "2026-12-22",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Airparif",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
       "zone": "Domont",
       "dept": "95",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -16188,7 +16116,7 @@
     {
       "zone": "Presles",
       "dept": "95",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -16224,7 +16152,79 @@
     {
       "zone": "Frépillon",
       "dept": "95",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Moussy",
+      "dept": "95",
+      "date": "2026-12-23",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Airparif",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Vallangoujard",
+      "dept": "95",
+      "date": "2026-12-23",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",

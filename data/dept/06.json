@@ -3,7 +3,7 @@
   "nom": "Alpes-Maritimes",
   "slug": "alpes-maritimes",
   "region": "Provence-Alpes-Côte d'Azur",
-  "updated": "21/12/2026 à 20:39",
+  "updated": "22/12/2026 à 18:22",
   "score_eau": 99,
   "nb_communes": 164,
   "potable": [
@@ -16968,10 +16968,8 @@
       "profondeur": 29.3,
       "dept": "06",
       "code_bss": "09724X0023/P2",
-      "current": 103.196,
+      "current": 103.202,
       "history": [
-        102.734,
-        102.728,
         102.73,
         102.712,
         102.724,
@@ -16983,9 +16981,11 @@
         102.86,
         103.05,
         103.159,
-        103.196
+        103.196,
+        103.203,
+        103.202
       ],
-      "year_ago": 102.36,
+      "year_ago": 102.57,
       "lat": 43.831616009,
       "lng": 7.188887934,
       "color": "#3b82f6"
@@ -16997,10 +16997,8 @@
       "profondeur": 15.0,
       "dept": "06",
       "code_bss": "09994X0521/P4B",
-      "current": 12.37,
+      "current": 12.36,
       "history": [
-        12.05,
-        12.04,
         12.03,
         12.02,
         12.02,
@@ -17012,9 +17010,11 @@
         12.16,
         12.24,
         12.35,
-        12.37
+        12.37,
+        12.38,
+        12.36
       ],
-      "year_ago": 12.0,
+      "year_ago": 12.05,
       "lat": 43.691448072,
       "lng": 7.193977883,
       "color": "#3b82f6"
@@ -17026,10 +17026,8 @@
       "profondeur": 323.0,
       "dept": "06",
       "code_bss": "09998X0199/PZ_PID",
-      "current": 19.35,
+      "current": 19.36,
       "history": [
-        18.96,
-        18.9,
         18.91,
         18.88,
         18.92,
@@ -17041,9 +17039,11 @@
         19.14,
         19.27,
         19.29,
-        19.35
+        19.35,
+        19.33,
+        19.36
       ],
-      "year_ago": 18.83,
+      "year_ago": 18.9,
       "lat": 43.640614714,
       "lng": 7.125900921,
       "color": "#3b82f6"
@@ -17055,10 +17055,8 @@
       "profondeur": 18.5,
       "dept": "06",
       "code_bss": "09995X0028/F",
-      "current": 10.222,
+      "current": 10.126,
       "history": [
-        9.833,
-        9.678,
         9.662,
         9.635,
         9.59,
@@ -17070,9 +17068,11 @@
         9.981,
         10.329,
         10.332,
-        10.222
+        10.222,
+        10.354,
+        10.126
       ],
-      "year_ago": 9.63,
+      "year_ago": 9.97,
       "lat": 43.587762053,
       "lng": 6.926141257,
       "color": "#3b82f6"
@@ -17084,10 +17084,8 @@
       "profondeur": 36.5,
       "dept": "06",
       "code_bss": "BSS004FHCY/X",
-      "current": 103.49,
+      "current": 103.5,
       "history": [
-        103.02,
-        103.02,
         103.02,
         103,
         103.01,
@@ -17099,9 +17097,11 @@
         103.15,
         103.32,
         103.44,
-        103.49
+        103.49,
+        103.5,
+        103.5
       ],
-      "year_ago": 102.59,
+      "year_ago": 102.77,
       "lat": 43.831748442,
       "lng": 7.188607593,
       "color": "#3b82f6"
@@ -17109,13 +17109,13 @@
   ],
   "air": [
     {
-      "zone": "Aiglun",
+      "zone": "Saint-Nectaire",
       "dept": "06",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "AtmoSud",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17145,13 +17145,49 @@
       }
     },
     {
-      "zone": "Amirat",
+      "zone": "Saint-Myon",
       "dept": "06",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "AtmoSud",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Maurice",
+      "dept": "06",
+      "date": "2026-12-24",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17181,13 +17217,13 @@
       }
     },
     {
-      "zone": "Andon",
+      "zone": "Saint-Hilaire",
       "dept": "06",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "AtmoSud",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -17217,49 +17253,13 @@
       }
     },
     {
-      "zone": "Antibes",
+      "zone": "Yzeron",
       "dept": "06",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "indice": 2,
       "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "AtmoSud",
-      "polluants": {
-        "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Ascros",
-      "dept": "06",
-      "date": "2026-12-23",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "AtmoSud",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
           "indice": 1,
