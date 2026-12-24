@@ -3,7 +3,7 @@
   "nom": "Vosges",
   "slug": "vosges",
   "region": "Grand Est",
-  "updated": "23/12/2026 à 17:59",
+  "updated": "24/12/2026 à 17:59",
   "score_eau": 98,
   "nb_communes": 537,
   "potable": [
@@ -19250,6 +19250,12 @@
           "unite": "n/(100mL)",
           "color": "#10b981",
           "date": "2026-08-26"
+        },
+        "Conductivité": {
+          "valeur": 7.5,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2022-09-09"
         }
       },
       "score": 100,
@@ -19541,13 +19547,1855 @@
       "score_label": "Bonne"
     }
   ],
-  "rivieres": [],
-  "nappes": [],
+  "rivieres": [
+    {
+      "nom": "SAONE A MONTHUREUX-SUR-SAONE 2",
+      "dept": "88",
+      "lat": 48.018251258,
+      "lon": 5.941492053,
+      "nom_cours_eau": "SAONE",
+      "parametres": {
+        "Nitrates": {
+          "valeur": 0.5,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "pH": {
+          "valeur": 8.2,
+          "unite": "pH",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "O2 saturation": {
+          "valeur": 120.0,
+          "unite": "%",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Temp. eau": {
+          "valeur": 24.3,
+          "unite": "°C",
+          "color": "#f59e0b",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Ammonium": {
+          "valeur": 2.8,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "MES": {
+          "valeur": 292.0,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Conductivité": {
+          "valeur": 9.8,
+          "unite": "µS/cm",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Phosphore": {
+          "valeur": 0.089,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        }
+      },
+      "historique": {
+        "Nitrates": [
+          {
+            "date": "2026-07-15",
+            "valeur": 0.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 4.78,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 7.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 6.9,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 14.0,
+            "color": "#f59e0b"
+          }
+        ],
+        "pH": [
+          {
+            "date": "2026-07-15",
+            "valeur": 8.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 8.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 8.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 8.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 8.1,
+            "color": "#10b981"
+          }
+        ],
+        "O2 saturation": [
+          {
+            "date": "2026-07-15",
+            "valeur": 120.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 89.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 99.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 100.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 101.0,
+            "color": "#10b981"
+          }
+        ],
+        "Temp. eau": [
+          {
+            "date": "2026-07-15",
+            "valeur": 24.3,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 14.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 9.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 6.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 1.4,
+            "color": "#10b981"
+          }
+        ],
+        "Ammonium": [
+          {
+            "date": "2026-07-15",
+            "valeur": 2.8,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 2.3,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 2.4,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 3.5,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 6.9,
+            "color": "#ef4444"
+          }
+        ],
+        "MES": [
+          {
+            "date": "2026-07-15",
+            "valeur": 292.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 346.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 338.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 201.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 315.0,
+            "color": "#ef4444"
+          }
+        ],
+        "Conductivité": [
+          {
+            "date": "2026-07-15",
+            "valeur": 9.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 8.7,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 11.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 12.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 13.7,
+            "color": "#10b981"
+          }
+        ],
+        "Phosphore": [
+          {
+            "date": "2026-07-15",
+            "valeur": 0.089,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 0.079,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 0.037,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 0.057,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 0.59,
+            "color": "#ef4444"
+          }
+        ]
+      },
+      "score": 69,
+      "score_color": "#f59e0b",
+      "score_label": "Moyenne"
+    },
+    {
+      "nom": "RUISSEAU DE LA SALE A ST-JULIEN ",
+      "dept": "88",
+      "lat": 48.018993247,
+      "lon": 5.909117905,
+      "nom_cours_eau": "RUISSEAU DE LA SALE",
+      "parametres": {
+        "Nitrates": {
+          "valeur": 9.3,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Phosphore": {
+          "valeur": 0.16,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Ammonium": {
+          "valeur": 2.5,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "MES": {
+          "valeur": 674.0,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Temp. eau": {
+          "valeur": 21.3,
+          "unite": "°C",
+          "color": "#f59e0b",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "O2 saturation": {
+          "valeur": 60.0,
+          "unite": "%",
+          "color": "#f59e0b",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "pH": {
+          "valeur": 8.0,
+          "unite": "pH",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Conductivité": {
+          "valeur": 5.2,
+          "unite": "µS/cm",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        }
+      },
+      "historique": {
+        "Nitrates": [
+          {
+            "date": "2026-07-15",
+            "valeur": 9.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 14.3,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 12.0,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 11.0,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 10.0,
+            "color": "#10b981"
+          }
+        ],
+        "Phosphore": [
+          {
+            "date": "2026-07-15",
+            "valeur": 0.16,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 0.078,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 0.052,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 0.031,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 0.21,
+            "color": "#f59e0b"
+          }
+        ],
+        "Ammonium": [
+          {
+            "date": "2026-07-15",
+            "valeur": 2.5,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 1.5,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 4.1,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 4.1,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 7.9,
+            "color": "#ef4444"
+          }
+        ],
+        "MES": [
+          {
+            "date": "2026-07-15",
+            "valeur": 674.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 674.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 513.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 666.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 330.0,
+            "color": "#ef4444"
+          }
+        ],
+        "Temp. eau": [
+          {
+            "date": "2026-07-15",
+            "valeur": 21.3,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 13.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 11.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 7.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 3.1,
+            "color": "#10b981"
+          }
+        ],
+        "O2 saturation": [
+          {
+            "date": "2026-07-15",
+            "valeur": 60.0,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 79.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 113.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 99.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 99.6,
+            "color": "#10b981"
+          }
+        ],
+        "pH": [
+          {
+            "date": "2026-07-15",
+            "valeur": 8.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 8.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 8.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 8.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 8.2,
+            "color": "#10b981"
+          }
+        ],
+        "Conductivité": [
+          {
+            "date": "2026-07-15",
+            "valeur": 5.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 8.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 13.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-02-02",
+            "valeur": 11.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 12.9,
+            "color": "#10b981"
+          }
+        ]
+      },
+      "score": 62,
+      "score_color": "#f59e0b",
+      "score_label": "Moyenne"
+    },
+    {
+      "nom": "SAONE A BELRUPT ",
+      "dept": "88",
+      "lat": 48.090273328,
+      "lon": 6.101940891,
+      "nom_cours_eau": "SAONE",
+      "parametres": {
+        "O2 saturation": {
+          "valeur": 86.2,
+          "unite": "%",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Ammonium": {
+          "valeur": 1.2,
+          "unite": "mg/L",
+          "color": "#f59e0b",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Nitrates": {
+          "valeur": 3.8,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Conductivité": {
+          "valeur": 8.0,
+          "unite": "µS/cm",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Phosphore": {
+          "valeur": 0.05,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "MES": {
+          "valeur": 68.0,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "pH": {
+          "valeur": 7.9,
+          "unite": "pH",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        },
+        "Temp. eau": {
+          "valeur": 18.2,
+          "unite": "°C",
+          "color": "#10b981",
+          "date": "2026-07-15",
+          "realtime": false
+        }
+      },
+      "historique": {
+        "O2 saturation": [
+          {
+            "date": "2026-07-15",
+            "valeur": 86.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 99.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 103.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 103.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 98.0,
+            "color": "#10b981"
+          }
+        ],
+        "Ammonium": [
+          {
+            "date": "2026-07-15",
+            "valeur": 1.2,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 1.4,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 2.8,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 3.2,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 5.8,
+            "color": "#ef4444"
+          }
+        ],
+        "Nitrates": [
+          {
+            "date": "2026-07-15",
+            "valeur": 3.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 4.07,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 3.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 8.9,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 0.5,
+            "color": "#10b981"
+          }
+        ],
+        "Conductivité": [
+          {
+            "date": "2026-07-15",
+            "valeur": 8.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 9.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 11.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 13.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 10.9,
+            "color": "#10b981"
+          }
+        ],
+        "Phosphore": [
+          {
+            "date": "2026-07-15",
+            "valeur": 0.05,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 0.031,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 0.03,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 0.066,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 0.014,
+            "color": "#10b981"
+          }
+        ],
+        "MES": [
+          {
+            "date": "2026-07-15",
+            "valeur": 68.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 66.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 48.0,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 72.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 40.0,
+            "color": "#f59e0b"
+          }
+        ],
+        "pH": [
+          {
+            "date": "2026-07-15",
+            "valeur": 7.9,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 7.9,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 7.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 7.6,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 7.7,
+            "color": "#10b981"
+          }
+        ],
+        "Temp. eau": [
+          {
+            "date": "2026-07-15",
+            "valeur": 18.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-11",
+            "valeur": 11.7,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-12",
+            "valeur": 8.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-09",
+            "valeur": 2.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-11-03",
+            "valeur": 10.3,
+            "color": "#10b981"
+          }
+        ]
+      },
+      "score": 81,
+      "score_color": "#10b981",
+      "score_label": "Bonne"
+    },
+    {
+      "nom": "AUGRONNE A PLOMBIERES-LES-BAINS ",
+      "dept": "88",
+      "lat": 47.943245658,
+      "lon": 6.42192362,
+      "nom_cours_eau": "AUGRONNE",
+      "parametres": {
+        "Temp. eau": {
+          "valeur": 17.2,
+          "unite": "°C",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "Phosphore": {
+          "valeur": 0.048,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "MES": {
+          "valeur": 94.0,
+          "unite": "mg/L",
+          "color": "#ef4444",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "Conductivité": {
+          "valeur": 8.4,
+          "unite": "µS/cm",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "Nitrates": {
+          "valeur": 5.3,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "O2 saturation": {
+          "valeur": 90.5,
+          "unite": "%",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "Ammonium": {
+          "valeur": 1.1,
+          "unite": "mg/L",
+          "color": "#f59e0b",
+          "date": "2026-07-10",
+          "realtime": false
+        },
+        "pH": {
+          "valeur": 7.3,
+          "unite": "pH",
+          "color": "#10b981",
+          "date": "2026-07-10",
+          "realtime": false
+        }
+      },
+      "historique": {
+        "Temp. eau": [
+          {
+            "date": "2026-07-10",
+            "valeur": 17.2,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 9.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 9.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 4.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 8.2,
+            "color": "#10b981"
+          }
+        ],
+        "Phosphore": [
+          {
+            "date": "2026-07-10",
+            "valeur": 0.048,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 0.037,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 0.02,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 0.031,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 0.025,
+            "color": "#10b981"
+          }
+        ],
+        "MES": [
+          {
+            "date": "2026-07-10",
+            "valeur": 94.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 68.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 62.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 139.0,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 68.0,
+            "color": "#ef4444"
+          }
+        ],
+        "Conductivité": [
+          {
+            "date": "2026-07-10",
+            "valeur": 8.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 11.1,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 11.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 12.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 11.5,
+            "color": "#10b981"
+          }
+        ],
+        "Nitrates": [
+          {
+            "date": "2026-07-10",
+            "valeur": 5.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 3.47,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 4.6,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 5.6,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 5.1,
+            "color": "#10b981"
+          }
+        ],
+        "O2 saturation": [
+          {
+            "date": "2026-07-10",
+            "valeur": 90.5,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 101.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 101.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 102.0,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 101.0,
+            "color": "#10b981"
+          }
+        ],
+        "Ammonium": [
+          {
+            "date": "2026-07-10",
+            "valeur": 1.1,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 3.3,
+            "color": "#ef4444"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 1.5,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 1.7,
+            "color": "#f59e0b"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 2.0,
+            "color": "#f59e0b"
+          }
+        ],
+        "pH": [
+          {
+            "date": "2026-07-10",
+            "valeur": 7.3,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-05-12",
+            "valeur": 7.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-03-11",
+            "valeur": 7.8,
+            "color": "#10b981"
+          },
+          {
+            "date": "2026-01-12",
+            "valeur": 7.4,
+            "color": "#10b981"
+          },
+          {
+            "date": "2025-12-05",
+            "valeur": 7.1,
+            "color": "#10b981"
+          }
+        ]
+      },
+      "score": 81,
+      "score_color": "#10b981",
+      "score_label": "Bonne"
+    }
+  ],
+  "nappes": [
+    {
+      "nom": "Fréville",
+      "libelle": "Calcaires Du Dogger À Freville",
+      "masse_eau": "Calcaires du Dogger versant Meuse sud",
+      "profondeur": 135.0,
+      "dept": "88",
+      "code_bss": "03027X0007/F1",
+      "current": 283.095,
+      "history": [
+        283.477,
+        283.376,
+        283.269,
+        283.2,
+        283.2,
+        283.198,
+        283.153,
+        283.071,
+        283.135,
+        283.136,
+        283.144,
+        283.159,
+        283.086,
+        283.095
+      ],
+      "year_ago": 282.8,
+      "lat": 48.315977961,
+      "lng": 5.630829393,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Celles-sur-Plaine",
+      "libelle": "Grès Du Trias Inférieur Affleurant À Celles-Sur Plaine",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 17.6,
+      "dept": "88",
+      "code_bss": "02706X0074/S77-20",
+      "current": 309.86,
+      "history": [
+        309.915,
+        309.908,
+        309.914,
+        309.912,
+        309.909,
+        309.911,
+        309.905,
+        309.894,
+        309.89,
+        309.878,
+        309.883,
+        309.897,
+        309.867,
+        309.86
+      ],
+      "year_ago": 310.2,
+      "lat": 48.439546314,
+      "lng": 6.93027724,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "They-sous-Montfort",
+      "libelle": "Grès Vosgiens Indifférencié À They-Sous-Montfort (88)",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 320.0,
+      "dept": "88",
+      "code_bss": "03383X0147/F1",
+      "current": 257.108,
+      "history": [
+        257.208,
+        257.246,
+        257.273,
+        257.292,
+        257.33,
+        257.325,
+        257.316,
+        257.264,
+        257.248,
+        257.271,
+        257.249,
+        257.151,
+        257.142,
+        257.108
+      ],
+      "year_ago": 257.58,
+      "lat": 48.225093869,
+      "lng": 5.97540693,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Plombières-les-Bains",
+      "libelle": "Grès Du Trias Inférieur Affleurant À Plombieres-Les-Bains",
+      "masse_eau": "Grès Trias inférieur BV Saône",
+      "profondeur": 68.0,
+      "dept": "88",
+      "code_bss": "03754X0015/F2",
+      "current": 536.948,
+      "history": [
+        537.069,
+        537.091,
+        537.101,
+        537.105,
+        537.112,
+        537.103,
+        537.073,
+        537.028,
+        537.006,
+        537.039,
+        537.041,
+        536.973,
+        536.97,
+        536.948
+      ],
+      "year_ago": 537.7,
+      "lat": 47.988110371,
+      "lng": 6.446683945,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Xonrupt-Longemer",
+      "libelle": "Fluvioglaciaire Sur Socle À Xonrupt",
+      "masse_eau": "Socle du massif vosgien",
+      "profondeur": 18.75,
+      "dept": "88",
+      "code_bss": "03415X0037/P2",
+      "current": 729.295,
+      "history": [
+        729.361,
+        729.376,
+        729.388,
+        729.395,
+        729.389,
+        729.384,
+        729.37,
+        729.35,
+        729.344,
+        729.356,
+        729.318,
+        729.295,
+        729.295,
+        729.295
+      ],
+      "year_ago": 730.04,
+      "lat": 48.079799471,
+      "lng": 6.917556236,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Châtel-sur-Moselle",
+      "libelle": "Alluvions De La Moselle À Chatel-Sur-Moselle",
+      "masse_eau": "Alluvions de la Meurthe, de la Moselle et de leurs affluents",
+      "profondeur": 8.5,
+      "dept": "88",
+      "code_bss": "03047X0058/SCAR4",
+      "current": 280.66,
+      "history": [
+        280.71,
+        280.71,
+        280.7,
+        280.69,
+        280.68,
+        280.68,
+        280.67,
+        280.67,
+        280.67,
+        280.69,
+        280.69,
+        280.68,
+        280.67,
+        280.66
+      ],
+      "year_ago": 280.67,
+      "lat": 48.328349741,
+      "lng": 6.362845605,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Essegney",
+      "libelle": "Alluvions De La Moselle À Essegney",
+      "masse_eau": "Alluvions de la Meurthe, de la Moselle et de leurs affluents",
+      "profondeur": 7.3,
+      "dept": "88",
+      "code_bss": "03043X0056/PZ4",
+      "current": 266.419,
+      "history": [
+        266.329,
+        266.544,
+        266.305,
+        266.491,
+        266.267,
+        266.474,
+        266.251,
+        266.439,
+        266.215,
+        266.256,
+        266.204,
+        266.379,
+        266.199,
+        266.419
+      ],
+      "year_ago": 266.76,
+      "lat": 48.369447918,
+      "lng": 6.305867638,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Gérardmer",
+      "libelle": "Socle Vosgien À Gerardmer",
+      "masse_eau": "Socle du massif vosgien",
+      "profondeur": 22.3,
+      "dept": "88",
+      "code_bss": "03771X0070/PA",
+      "current": 671.023,
+      "history": [
+        671.348,
+        671.403,
+        671.386,
+        671.138,
+        671.39,
+        671.217,
+        671.39,
+        671.151,
+        671.395,
+        671.131,
+        671.38,
+        671.099,
+        671.345,
+        671.023
+      ],
+      "year_ago": 670.55,
+      "lat": 48.058119919,
+      "lng": 6.851162547,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Belrupt",
+      "libelle": "Grès Du Trias Inférieur (Gti) À Belrupt",
+      "masse_eau": "Grès Trias inférieur BV Saône",
+      "profondeur": 60.0,
+      "dept": "88",
+      "code_bss": "03388X0002/F",
+      "current": 286.01,
+      "history": [
+        286.042,
+        286.09,
+        286.145,
+        286.172,
+        286.225,
+        286.25,
+        286.254,
+        286.222,
+        286.174,
+        286.178,
+        286.185,
+        286.114,
+        286.044,
+        286.01
+      ],
+      "year_ago": 286.4,
+      "lat": 48.087858838,
+      "lng": 6.093726524,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Menge",
+      "libelle": "Grès Du Trias Inférieur Sous Couverture À Saint-Menge",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 420.0,
+      "dept": "88",
+      "code_bss": "03037X0053/F",
+      "current": 255.271,
+      "history": [
+        255.384,
+        255.419,
+        255.454,
+        255.472,
+        255.514,
+        255.507,
+        255.497,
+        255.44,
+        255.422,
+        255.445,
+        255.423,
+        255.315,
+        255.305,
+        255.271
+      ],
+      "year_ago": 255.67,
+      "lat": 48.289824697,
+      "lng": 5.94595919,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Attignéville",
+      "libelle": "Calcaires Du Dogger Du Plateau De Haye À Attigneville",
+      "masse_eau": "Calcaires du Dogger versant Meuse sud",
+      "profondeur": 45.0,
+      "dept": "88",
+      "code_bss": "03031X0044/F",
+      "current": 346.161,
+      "history": [
+        346.152,
+        346.149,
+        346.15,
+        346.149,
+        346.15,
+        346.15,
+        346.155,
+        346.152,
+        346.153,
+        346.155,
+        346.158,
+        346.158,
+        346.158,
+        346.161
+      ],
+      "year_ago": 346.56,
+      "lat": 48.388055556,
+      "lng": 5.829638889,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Valfroicourt",
+      "libelle": "Grès Du Trias Inférieur Captif À Valfroicourt",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 144.0,
+      "dept": "88",
+      "code_bss": "03384X0005/F",
+      "current": 289.288,
+      "history": [
+        290.787,
+        289.315,
+        290.708,
+        289.483,
+        290.807,
+        289.553,
+        290.643,
+        289.197,
+        290.491,
+        288.811,
+        290.461,
+        289.18,
+        290.536,
+        289.288
+      ],
+      "year_ago": 291.35,
+      "lat": 48.197761447,
+      "lng": 6.094695069,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Deinvillers",
+      "libelle": "Calcaires Du Muschelkalk À Deinvillers",
+      "masse_eau": "Calcaires et argiles du Muschelkalk",
+      "profondeur": 64.0,
+      "dept": "88",
+      "code_bss": "03051X0055/F",
+      "current": 262.294,
+      "history": [
+        262.188,
+        262.228,
+        262.372,
+        261.903,
+        262.023,
+        262.288,
+        261.724,
+        262.332,
+        262.128,
+        262.332,
+        262.202,
+        262.366,
+        261.724,
+        262.294
+      ],
+      "year_ago": 263.64,
+      "lat": 48.406639023,
+      "lng": 6.547583741,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Chaumousey",
+      "libelle": "Grès Vosgien En Partie Libre À Chaumousey",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 60.0,
+      "dept": "88",
+      "code_bss": "03393X0096/F",
+      "current": 362.665,
+      "history": [
+        361.03,
+        362.856,
+        361.012,
+        362.771,
+        362.897,
+        362.965,
+        362.502,
+        359.643,
+        362.737,
+        362.746,
+        362.755,
+        362.748,
+        362.61,
+        362.665
+      ],
+      "year_ago": 363.32,
+      "lat": 48.167066787,
+      "lng": 6.326627448,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Bulgnéville",
+      "libelle": "Grès Du Trias Inférieur (Gti) À Bulgneville",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 353.8,
+      "dept": "88",
+      "code_bss": "03381X0008/F",
+      "current": 262.625,
+      "history": [
+        262.945,
+        263.087,
+        263.258,
+        262.849,
+        263.124,
+        262.985,
+        263.216,
+        263.22,
+        263.223,
+        262.969,
+        263.069,
+        262.865,
+        262.905,
+        262.625
+      ],
+      "year_ago": 265.17,
+      "lat": 48.207294286,
+      "lng": 5.83464969,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Grandvillers",
+      "libelle": "Fluvioglaciaire Sur Muschelkalk Gréseux À Grandvillers",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 11.12,
+      "dept": "88",
+      "code_bss": "03057X0018/F",
+      "current": 385.523,
+      "history": [
+        385.559,
+        385.557,
+        385.558,
+        385.555,
+        385.553,
+        385.552,
+        385.549,
+        385.545,
+        385.542,
+        385.54,
+        385.537,
+        385.532,
+        385.527,
+        385.523
+      ],
+      "year_ago": 385.97,
+      "lat": 48.242035591,
+      "lng": 6.671222298,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Dombrot-le-Sec",
+      "libelle": "Calcaires Du Muschelkalk A Dombrot-Le-Sec (88)",
+      "masse_eau": "Calcaires et argiles du Muschelkalk",
+      "profondeur": 91.0,
+      "dept": "88",
+      "code_bss": "03386X0042/ANGER",
+      "current": 447.372,
+      "history": [
+        447.519,
+        447.55,
+        447.568,
+        447.573,
+        447.599,
+        447.581,
+        447.553,
+        447.492,
+        447.466,
+        447.523,
+        447.474,
+        447.379,
+        447.362,
+        447.372
+      ],
+      "year_ago": 448.08,
+      "lat": 48.132361,
+      "lng": 5.863659,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Relanges",
+      "libelle": "Grès Du Trias Inférieur Affleurant À Relanges",
+      "masse_eau": "Grès Trias inférieur BV Saône",
+      "profondeur": 51.0,
+      "dept": "88",
+      "code_bss": "03387X0040/S",
+      "current": 355.61,
+      "history": [
+        356.96,
+        357.83,
+        358.93,
+        359.16,
+        360.11,
+        359.99,
+        359.28,
+        357.89,
+        356.76,
+        356.4,
+        356.39,
+        355.9,
+        355.68,
+        355.61
+      ],
+      "year_ago": 357.6,
+      "lat": 48.122641168,
+      "lng": 6.000484867,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Gignéville",
+      "libelle": "Grès Du Trias Inférieur Sous Couverture À Gigneville",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 102.15,
+      "dept": "88",
+      "code_bss": "03386X0031/S",
+      "current": 300.17,
+      "history": [
+        300.28,
+        300.34,
+        300.39,
+        300.42,
+        300.47,
+        300.48,
+        300.48,
+        300.42,
+        300.37,
+        300.4,
+        300.38,
+        300.26,
+        300.2,
+        300.17
+      ],
+      "year_ago": 300.36,
+      "lat": 48.114824675,
+      "lng": 5.921033639,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "La Neuveville-sous-Montfort",
+      "libelle": "Gres Du Trias Inferieur (Gti) A Neuveville-Sous-Montfort",
+      "masse_eau": "Grès du Trias inférieur au nord de la faille de Vittel",
+      "profondeur": 278.7,
+      "dept": "88",
+      "code_bss": "03383X0094/S",
+      "current": 255.511,
+      "history": [
+        255.602,
+        255.633,
+        255.664,
+        255.68,
+        255.714,
+        255.711,
+        255.706,
+        255.658,
+        255.644,
+        255.664,
+        255.647,
+        255.552,
+        255.544,
+        255.511
+      ],
+      "year_ago": 256.03,
+      "lat": 48.224547689,
+      "lng": 6.018291421,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Dombrot-le-Sec",
+      "libelle": "Grès Vosgien Captif Non Minéralisé À Dombrot-Le-Sec",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 200.0,
+      "dept": "88",
+      "code_bss": "BSS003GPNI/X",
+      "current": 279.821,
+      "history": [
+        279.853,
+        279.91,
+        279.941,
+        279.978,
+        280.011,
+        280.031,
+        280.011,
+        279.938,
+        279.911,
+        279.961,
+        279.941,
+        279.866,
+        279.842,
+        279.821
+      ],
+      "year_ago": 280.24,
+      "lat": 48.133138889,
+      "lng": 5.863111111,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lignéville",
+      "libelle": "Grès Du Trias Inférieur Sous Couverture À Ligneville",
+      "masse_eau": "Grès du Trias inférieur au sud de la faille de Vittel",
+      "profondeur": 126.0,
+      "dept": "88",
+      "code_bss": "BSS003YBQW/X",
+      "current": 290.21,
+      "history": [
+        290.322,
+        290.394,
+        290.46,
+        290.499,
+        290.575,
+        290.58,
+        290.566,
+        290.48,
+        290.43,
+        290.487,
+        290.441,
+        290.292,
+        290.246,
+        290.21
+      ],
+      "year_ago": 290.4,
+      "lat": 48.154491519,
+      "lng": 5.958055499,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Haréville",
+      "libelle": "Calcaires Du Muschelkalk À Hareville",
+      "masse_eau": "Calcaires et argiles du Muschelkalk",
+      "profondeur": 54.0,
+      "dept": "88",
+      "code_bss": "03384X0037/PZ",
+      "current": 342.73,
+      "history": [
+        342.573,
+        342.603,
+        342.63,
+        342.626,
+        342.668,
+        342.731,
+        342.75,
+        342.708,
+        342.668,
+        342.748,
+        342.806,
+        342.744,
+        342.718,
+        342.73
+      ],
+      "year_ago": 348.4,
+      "lat": 48.202608393,
+      "lng": 6.027042983,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lignéville",
+      "libelle": "Calcaires Du Muschelkalk A Ligneville (88)",
+      "masse_eau": "Calcaires et argiles du Muschelkalk",
+      "profondeur": 70.0,
+      "dept": "88",
+      "code_bss": "03382X0083/PZ",
+      "current": 380.286,
+      "history": [
+        380.425,
+        380.472,
+        380.505,
+        380.529,
+        380.565,
+        380.568,
+        380.551,
+        380.494,
+        380.458,
+        380.497,
+        380.442,
+        380.347,
+        380.304,
+        380.286
+      ],
+      "year_ago": 380.6,
+      "lat": 48.170973789,
+      "lng": 5.927073194,
+      "color": "#ef4444"
+    }
+  ],
   "air": [
     {
       "zone": "Zincourt",
       "dept": "88",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -19583,7 +21431,7 @@
     {
       "zone": "Xonrupt-Longemer",
       "dept": "88",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -19619,7 +21467,7 @@
     {
       "zone": "Xertigny",
       "dept": "88",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -19655,7 +21503,7 @@
     {
       "zone": "Xaronval",
       "dept": "88",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -19691,7 +21539,7 @@
     {
       "zone": "Xamontarupt",
       "dept": "88",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
