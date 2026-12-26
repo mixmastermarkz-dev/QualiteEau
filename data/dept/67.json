@@ -3,7 +3,7 @@
   "nom": "Bas-Rhin",
   "slug": "bas-rhin",
   "region": "Grand Est",
-  "updated": "25/12/2026 à 18:01",
+  "updated": "26/12/2026 à 17:00",
   "score_eau": 98,
   "nb_communes": 514,
   "potable": [
@@ -26331,10 +26331,8 @@
       "profondeur": 152.0,
       "dept": "67",
       "code_bss": "02713X0105/PZ1",
-      "current": 197.423,
+      "current": 197.43,
       "history": [
-        197.626,
-        197.716,
         197.651,
         197.672,
         197.574,
@@ -26346,9 +26344,11 @@
         197.436,
         197.497,
         197.454,
-        197.423
+        197.423,
+        197.461,
+        197.43
       ],
-      "year_ago": 198.12,
+      "year_ago": 198.08,
       "lat": 48.520713416,
       "lng": 7.415360799,
       "color": "#ef4444"
@@ -26360,10 +26360,8 @@
       "profondeur": 200.0,
       "dept": "67",
       "code_bss": "02332X0198/F3",
-      "current": 207.341,
+      "current": 207.33,
       "history": [
-        207.41,
-        207.325,
         207.434,
         207.439,
         207.438,
@@ -26375,55 +26373,21 @@
         207.347,
         207.297,
         207.351,
-        207.341
+        207.341,
+        207.346,
+        207.33
       ],
-      "year_ago": 207.34,
+      "year_ago": 207.33,
       "lat": 48.714388864,
       "lng": 7.311970754,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     }
   ],
   "air": [
     {
-      "zone": "Oberdorf-Spachbach",
+      "zone": "Niedersoultzbach",
       "dept": "67",
-      "date": "2026-12-26",
-      "indice": 2,
-      "label": "Moyen",
-      "color": "#50CCAA",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Oberhaslach",
-      "dept": "67",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -26457,9 +26421,9 @@
       }
     },
     {
-      "zone": "Oberhausbergen",
+      "zone": "Niedersteinbach",
       "dept": "67",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -26471,45 +26435,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Oberhoffen-lès-Wissembourg",
-      "dept": "67",
-      "date": "2026-12-26",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Atmo Grand Est",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
         },
         "PM10": {
           "indice": 1,
@@ -26529,9 +26457,9 @@
       }
     },
     {
-      "zone": "Oberhoffen-sur-Moder",
+      "zone": "Nordheim",
       "dept": "67",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -26543,9 +26471,9 @@
           "color": "#10b981"
         },
         "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -26553,9 +26481,81 @@
           "color": "#10b981"
         },
         "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Nordhouse",
+      "dept": "67",
+      "date": "2026-12-27",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
           "indice": 2,
           "label": "Moyen",
           "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Nothalten",
+      "dept": "67",
+      "date": "2026-12-27",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Atmo Grand Est",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,

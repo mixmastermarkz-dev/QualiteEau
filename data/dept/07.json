@@ -3,7 +3,7 @@
   "nom": "Ardèche",
   "slug": "ardeche",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "25/12/2026 à 18:01",
+  "updated": "26/12/2026 à 17:00",
   "score_eau": 97,
   "nb_communes": 337,
   "potable": [
@@ -29221,35 +29221,6 @@
   ],
   "nappes": [
     {
-      "nom": "Aubenas",
-      "libelle": "Provisoire-02 _Rha_Forage - Constantine_Aubenas",
-      "masse_eau": "Grès Trias ardéchois",
-      "profondeur": 104.0,
-      "dept": "07",
-      "code_bss": "08651X0038/0038",
-      "current": 298.721,
-      "history": [
-        298.602,
-        298.627,
-        298.697,
-        298.708,
-        298.67,
-        298.63,
-        298.649,
-        298.723,
-        298.683,
-        298.622,
-        298.614,
-        298.646,
-        298.691,
-        298.721
-      ],
-      "year_ago": 294.26,
-      "lat": 44.619744152,
-      "lng": 4.39032624,
-      "color": "#3b82f6"
-    },
-    {
       "nom": "Veyras",
       "libelle": "Forage - Captage Des Tombes Antiques (Veyras - Brgm 07)",
       "masse_eau": "Grès Trias ardéchois",
@@ -29273,9 +29244,38 @@
         442.06,
         442.06
       ],
-      "year_ago": 441.85,
+      "year_ago": 441.87,
       "lat": 44.733838457,
       "lng": 4.561214887,
+      "color": "#3b82f6"
+    },
+    {
+      "nom": "Aubenas",
+      "libelle": "Provisoire-02 _Rha_Forage - Constantine_Aubenas",
+      "masse_eau": "Grès Trias ardéchois",
+      "profondeur": 104.0,
+      "dept": "07",
+      "code_bss": "08651X0038/0038",
+      "current": 298.77,
+      "history": [
+        298.697,
+        298.708,
+        298.67,
+        298.63,
+        298.649,
+        298.723,
+        298.683,
+        298.622,
+        298.614,
+        298.646,
+        298.691,
+        298.721,
+        298.751,
+        298.77
+      ],
+      "year_ago": 294.26,
+      "lat": 44.619744152,
+      "lng": 4.39032624,
       "color": "#3b82f6"
     },
     {
@@ -29285,10 +29285,8 @@
       "profondeur": 160.0,
       "dept": "07",
       "code_bss": "BSS003GPIS/X",
-      "current": 244.925,
+      "current": 244.905,
       "history": [
-        244.893,
-        244.905,
         245.015,
         245.073,
         245.081,
@@ -29300,9 +29298,11 @@
         244.974,
         244.966,
         244.955,
-        244.925
+        244.925,
+        244.925,
+        244.905
       ],
-      "year_ago": 245.43,
+      "year_ago": 245.37,
       "lat": 44.46354371,
       "lng": 4.214386619,
       "color": "#ef4444"
@@ -29310,13 +29310,13 @@
   ],
   "air": [
     {
-      "zone": "Aussois",
+      "zone": "Yvré-l'Évêque",
       "dept": "07",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
-      "label": "Moyen",
+      "label": "moyen",
       "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29329,14 +29329,14 @@
           "color": "#eab308"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -29346,13 +29346,13 @@
       }
     },
     {
-      "zone": "Les Chapelles",
+      "zone": "Volnay",
       "dept": "07",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
-      "label": "Moyen",
+      "label": "moyen",
       "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29365,14 +29365,14 @@
           "color": "#eab308"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -29382,13 +29382,13 @@
       }
     },
     {
-      "zone": "les Avanchers",
+      "zone": "Tresson",
       "dept": "07",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
-      "label": "Moyen",
+      "label": "moyen",
       "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29406,9 +29406,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -29418,13 +29418,13 @@
       }
     },
     {
-      "zone": "Avressieux",
+      "zone": "Trangé",
       "dept": "07",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
-      "label": "Moyen",
+      "label": "moyen",
       "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29437,14 +29437,14 @@
           "color": "#eab308"
         },
         "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "SO₂": {
           "indice": 0,
@@ -29454,13 +29454,13 @@
       }
     },
     {
-      "zone": "La Chapelle-du-Mont-du-Chat",
+      "zone": "Torcé-en-Vallée",
       "dept": "07",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
-      "label": "Moyen",
+      "label": "moyen",
       "color": "#50ccaa",
-      "source": "Atmo Auvergne-Rhône-Alpes",
+      "source": "Air Pays de la Loire",
       "polluants": {
         "NO₂": {
           "indice": 1,
@@ -29478,9 +29478,9 @@
           "color": "#10b981"
         },
         "PM2.5": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "SO₂": {
           "indice": 0,

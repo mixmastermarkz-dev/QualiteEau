@@ -3,7 +3,7 @@
   "nom": "Jura",
   "slug": "jura",
   "region": "Bourgogne-Franche-Comté",
-  "updated": "25/12/2026 à 18:01",
+  "updated": "26/12/2026 à 17:00",
   "score_eau": 99,
   "nb_communes": 500,
   "potable": [
@@ -35290,16 +35290,43 @@
   ],
   "nappes": [
     {
+      "nom": "Ney",
+      "libelle": "Forage Privé (Ney-39)",
+      "masse_eau": "Calcaires et marnes jurassiques Haut Jura et Bugey -  BV Ain",
+      "profondeur": 14.0,
+      "dept": "39",
+      "code_bss": "05822X0024/F1",
+      "current": 528.095,
+      "history": [
+        527.657,
+        527.677,
+        527.685,
+        527.918,
+        527.914,
+        527.915,
+        527.865,
+        528.002,
+        528.036,
+        528.018,
+        527.934,
+        528.018,
+        527.936,
+        528.095
+      ],
+      "year_ago": 527.62,
+      "lat": 46.7255463,
+      "lng": 5.888461993,
+      "color": "#3b82f6"
+    },
+    {
       "nom": "Chatelay",
       "libelle": "Forage Privé (Chatelay-39)",
       "masse_eau": "Cailloutis pliocènes de la Forêt de Chaux et formations mioc",
       "profondeur": 300.0,
       "dept": "39",
       "code_bss": "05288X0053/F3",
-      "current": 226.195,
+      "current": 226.191,
       "history": [
-        226.2,
-        226.224,
         226.208,
         226.205,
         226.171,
@@ -35311,9 +35338,11 @@
         226.155,
         226.181,
         226.191,
-        226.195
+        226.195,
+        226.182,
+        226.191
       ],
-      "year_ago": 226.52,
+      "year_ago": 226.45,
       "lat": 47.041366802,
       "lng": 5.693898783,
       "color": "#ef4444"
@@ -35327,8 +35356,6 @@
       "code_bss": "05553X0009/S2",
       "current": 223.577,
       "history": [
-        223.597,
-        223.618,
         223.609,
         223.614,
         223.591,
@@ -35340,41 +35367,14 @@
         223.546,
         223.557,
         223.565,
+        223.577,
+        223.572,
         223.577
       ],
-      "year_ago": 223.96,
+      "year_ago": 223.93,
       "lat": 46.901262914,
       "lng": 5.605880793,
       "color": "#ef4444"
-    },
-    {
-      "nom": "Ney",
-      "libelle": "Forage Privé (Ney-39)",
-      "masse_eau": "Calcaires et marnes jurassiques Haut Jura et Bugey -  BV Ain",
-      "profondeur": 14.0,
-      "dept": "39",
-      "code_bss": "05822X0024/F1",
-      "current": 528.018,
-      "history": [
-        527.535,
-        527.507,
-        527.657,
-        527.677,
-        527.685,
-        527.918,
-        527.914,
-        527.915,
-        527.865,
-        528.002,
-        528.036,
-        528.018,
-        527.934,
-        528.018
-      ],
-      "year_ago": 527.63,
-      "lat": 46.7255463,
-      "lng": 5.888461993,
-      "color": "#3b82f6"
     },
     {
       "nom": "Thervay",
@@ -35383,10 +35383,8 @@
       "profondeur": 13.72,
       "dept": "39",
       "code_bss": "05013X0001/SM1",
-      "current": 190.899,
+      "current": 190.903,
       "history": [
-        190.907,
-        190.901,
         190.877,
         190.897,
         190.91,
@@ -35398,9 +35396,11 @@
         190.906,
         190.883,
         190.891,
-        190.899
+        190.899,
+        190.926,
+        190.903
       ],
-      "year_ago": 191.58,
+      "year_ago": 191.57,
       "lat": 47.255880567,
       "lng": 5.591689688,
       "color": "#ef4444"
@@ -35429,7 +35429,7 @@
         201.021,
         201.034
       ],
-      "year_ago": 201.46,
+      "year_ago": 201.43,
       "lat": 46.761018459,
       "lng": 5.476860534,
       "color": "#ef4444"
@@ -35441,10 +35441,8 @@
       "profondeur": 14.0,
       "dept": "39",
       "code_bss": "05285X0374/P7",
-      "current": 190.678,
+      "current": 190.645,
       "history": [
-        190.628,
-        190.609,
         190.624,
         190.661,
         190.642,
@@ -35456,7 +35454,9 @@
         190.651,
         190.633,
         190.662,
-        190.678
+        190.678,
+        190.672,
+        190.645
       ],
       "year_ago": 190.97,
       "lat": 47.026741742,
@@ -35470,10 +35470,8 @@
       "profondeur": 261.4,
       "dept": "39",
       "code_bss": "05818X0073/F",
-      "current": 445.642,
+      "current": 444.639,
       "history": [
-        442.27,
-        441.476,
         441.305,
         449.845,
         447.929,
@@ -35485,9 +35483,11 @@
         447.277,
         446.761,
         446.159,
-        445.642
+        445.642,
+        445.16,
+        444.639
       ],
-      "year_ago": 433.82,
+      "year_ago": 433.39,
       "lat": 46.692281217,
       "lng": 5.68698072,
       "color": "#3b82f6"
@@ -35495,9 +35495,9 @@
   ],
   "air": [
     {
-      "zone": "Saint-Maur",
+      "zone": "Plénise",
       "dept": "39",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -35531,9 +35531,9 @@
       }
     },
     {
-      "zone": "Saint-Maurice-Crillat",
+      "zone": "Plénisette",
       "dept": "39",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -35567,9 +35567,9 @@
       }
     },
     {
-      "zone": "Saint-Pierre",
+      "zone": "Pleure",
       "dept": "39",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -35603,9 +35603,9 @@
       }
     },
     {
-      "zone": "Saint-Thiébaud",
+      "zone": "Plumont",
       "dept": "39",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -35639,9 +35639,9 @@
       }
     },
     {
-      "zone": "Saizenay",
+      "zone": "Poids-de-Fiole",
       "dept": "39",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
