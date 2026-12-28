@@ -3,7 +3,7 @@
   "nom": "Aube",
   "slug": "aube",
   "region": "Grand Est",
-  "updated": "27/12/2026 à 17:46",
+  "updated": "28/12/2026 à 21:36",
   "score_eau": 92,
   "nb_communes": 431,
   "potable": [
@@ -117,9 +117,15 @@
           "unite": "µg/L",
           "color": "#10b981",
           "date": "2025-11-05"
+        },
+        "Conductivité": {
+          "valeur": 12.5,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2020-01-27"
         }
       },
-      "score": 94,
+      "score": 95,
       "score_color": "#10b981",
       "score_label": "Bonne"
     },
@@ -5949,6 +5955,12 @@
           "unite": "µg/L",
           "color": "#10b981",
           "date": "2024-09-13"
+        },
+        "Conductivité": {
+          "valeur": 10.7,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2020-01-25"
         }
       },
       "score": 100,
@@ -6438,9 +6450,15 @@
           "unite": "µg/L",
           "color": "#10b981",
           "date": "2026-08-19"
+        },
+        "Conductivité": {
+          "valeur": 8.35,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2026-08-19"
         }
       },
-      "score": 83,
+      "score": 85,
       "score_color": "#10b981",
       "score_label": "Bonne"
     },
@@ -15569,9 +15587,15 @@
           "unite": "µg/L",
           "color": "#10b981",
           "date": "2026-10-23"
+        },
+        "Conductivité": {
+          "valeur": 10.6,
+          "unite": "mg/L",
+          "color": "#10b981",
+          "date": "2019-09-25"
         }
       },
-      "score": 83,
+      "score": 85,
       "score_color": "#10b981",
       "score_label": "Bonne"
     },
@@ -42005,103 +42029,14 @@
   ],
   "nappes": [
     {
-      "nom": "Lassicourt",
-      "libelle": "Alluvions De L'Aube À Lassicourt",
-      "masse_eau": "Alluvions de l'Aube",
-      "profondeur": 3.8,
-      "dept": "10",
-      "code_bss": "02636X0009/S1",
-      "current": 111.28,
-      "history": [
-        111.24,
-        111.24,
-        111.25,
-        111.25,
-        111.25,
-        111.25,
-        111.26,
-        111.26,
-        111.27,
-        111.27,
-        111.28,
-        111.28,
-        111.28,
-        111.28
-      ],
-      "year_ago": 111.62,
-      "lat": 48.442731322,
-      "lng": 4.48889494,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Saint-Hilaire-sous-Romilly",
-      "libelle": "Craie À Saint-Hilaire-Sous-Romilly",
-      "masse_eau": "Craie du Senonais et Pays d'Othe",
-      "profondeur": 33.15,
-      "dept": "10",
-      "code_bss": "02615X0020/S1",
-      "current": 123.18,
-      "history": [
-        123.154,
-        123.152,
-        123.154,
-        123.161,
-        123.156,
-        123.155,
-        123.161,
-        123.165,
-        123.167,
-        123.169,
-        123.174,
-        123.177,
-        123.181,
-        123.18
-      ],
-      "year_ago": 127.3,
-      "lat": 48.490061,
-      "lng": 3.619649,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Chamoy",
-      "libelle": "Craie À Chamoy",
-      "masse_eau": "Craie du Senonais et Pays d'Othe",
-      "profondeur": 52.0,
-      "dept": "10",
-      "code_bss": "03328X0024/S1",
-      "current": 243.37,
-      "history": [
-        243.334,
-        243.334,
-        243.337,
-        243.341,
-        243.344,
-        243.346,
-        243.349,
-        243.352,
-        243.355,
-        243.356,
-        243.36,
-        243.365,
-        243.367,
-        243.37
-      ],
-      "year_ago": 245.28,
-      "lat": 48.141246205,
-      "lng": 3.927981826,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Villeloup",
       "libelle": "Craie À Villeloup",
       "masse_eau": "Craie du Senonais et Pays d'Othe",
       "profondeur": 60.0,
       "dept": "10",
       "code_bss": "02974X0004/S1",
-      "current": 138.61,
+      "current": 138.68,
       "history": [
-        138.13,
-        138.16,
         138.18,
         138.21,
         138.24,
@@ -42113,11 +42048,42 @@
         138.49,
         138.53,
         138.57,
-        138.61
+        138.61,
+        138.65,
+        138.68
       ],
       "year_ago": 143.34,
       "lat": 48.35875758,
       "lng": 3.873877922,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Saint-Hilaire-sous-Romilly",
+      "libelle": "Craie À Saint-Hilaire-Sous-Romilly",
+      "masse_eau": "Craie du Senonais et Pays d'Othe",
+      "profondeur": 33.15,
+      "dept": "10",
+      "code_bss": "02615X0020/S1",
+      "current": 123.187,
+      "history": [
+        123.154,
+        123.161,
+        123.156,
+        123.155,
+        123.161,
+        123.165,
+        123.167,
+        123.169,
+        123.174,
+        123.177,
+        123.181,
+        123.18,
+        123.186,
+        123.187
+      ],
+      "year_ago": 127.38,
+      "lat": 48.490061,
+      "lng": 3.619649,
       "color": "#ef4444"
     },
     {
@@ -42127,10 +42093,8 @@
       "profondeur": 16.15,
       "dept": "10",
       "code_bss": "03336X0001/S1",
-      "current": 137.091,
+      "current": 137.11,
       "history": [
-        137.126,
-        137.126,
         137.128,
         137.125,
         137.135,
@@ -42142,12 +42106,72 @@
         137.092,
         137.087,
         137.087,
-        137.091
+        137.091,
+        137.105,
+        137.11
       ],
-      "year_ago": 137.06,
+      "year_ago": 137.05,
       "lat": 48.147398645,
       "lng": 4.095606574,
       "color": "#3b82f6"
+    },
+    {
+      "nom": "Chamoy",
+      "libelle": "Craie À Chamoy",
+      "masse_eau": "Craie du Senonais et Pays d'Othe",
+      "profondeur": 52.0,
+      "dept": "10",
+      "code_bss": "03328X0024/S1",
+      "current": 243.375,
+      "history": [
+        243.337,
+        243.341,
+        243.344,
+        243.346,
+        243.349,
+        243.352,
+        243.355,
+        243.356,
+        243.36,
+        243.365,
+        243.367,
+        243.37,
+        243.375,
+        243.375
+      ],
+      "year_ago": 245.27,
+      "lat": 48.141246205,
+      "lng": 3.927981826,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Lassicourt",
+      "libelle": "Alluvions De L'Aube À Lassicourt",
+      "masse_eau": "Alluvions de l'Aube",
+      "profondeur": 3.8,
+      "dept": "10",
+      "code_bss": "02636X0009/S1",
+      "current": 111.29,
+      "history": [
+        111.25,
+        111.25,
+        111.25,
+        111.25,
+        111.26,
+        111.26,
+        111.27,
+        111.27,
+        111.28,
+        111.28,
+        111.28,
+        111.28,
+        111.29,
+        111.29
+      ],
+      "year_ago": 111.61,
+      "lat": 48.442731322,
+      "lng": 4.48889494,
+      "color": "#ef4444"
     },
     {
       "nom": "Praslin",
@@ -42156,10 +42180,8 @@
       "profondeur": 40.0,
       "dept": "10",
       "code_bss": "03693X0017/P2",
-      "current": 189.255,
+      "current": 189.219,
       "history": [
-        188.686,
-        188.762,
         188.835,
         188.952,
         189.083,
@@ -42171,41 +42193,14 @@
         189.298,
         189.27,
         189.253,
-        189.255
+        189.255,
+        189.235,
+        189.219
       ],
-      "year_ago": 188.74,
+      "year_ago": 188.58,
       "lat": 48.044732,
       "lng": 4.197586,
       "color": "#3b82f6"
-    },
-    {
-      "nom": "Bar-sur-Seine",
-      "libelle": "Calcaires Du Kimméridgien-Oxfordien À Bar-Sur-Seine",
-      "masse_eau": "Calcaires kimméridgiens-oxfordiens karstiques entre Seine et",
-      "profondeur": 90.0,
-      "dept": "10",
-      "code_bss": "03345X0016/F88-5",
-      "current": 159.644,
-      "history": [
-        159.445,
-        159.443,
-        159.45,
-        159.493,
-        159.474,
-        159.505,
-        159.537,
-        159.571,
-        159.591,
-        159.604,
-        159.615,
-        159.622,
-        159.649,
-        159.644
-      ],
-      "year_ago": 159.84,
-      "lat": 48.088071,
-      "lng": 4.379488,
-      "color": "#ef4444"
     },
     {
       "nom": "La Chapelle-Saint-Luc",
@@ -42231,7 +42226,7 @@
         99.588,
         99.585
       ],
-      "year_ago": 100.06,
+      "year_ago": 99.99,
       "lat": 48.321310065,
       "lng": 4.068821011,
       "color": "#ef4444"
@@ -42243,10 +42238,8 @@
       "profondeur": 17.6,
       "dept": "10",
       "code_bss": "02617X0009/S1",
-      "current": 83.078,
+      "current": 83.129,
       "history": [
-        82.805,
-        82.824,
         82.859,
         82.877,
         82.887,
@@ -42258,11 +42251,42 @@
         82.997,
         83.024,
         83.05,
-        83.078
+        83.078,
+        83.107,
+        83.129
       ],
-      "year_ago": 88.55,
+      "year_ago": 88.57,
       "lat": 48.444574124,
       "lng": 3.832707776,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Bar-sur-Seine",
+      "libelle": "Calcaires Du Kimméridgien-Oxfordien À Bar-Sur-Seine",
+      "masse_eau": "Calcaires kimméridgiens-oxfordiens karstiques entre Seine et",
+      "profondeur": 90.0,
+      "dept": "10",
+      "code_bss": "03345X0016/F88-5",
+      "current": 159.661,
+      "history": [
+        159.45,
+        159.493,
+        159.474,
+        159.505,
+        159.537,
+        159.571,
+        159.591,
+        159.604,
+        159.615,
+        159.622,
+        159.649,
+        159.644,
+        159.659,
+        159.661
+      ],
+      "year_ago": 159.8,
+      "lat": 48.088071,
+      "lng": 4.379488,
       "color": "#ef4444"
     },
     {
@@ -42272,10 +42296,8 @@
       "profondeur": 40.0,
       "dept": "10",
       "code_bss": "02247X0032/F.A26",
-      "current": 127.39,
+      "current": 127.423,
       "history": [
-        127.286,
-        127.329,
         127.315,
         127.313,
         127.358,
@@ -42287,9 +42309,11 @@
         127.358,
         127.368,
         127.378,
-        127.39
+        127.39,
+        127.403,
+        127.423
       ],
-      "year_ago": 129.69,
+      "year_ago": 129.73,
       "lat": 48.688671885,
       "lng": 4.182519378,
       "color": "#ef4444"
@@ -42299,7 +42323,7 @@
     {
       "zone": "Maraye-en-Othe",
       "dept": "10",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -42335,7 +42359,7 @@
     {
       "zone": "Marcilly-le-Hayer",
       "dept": "10",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -42371,7 +42395,7 @@
     {
       "zone": "Marigny-le-Châtel",
       "dept": "10",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -42407,7 +42431,7 @@
     {
       "zone": "Marnay-sur-Seine",
       "dept": "10",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",
@@ -42443,7 +42467,7 @@
     {
       "zone": "Marolles-lès-Bailly",
       "dept": "10",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "indice": 2,
       "label": "Moyen",
       "color": "#50CCAA",

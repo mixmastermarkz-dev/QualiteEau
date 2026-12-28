@@ -3,7 +3,7 @@
   "nom": "Loire",
   "slug": "loire",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "27/12/2026 à 17:46",
+  "updated": "28/12/2026 à 21:36",
   "score_eau": 97,
   "nb_communes": 326,
   "potable": [
@@ -38212,10 +38212,8 @@
       "profondeur": null,
       "dept": "42",
       "code_bss": "07204X0105/F",
-      "current": 355.829,
+      "current": 355.847,
       "history": [
-        355.782,
-        355.731,
         355.729,
         355.801,
         355.733,
@@ -38227,40 +38225,13 @@
         355.79,
         355.793,
         355.83,
-        355.829
+        355.829,
+        355.849,
+        355.847
       ],
-      "year_ago": 356.1,
+      "year_ago": 356.13,
       "lat": 45.647921327,
       "lng": 4.246544955,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Cleppé",
-      "libelle": "Piezometre - Step (Cleppe - Brgm 42) - Bsh",
-      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
-      "profondeur": null,
-      "dept": "42",
-      "code_bss": "06967X0100/F",
-      "current": 323.805,
-      "history": [
-        323.694,
-        323.686,
-        323.712,
-        323.755,
-        323.739,
-        323.744,
-        323.755,
-        323.765,
-        323.782,
-        323.79,
-        323.788,
-        323.794,
-        323.812,
-        323.805
-      ],
-      "year_ago": 324.06,
-      "lat": 45.769951628,
-      "lng": 4.183823819,
       "color": "#ef4444"
     },
     {
@@ -38270,10 +38241,8 @@
       "profondeur": 15.5,
       "dept": "42",
       "code_bss": "07208X0197/F1C",
-      "current": 372.542,
+      "current": 372.541,
       "history": [
-        372.535,
-        372.504,
         372.525,
         372.576,
         372.513,
@@ -38285,12 +38254,43 @@
         372.528,
         372.524,
         372.55,
-        372.542
+        372.542,
+        372.553,
+        372.541
       ],
-      "year_ago": 372.49,
+      "year_ago": 372.51,
       "lat": 45.605448412,
       "lng": 4.306255162,
       "color": "#3b82f6"
+    },
+    {
+      "nom": "Cleppé",
+      "libelle": "Piezometre - Step (Cleppe - Brgm 42) - Bsh",
+      "masse_eau": "Sables et marnes du bassin tertiaire de la Plaine du Forez l",
+      "profondeur": null,
+      "dept": "42",
+      "code_bss": "06967X0100/F",
+      "current": 323.81,
+      "history": [
+        323.712,
+        323.755,
+        323.739,
+        323.744,
+        323.755,
+        323.765,
+        323.782,
+        323.79,
+        323.788,
+        323.794,
+        323.812,
+        323.805,
+        323.814,
+        323.81
+      ],
+      "year_ago": 324.08,
+      "lat": 45.769951628,
+      "lng": 4.183823819,
+      "color": "#ef4444"
     },
     {
       "nom": "Chalain-le-Comtal",
@@ -38299,10 +38299,8 @@
       "profondeur": 10.0,
       "dept": "42",
       "code_bss": "07203X0168/PZ",
-      "current": 338.843,
+      "current": 338.845,
       "history": [
-        338.855,
-        338.847,
         338.854,
         338.847,
         338.85,
@@ -38314,9 +38312,11 @@
         338.862,
         338.852,
         338.856,
-        338.843
+        338.843,
+        338.846,
+        338.845
       ],
-      "year_ago": 338.97,
+      "year_ago": 338.94,
       "lat": 45.649419482,
       "lng": 4.190529903,
       "color": "#ef4444"
@@ -38324,12 +38324,12 @@
   ],
   "air": [
     {
-      "zone": "Urbise",
+      "zone": "Unieux",
       "dept": "42",
-      "date": "2026-12-29",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
+      "date": "2026-12-30",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
@@ -38338,9 +38338,45 @@
           "color": "#10b981"
         },
         "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Urbise",
+      "dept": "42",
+      "date": "2026-12-30",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,
@@ -38362,7 +38398,7 @@
     {
       "zone": "Usson-en-Forez",
       "dept": "42",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -38398,7 +38434,7 @@
     {
       "zone": "Valeille",
       "dept": "42",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -38434,43 +38470,7 @@
     {
       "zone": "Valfleury",
       "dept": "42",
-      "date": "2026-12-29",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "La Valla-sur-Rochefort",
-      "dept": "42",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
