@@ -453,7 +453,9 @@
             #result-updated{margin-left:0!important;width:100%}
 
             /* Stats bar: scrollable */
-            .stats-bar{overflow-x:auto;justify-content:flex-start!important;gap:.9rem;padding:.75rem 1rem!important;-webkit-overflow-scrolling:touch}
+            /* Stats : grille 2x2 qui tient dans l'écran (au lieu d'un bandeau plus large que l'écran) */
+            .stats-bar{display:grid!important;grid-template-columns:1fr 1fr;gap:.9rem 1rem!important;width:100%;max-width:100%;box-sizing:border-box;padding:.9rem 1rem!important;align-self:stretch}
+            .stats-bar .stat-num{font-size:1.25rem}
             .stats-bar .sep{display:none}
 
             /* Map */
