@@ -351,7 +351,7 @@ def _fetch_nappe_station(s: dict, one_year_ago: str):
     year_ago = d_old["data"][0]["niveau_nappe_eau"] if d_old and d_old.get("data") else None
 
     # Libellé distinctif : libelle_pe nettoyé (ex. "BRGM MONTPELLIER" → "BRGM Montpellier")
-    libelle = s.get("libelle_pe", "").strip().title()
+    libelle = (s.get("libelle_pe") or "").strip().title()
     # Masse d'eau : premier élément de la liste, tronqué à 60 chars pour l'affichage
     noms_masse = s.get("noms_masse_eau_edl") or []
     masse_eau = noms_masse[0][:60] if noms_masse else ""
