@@ -3,7 +3,7 @@
   "nom": "Rhône",
   "slug": "rhone",
   "region": "Auvergne-Rhône-Alpes",
-  "updated": "29/12/2026 à 18:42",
+  "updated": "31/12/2026 à 18:41",
   "score_eau": 99,
   "nb_communes": 273,
   "potable": [
@@ -32728,11 +32728,6 @@
             "date": "2025-09-24",
             "valeur": 55.0,
             "color": "#ef4444"
-          },
-          {
-            "date": "2024-12-30",
-            "valeur": 73.0,
-            "color": "#ef4444"
           }
         ]
       },
@@ -32967,76 +32962,14 @@
   ],
   "nappes": [
     {
-      "nom": "Chassieu",
-      "libelle": "Forage - Centre Sportif (Chassieu - Brgm 69)",
-      "masse_eau": "Miocène sous couverture Lyonnais et sud Dombes",
-      "profondeur": 80.0,
-      "dept": "69",
-      "code_bss": "06988C0281/F",
-      "current": 184.995,
-      "history": [
-        185.007,
-        184.976,
-        184.973,
-        184.977,
-        184.985,
-        184.985,
-        184.984,
-        184.981,
-        184.995,
-        184.996,
-        185.009,
-        185.001,
-        184.995,
-        184.995
-      ],
-      "year_ago": 185.02,
-      "lat": 45.742374578,
-      "lng": 4.969186405,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Taponas",
-      "libelle": "Piezometre - Champs (Taponas - Brgm 69) - Bsh",
-      "masse_eau": "Sables et graviers pliocènes du Val de Saône",
-      "profondeur": 96.0,
-      "dept": "69",
-      "code_bss": "06505X0080/FORC",
-      "current": 168.608,
-      "history": [
-        168.597,
-        168.592,
-        168.597,
-        168.607,
-        168.622,
-        168.632,
-        168.636,
-        168.634,
-        168.636,
-        168.636,
-        168.632,
-        168.624,
-        168.617,
-        168.608
-      ],
-      "year_ago": 169.09,
-      "lat": 46.138302829,
-      "lng": 4.762954502,
-      "color": "#ef4444"
-    },
-    {
       "nom": "Jonage",
       "libelle": "Piezometre - Champs Du Parc (Miribel-Jonage - Brgm 69)",
       "masse_eau": "Alluvions du Rhône - Ile de Miribel - Jonage",
       "profondeur": 8.0,
       "dept": "69",
       "code_bss": "06988X0246/WL03",
-      "current": 174.581,
+      "current": 174.501,
       "history": [
-        174.688,
-        174.722,
-        174.753,
-        174.774,
         174.78,
         174.77,
         174.752,
@@ -33046,12 +32979,16 @@
         174.652,
         174.627,
         174.604,
-        174.581
+        174.581,
+        174.559,
+        174.539,
+        174.521,
+        174.501
       ],
-      "year_ago": 174.56,
+      "year_ago": 174.53,
       "lat": 45.797601878,
       "lng": 5.018597869,
-      "color": "#3b82f6"
+      "color": "#ef4444"
     },
     {
       "nom": "Taponas",
@@ -33077,9 +33014,38 @@
         167.62,
         167.6
       ],
-      "year_ago": 167.97,
+      "year_ago": 167.91,
       "lat": 46.128984,
       "lng": 4.76139,
+      "color": "#ef4444"
+    },
+    {
+      "nom": "Taponas",
+      "libelle": "Piezometre - Champs (Taponas - Brgm 69) - Bsh",
+      "masse_eau": "Sables et graviers pliocènes du Val de Saône",
+      "profondeur": 96.0,
+      "dept": "69",
+      "code_bss": "06505X0080/FORC",
+      "current": 168.611,
+      "history": [
+        168.622,
+        168.632,
+        168.636,
+        168.634,
+        168.636,
+        168.636,
+        168.632,
+        168.624,
+        168.617,
+        168.608,
+        168.6,
+        168.603,
+        168.606,
+        168.611
+      ],
+      "year_ago": 169.05,
+      "lat": 46.138302829,
+      "lng": 4.762954502,
       "color": "#ef4444"
     },
     {
@@ -33106,10 +33072,39 @@
         191.272,
         191.271
       ],
-      "year_ago": 191.58,
+      "year_ago": 191.64,
       "lat": 45.732581682,
       "lng": 5.046333763,
       "color": "#ef4444"
+    },
+    {
+      "nom": "Chassieu",
+      "libelle": "Forage - Centre Sportif (Chassieu - Brgm 69)",
+      "masse_eau": "Miocène sous couverture Lyonnais et sud Dombes",
+      "profondeur": 80.0,
+      "dept": "69",
+      "code_bss": "06988C0281/F",
+      "current": 185.05,
+      "history": [
+        184.985,
+        184.985,
+        184.984,
+        184.981,
+        184.995,
+        184.996,
+        185.009,
+        185.001,
+        184.995,
+        184.995,
+        184.997,
+        185.018,
+        185.049,
+        185.05
+      ],
+      "year_ago": 185.01,
+      "lat": 45.742374578,
+      "lng": 4.969186405,
+      "color": "#3b82f6"
     },
     {
       "nom": "Saint-Georges-de-Reneins",
@@ -33118,12 +33113,8 @@
       "profondeur": 75.0,
       "dept": "69",
       "code_bss": "06741X0046/F1PLIO",
-      "current": 167.234,
+      "current": 167.167,
       "history": [
-        167.292,
-        167.334,
-        167.384,
-        167.415,
         167.439,
         167.433,
         167.428,
@@ -33133,9 +33124,13 @@
         167.337,
         167.297,
         167.27,
-        167.234
+        167.234,
+        167.212,
+        167.191,
+        167.178,
+        167.167
       ],
-      "year_ago": 167.41,
+      "year_ago": 167.37,
       "lat": 46.044455544,
       "lng": 4.738137888,
       "color": "#ef4444"
@@ -33147,12 +33142,8 @@
       "profondeur": 52.55,
       "dept": "69",
       "code_bss": "06995C0271/S",
-      "current": 188.649,
+      "current": 188.467,
       "history": [
-        188.466,
-        188.576,
-        188.631,
-        188.649,
         188.654,
         188.668,
         188.678,
@@ -33162,7 +33153,11 @@
         188.62,
         188.636,
         188.645,
-        188.649
+        188.649,
+        188.647,
+        188.596,
+        188.507,
+        188.467
       ],
       "year_ago": 188.75,
       "lat": 45.748776223,
@@ -33176,12 +33171,8 @@
       "profondeur": 35.0,
       "dept": "69",
       "code_bss": "07224X0102/S",
-      "current": 192.469,
+      "current": 192.467,
       "history": [
-        192.445,
-        192.445,
-        192.449,
-        192.453,
         192.458,
         192.462,
         192.464,
@@ -33191,7 +33182,11 @@
         192.47,
         192.471,
         192.469,
-        192.469
+        192.469,
+        192.468,
+        192.468,
+        192.468,
+        192.467
       ],
       "year_ago": 192.71,
       "lat": 45.712586925,
@@ -33205,12 +33200,8 @@
       "profondeur": 22.0,
       "dept": "69",
       "code_bss": "07223C0113/S",
-      "current": 185.493,
+      "current": 185.496,
       "history": [
-        185.432,
-        185.445,
-        185.458,
-        185.469,
         185.476,
         185.48,
         185.485,
@@ -33220,9 +33211,13 @@
         185.49,
         185.49,
         185.491,
-        185.493
+        185.493,
+        185.495,
+        185.495,
+        185.496,
+        185.496
       ],
-      "year_ago": 185.82,
+      "year_ago": 185.81,
       "lat": 45.646799205,
       "lng": 4.899940537,
       "color": "#ef4444"
@@ -33234,12 +33229,8 @@
       "profondeur": 40.8,
       "dept": "69",
       "code_bss": "07221D0023/S",
-      "current": 178.046,
+      "current": 178.077,
       "history": [
-        177.969,
-        177.981,
-        177.961,
-        177.99,
         177.964,
         177.985,
         177.982,
@@ -33249,9 +33240,13 @@
         178.016,
         178.037,
         178.02,
-        178.046
+        178.046,
+        178.028,
+        178.06,
+        178.051,
+        178.077
       ],
-      "year_ago": 179.13,
+      "year_ago": 179.14,
       "lat": 45.650593,
       "lng": 4.759366,
       "color": "#ef4444"
@@ -33263,12 +33258,8 @@
       "profondeur": 38.6,
       "dept": "69",
       "code_bss": "07225X0023/S",
-      "current": 164.706,
+      "current": 164.732,
       "history": [
-        164.627,
-        164.629,
-        164.637,
-        164.644,
         164.651,
         164.656,
         164.668,
@@ -33278,9 +33269,13 @@
         164.692,
         164.695,
         164.703,
-        164.706
+        164.706,
+        164.714,
+        164.72,
+        164.728,
+        164.732
       ],
-      "year_ago": 165.79,
+      "year_ago": 165.78,
       "lat": 45.632318431,
       "lng": 4.782069094,
       "color": "#ef4444"
@@ -33292,12 +33287,8 @@
       "profondeur": 10.3,
       "dept": "69",
       "code_bss": "06987A0186/S",
-      "current": 163.511,
+      "current": 163.46,
       "history": [
-        163.677,
-        163.703,
-        163.718,
-        163.721,
         163.696,
         163.671,
         163.64,
@@ -33307,9 +33298,13 @@
         163.563,
         163.544,
         163.527,
-        163.511
+        163.511,
+        163.495,
+        163.488,
+        163.472,
+        163.46
       ],
-      "year_ago": 163.33,
+      "year_ago": 163.31,
       "lat": 45.779492241,
       "lng": 4.864856477,
       "color": "#3b82f6"
@@ -33321,12 +33316,8 @@
       "profondeur": 39.0,
       "dept": "69",
       "code_bss": "07224X0106/S",
-      "current": 209.894,
+      "current": 209.903,
       "history": [
-        209.873,
-        209.871,
-        209.871,
-        209.873,
         209.878,
         209.878,
         209.881,
@@ -33336,7 +33327,11 @@
         209.889,
         209.89,
         209.893,
-        209.894
+        209.894,
+        209.896,
+        209.899,
+        209.902,
+        209.903
       ],
       "year_ago": 210.16,
       "lat": 45.679216645,
@@ -33346,45 +33341,9 @@
   ],
   "air": [
     {
-      "zone": "Vourles",
+      "zone": "Montrottier",
       "dept": "69",
-      "date": "2026-12-31",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50f0e6",
-      "source": "Atmo Auvergne-Rhône-Alpes",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Yzeron",
-      "dept": "69",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -33418,9 +33377,45 @@
       }
     },
     {
-      "zone": "Chaponnay",
+      "zone": "Montromant",
       "dept": "69",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50ccaa",
+      "source": "Atmo Auvergne-Rhône-Alpes",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Marcy-l'Étoile",
+      "dept": "69",
+      "date": "2027-01-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
@@ -33454,18 +33449,18 @@
       }
     },
     {
-      "zone": "Chassieu",
+      "zone": "Ville-sur-Jarnioux",
       "dept": "69",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
         },
         "O₃": {
           "indice": 2,
@@ -33490,23 +33485,23 @@
       }
     },
     {
-      "zone": "Communay",
+      "zone": "Meaux-la-Montagne",
       "dept": "69",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
       "indice": 2,
       "label": "Moyen",
       "color": "#50ccaa",
       "source": "Atmo Auvergne-Rhône-Alpes",
       "polluants": {
         "NO₂": {
-          "indice": 2,
-          "label": "Moyen",
-          "color": "#eab308"
-        },
-        "O₃": {
           "indice": 1,
           "label": "Bon",
           "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
         },
         "PM10": {
           "indice": 1,

@@ -3,7 +3,7 @@
   "nom": "Ariège",
   "slug": "ariege",
   "region": "Occitanie",
-  "updated": "29/12/2026 à 18:42",
+  "updated": "31/12/2026 à 18:41",
   "score_eau": 98,
   "nb_communes": 331,
   "potable": [
@@ -38945,18 +38945,43 @@
   ],
   "nappes": [
     {
+      "nom": "Mazères",
+      "libelle": "Solferino",
+      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
+      "profondeur": 5.72,
+      "dept": "09",
+      "code_bss": "10357X0213/F",
+      "current": 254.112,
+      "history": [
+        254.04,
+        254.056,
+        254.07,
+        254.08,
+        254.088,
+        254.094,
+        254.098,
+        254.102,
+        254.104,
+        254.104,
+        254.105,
+        254.106,
+        254.11,
+        254.112
+      ],
+      "year_ago": 255.12,
+      "lat": 43.209411174,
+      "lng": 1.692949596,
+      "color": "#ef4444"
+    },
+    {
       "nom": "Montaut",
       "libelle": "Montaut",
       "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
       "profondeur": 8.5,
       "dept": "09",
       "code_bss": "10357X0021/F",
-      "current": 240.506,
+      "current": 240.505,
       "history": [
-        240.523,
-        240.521,
-        240.518,
-        240.516,
         240.514,
         240.512,
         240.511,
@@ -38966,40 +38991,15 @@
         240.507,
         240.506,
         240.506,
-        240.506
+        240.506,
+        240.505,
+        240.505,
+        240.505,
+        240.505
       ],
       "year_ago": 240.59,
       "lat": 43.225456979,
       "lng": 1.62794485,
-      "color": "#ef4444"
-    },
-    {
-      "nom": "Mazères",
-      "libelle": "Solferino",
-      "masse_eau": "Alluvions de l'Ariège et de l'Hers Vif",
-      "profondeur": 5.72,
-      "dept": "09",
-      "code_bss": "10357X0213/F",
-      "current": 254.094,
-      "history": [
-        253.912,
-        253.915,
-        253.923,
-        253.94,
-        253.958,
-        253.979,
-        254.001,
-        254.021,
-        254.04,
-        254.056,
-        254.07,
-        254.08,
-        254.088,
-        254.094
-      ],
-      "year_ago": 255.13,
-      "lat": 43.209411174,
-      "lng": 1.692949596,
       "color": "#ef4444"
     },
     {
@@ -39009,12 +39009,8 @@
       "profondeur": 11.0,
       "dept": "09",
       "code_bss": "10577X0159/F",
-      "current": 314.831,
+      "current": 314.815,
       "history": [
-        314.856,
-        314.866,
-        314.869,
-        314.871,
         314.87,
         314.868,
         314.863,
@@ -39024,9 +39020,13 @@
         314.843,
         314.839,
         314.835,
-        314.831
+        314.831,
+        314.825,
+        314.821,
+        314.819,
+        314.815
       ],
-      "year_ago": 315.34,
+      "year_ago": 315.35,
       "lat": 43.081693662,
       "lng": 1.648900398,
       "color": "#ef4444"
@@ -39038,24 +39038,24 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0010/HY",
-      "current": 496.02,
+      "current": 496.03,
       "history": [
         496.02,
         496.02,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
-        496.01,
         496.02,
         496.02,
-        496.02
+        496.03,
+        496.02,
+        496.03,
+        496.02,
+        496.03,
+        496.03,
+        496.03,
+        496.03,
+        496.03,
+        496.03
       ],
-      "year_ago": 496.07,
+      "year_ago": 496.08,
       "lat": 42.955443654,
       "lng": 1.030378406,
       "color": "#ef4444"
@@ -39067,24 +39067,24 @@
       "profondeur": null,
       "dept": "09",
       "code_bss": "10734X0011/HY",
-      "current": 440.351,
+      "current": 440.387,
       "history": [
-        440.318,
-        440.323,
-        440.327,
-        440.328,
-        440.326,
-        440.325,
-        440.329,
-        440.333,
         440.34,
         440.347,
         440.353,
         440.352,
         440.349,
-        440.351
+        440.351,
+        440.355,
+        440.36,
+        440.365,
+        440.37,
+        440.375,
+        440.379,
+        440.384,
+        440.387
       ],
-      "year_ago": 440.43,
+      "year_ago": 440.51,
       "lat": 42.990315316,
       "lng": 1.048876492,
       "color": "#ef4444"
@@ -39092,153 +39092,153 @@
   ],
   "air": [
     {
-      "zone": "Saint-Martin",
-      "dept": "09",
-      "date": "2026-12-31",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "O₃": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM10": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "PM2.5": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Vieux-Habitants",
-      "dept": "09",
-      "date": "2026-12-31",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Vieux-Fort",
-      "dept": "09",
-      "date": "2026-12-31",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
-      "zone": "Trois-Rivières",
-      "dept": "09",
-      "date": "2026-12-31",
-      "indice": 1,
-      "label": "Bon",
-      "color": "#50F0E6",
-      "source": "Gwad'Air",
-      "polluants": {
-        "NO₂": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "O₃": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM10": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "PM2.5": {
-          "indice": 1,
-          "label": "Bon",
-          "color": "#10b981"
-        },
-        "SO₂": {
-          "indice": 0,
-          "label": "N.C.",
-          "color": "#94a3b8"
-        }
-      }
-    },
-    {
       "zone": "Terre-de-Haut",
       "dept": "09",
-      "date": "2026-12-31",
+      "date": "2027-01-02",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Gwad'Air",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Terre-de-Bas",
+      "dept": "09",
+      "date": "2027-01-02",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Gwad'Air",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Sainte-Rose",
+      "dept": "09",
+      "date": "2027-01-02",
+      "indice": 2,
+      "label": "Moyen",
+      "color": "#50CCAA",
+      "source": "Gwad'Air",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 2,
+          "label": "Moyen",
+          "color": "#eab308"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Sainte-Anne",
+      "dept": "09",
+      "date": "2027-01-02",
+      "indice": 1,
+      "label": "Bon",
+      "color": "#50F0E6",
+      "source": "Gwad'Air",
+      "polluants": {
+        "NO₂": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "O₃": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM10": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "PM2.5": {
+          "indice": 1,
+          "label": "Bon",
+          "color": "#10b981"
+        },
+        "SO₂": {
+          "indice": 0,
+          "label": "N.C.",
+          "color": "#94a3b8"
+        }
+      }
+    },
+    {
+      "zone": "Saint-Louis",
+      "dept": "09",
+      "date": "2027-01-02",
       "indice": 1,
       "label": "Bon",
       "color": "#50F0E6",
@@ -39276,7 +39276,7 @@
     {
       "dept": "09",
       "lib_zone": "ARIEGE",
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "indice_global": 1,
       "label_global": "Très faible",
       "color_global": "#10b981",
